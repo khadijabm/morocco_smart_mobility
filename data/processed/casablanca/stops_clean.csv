@@ -1,0 +1,155 @@
+stop_id,stop_name,stop_name_ar,lat,lon,lines,modes,city
+5,Ain Diab Plage Terminus,,33.587608,-7.68095,,,casablanca
+17,Facultés,,33.54573,-7.65761,,,casablanca
+22,Casa Voyageurs,,33.59062,-7.592358,,,casablanca
+29,Hôpital Sidi Moumen,,33.576404,-7.517978,,,casablanca
+30,Anciens Abattoirs,,33.591181,-7.579402,,,casablanca
+31,Abdelmoumen,,33.570892,-7.62597,,,casablanca
+32,Sidi Abderrahmane,,33.572274,-7.669556,,,casablanca
+33,Achouhada,,33.588742,-7.56782,,,casablanca
+34,Attacharouk,,33.574052,-7.524465,,,casablanca
+35,Ali Yaata,,33.591476,-7.569933,,,casablanca
+36,Bachkou,,33.564119,-7.627425,,,casablanca
+37,Bahmad,,33.59408,-7.587257,,,casablanca
+38,Beauséjour,,33.564245,-7.648021,,,casablanca
+39,Cité De L'Air,,33.568323,-7.664376,,,casablanca
+40,Centre De Maintenance,,33.579344,-7.513379,,,casablanca
+41,Derb Ghalef,,33.570059,-7.631693,,,casablanca
+42,Mohamed Diouri,,33.593613,-7.607416,,,casablanca
+43,Ennassim,,33.584639,-7.504737,,,casablanca
+44,Faculté De Médecine,,33.574639,-7.625807,,,casablanca
+45,Forces Auxiliaires,,33.5748,-7.539628,,,casablanca
+46,Grande Ceinture,,33.590609,-7.572976,,,casablanca
+47,Gare Casa Sud,,33.542217,-7.6511,,,casablanca
+48,Ghandi,,33.56855,-7.64492,,,casablanca
+49,Gare Oasis,,33.55497,-7.631016,,,casablanca
+50,Avenue Hassan Ii,,33.584151,-7.623075,,,casablanca
+51,Hay Hassani,,33.576567,-7.672932,,,casablanca
+52,Les Hôpitaux,,33.579969,-7.624865,,,casablanca
+53,Hay Raja,,33.576612,-7.548226,,,casablanca
+54,Littoral,,33.580927,-7.674802,,,casablanca
+55,Marché Central,,33.594459,-7.612105,,,casablanca
+56,Mekka,,33.558359,-7.629648,,,casablanca
+57,Hay Mohammadi,,33.585144,-7.566664,,,casablanca
+58,Mohammed Zefzaf,,33.582128,-7.509011,,,casablanca
+59,Okba Ibn Nafii,,33.573007,-7.532854,,,casablanca
+60,Panoramique,,33.547339,-7.631964,,,casablanca
+61,Croisement Abd El Moumen,,33.56967,-7.62602,,,casablanca
+62,Place Mohammed V,,33.589746,-7.619919,,,casablanca
+63,Place Des Nations Unies,,33.594889,-7.618149,,,casablanca
+64,La Résistance,,33.593433,-7.602797,,,casablanca
+65,Riviera,,33.570943,-7.636231,,,casablanca
+66,Sidi Moumen Terminus,,33.586647,-7.501958,,,casablanca
+67,Abdellah Ben Cherif,,33.565833,-7.660272,,,casablanca
+68,Place Financière,,33.562307,-7.660902,,,casablanca
+70,Anfa Clubs,,33.561018,-7.653188,,,casablanca
+71,Ibn Tachfine,,33.580715,-7.562997,,,casablanca
+72,Technopark,,33.544749,-7.63806,,,casablanca
+73,Place Al Yassir,,33.592837,-7.596692,,,casablanca
+74,Zenith,,33.540917,-7.643435,,,casablanca
+78,Sidi Bernoussi Terminus,,33.610125,-7.509822,,,casablanca
+80,Abi Dar El Ghafari,,33.606614,-7.518053,,,casablanca
+81,Gare De Ain Sbaa,,33.607444,-7.524403,,,casablanca
+82,Préfecture Ain Sbaa,,33.602133,-7.530003,,,casablanca
+83,Al Amane,,33.599183,-7.532944,,,casablanca
+84,Al Wifaq,,33.595686,-7.538122,,,casablanca
+85,Dar Laman,,33.593836,-7.557414,,,casablanca
+86,Carrières Centrales,,33.592719,-7.564481,,,casablanca
+87,Kissariat Hay Mohammadi,,33.587125,-7.563622,,,casablanca
+88,Mdakra,,33.581275,-7.563372,,,casablanca
+89,Hay Adil,,33.579272,-7.568178,,,casablanca
+91,Derb Milan,,33.57205,-7.580811,,,casablanca
+92,Hay El Farah,,33.571639,-7.586414,,,casablanca
+93,Derb Sultan,,33.572092,-7.595917,,,casablanca
+94,Place Sraghna,,33.569625,-7.602231,,,casablanca
+95,El Fida,,33.566475,-7.607325,,,casablanca
+96,2 Mars,,33.569097,-7.612592,,,casablanca
+97,Hermitage,,33.569186,-7.617908,,,casablanca
+98,Anoual,,33.569419,-7.625025,,,casablanca
+99,Lissasfa Terminus,,33.535258,-7.669981,,,casablanca
+100,Laymoune,,33.540164,-7.666361,,,casablanca
+103,Al Inara,,33.53964,-7.59923,,,casablanca
+104,Amgala,,33.539913,-7.57905,,,casablanca
+105,Azzohour,,33.53062,-7.62292,,,casablanca
+106,Casa Nearshore,,33.53023,-7.63878,,,casablanca
+108,Stade Tessema,,33.5410958,-7.558728,,,casablanca
+109,Californie,,33.53131,-7.63056,,,casablanca
+110,Al Joulane,,33.54396,-7.56217,,,casablanca
+111,Omar El Khayam Terminus,,33.54028,-7.66692,,,casablanca
+112,Omar El Khayam Terminus,,33.54028,-7.66692,,,casablanca
+113,Hay Chrifa,,33.53509,-7.60989,,,casablanca
+114,Jardin Sunday,,33.536585,-7.574147,,,casablanca
+115,Al Moustakbal,,33.53159,-7.64672,,,casablanca
+116,Oulad Haddou,,33.53723,-7.60522,,,casablanca
+117,Al Qods,,33.54384,-7.5819,,,casablanca
+118,Lahrizi,,33.540042,-7.56847,,,casablanca
+119,Sbata,,33.53858,-7.554767,,,casablanca
+120,Salmia 2 Terminus,,33.53715,-7.55083,,,casablanca
+121,Salmia 2 Terminus,,33.53715,-7.55083,,,casablanca
+122,Sefrou,,33.54242,-7.58852,,,casablanca
+123,Taddart,,33.53233,-7.61663,,,casablanca
+124,Taza,,33.54206,-7.58992,,,casablanca
+125,Sidi Maarouf,,33.53292,-7.65121,,,casablanca
+126,Les Musées,,33.56335,-7.6638,,,casablanca
+127,Aéropostale,,33.5650805,-7.6605004,,,casablanca
+129,La Perception,,33.5379146,-7.7186159,,,casablanca
+130,Errahma,,33.5315,-7.72876,,,casablanca
+131,La Ferme,,33.5225031,-7.7511903,,,casablanca
+132,Ouled Ahmed,,33.5248475,-7.7461298,,,casablanca
+133,Les Ecoles,,33.5265765,-7.7398515,,,casablanca
+134,Oued Sbou,,33.5285408,-7.7338312,,,casablanca
+135,Ouled Azzouz Terminus,,33.5185278,-7.7576399,,,casablanca
+136,Ouled Azzouz Terminus,,33.5185278,-7.7576399,,,casablanca
+137,Haj Fateh,,33.55332,-7.68989,,,casablanca
+138,Les Jardins D'Errahma,,33.534479,-7.723952,,,casablanca
+139,Moulouya,,33.5563254,-7.6835188,,,casablanca
+140,Essafa,,33.5509075,-7.6962079,,,casablanca
+141,Oued Beht,,33.5583564,-7.6794476,,,casablanca
+142,Oued Laou,,33.5599378,-7.6746676,,,casablanca
+143,Oulmes Terminus,,33.57153,-7.64869,,,casablanca
+144,Oulmes Terminus,,33.57153,-7.64869,,,casablanca
+145,La Rocade,,33.543832,-7.7092051,,,casablanca
+146,Abouab Oulfa,,33.5462543,-7.704934,,,casablanca
+147,C.i.l.,,33.5673403,-7.6562375,,,casablanca
+148,Oued Oum Rabia,,33.56148,-7.66949,,,casablanca
+149,Moulay Thami,,33.548468,-7.70109,,,casablanca
+150,Yaacoub Al Mansour,,33.56944,-7.65272,,,casablanca
+153,10-Mars,,33.55182,-7.550986,,,casablanca
+154,6 Novembre,,33.546616,-7.575662,,,casablanca
+155,Abou Chouaïb Doukali,,33.561543,-7.594757,,,casablanca
+156,Abdessalam Ennaciri,,33.548512,-7.572505,,,casablanca
+157,Abdelkader Essahraoui,,33.555759,-7.547525,,,casablanca
+158,Afriquia,,33.554642,-7.592333,,,casablanca
+159,Ain Borja,,33.580251,-7.591795,,,casablanca
+160,Boulevard Du Nil,,33.566439,-7.564725,,,casablanca
+161,Bd Mohammed Vi,,33.543522,-7.581526,,,casablanca
+162,Chtaiba,,33.565173,-7.570755,,,casablanca
+163,Casa Port Terminus,,33.597952,-7.610986,,,casablanca
+164,Dar Attouzani,,33.548915,-7.586522,,,casablanca
+165,Derb Chorfa,,33.566441,-7.595613,,,casablanca
+166,Derb Tolba,,33.571003,-7.596705,,,casablanca
+167,Faculté Ben Msik,,33.566084,-7.542985,,,casablanca
+168,Garage Allal,,33.575684,-7.598978,,,casablanca
+169,La Gironde,,33.58736,-7.60094,,,casablanca
+170,Gare Oulad Ziane,,33.575891,-7.585624,,,casablanca
+171,Habous,,33.578545,-7.600534,,,casablanca
+172,Hay El Falah,,33.563379,-7.547674,,,casablanca
+173,Hay Lalla Meriem,,33.557262,-7.558001,,,casablanca
+174,Hay Tissir,,33.572387,-7.580565,,,casablanca
+175,Hay Al Wahda Terminus,,33.545766,-7.547381,,,casablanca
+176,Hay Assalama,,33.567682,-7.558374,,,casablanca
+177,Idriss El Allam,,33.559666,-7.55089,,,casablanca
+178,Idriss El Harti,,33.561418,-7.550958,,,casablanca
+179,Ifni,,33.584669,-7.598034,,,casablanca
+180,Jardin Alesco,,33.550819,-7.568671,,,casablanca
+181,Jaber Ibn Hayane,,33.588753,-7.607661,,,casablanca
+182,Mohammed Bouziane,,33.563561,-7.554288,,,casablanca
+183,Mohammed Smiha,,33.592676,-7.608677,,,casablanca
+184,Mohammed Zerktouni,,33.58502,-7.606005,,,casablanca
+185,Mohammed Jaudar,,33.568404,-7.536147,,,casablanca
+186,Moulay Rachid,,33.571491,-7.531256,,,casablanca
+187,Mohammed Erradi Terminus,,33.5691,-7.517936,,,casablanca
+188,Mers Sultan,,33.587665,-7.615892,,,casablanca
+189,Place De La Victoire,,33.587849,-7.608287,,,casablanca
+190,Parc De La Ligue Arabe Terminus,,33.587935,-7.621748,,,casablanca
+191,Zone Industrielle,,33.570725,-7.52395,,,casablanca

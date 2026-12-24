@@ -1,0 +1,15 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+6278470,L65,bus,L65 Harbili - Hay El Fadl,Harbili,Hay El Fadl,Casabus,35.72,29,#E63946,casabus/mohammedia
+6287663,L904,bus,L904 Tit Mellil - ISTAHT Mohammedia,Tit Mellil,ISTAHT Mohammedia,Casabus,46.16,29,#E63946,casabus/mohammedia
+6288826,L900,bus,L900 Sidi Belyout - Rachidia,Sidi Belyout,Rachidia,Casabus,28.51,26,#E63946,casabus/mohammedia
+6288951,L800,bus,L800 Tariq - Faculté (Mohammedia),Tariq,Faculté (Mohammedia),Casabus,45.47,28,#E63946,casabus/mohammedia
+6294756,L32D,bus,L32D Faculté de Ben M'Sick-Facultés de Mohammedia,Faculté de Ben M'Sick,Facultés de Mohammedia,Casabus,67.73,17,#E63946,casabus/mohammedia
+7432339,L65,bus,L65 Hay El Fadl-Harbili,Hay El Fadl,Harbili,Casabus,35.7,29,#E63946,casabus/mohammedia
+7434554,L904,bus,L904 ISTAHT Mohammedia - Tit Mellil,ISTAHT Mohammedia,Tit Mellil,Casabus,54.18,28,#E63946,casabus/mohammedia
+7461025,L32D,bus,L32D Facultés de Mohammedia-Faculté de Ben M'Sick,Facultés de Mohammedia,Faculté de Ben M'Sick,Casabus,55.98,17,#E63946,casabus/mohammedia
+7469682,L800,bus,L800 Faculté (Mohammedia) - Tariq,Faculté (Mohammedia),Tariq,Casabus,28.03,28,#E63946,casabus/mohammedia
+7469921,L907,bus,L907 Mohammedia Facultés- Mohammedia Rachidia,Mohammedia Facultés,Mohammedia Rachidia,Casabus,19.83,28,#E63946,casabus/mohammedia
+14862298,L900,bus,L900 Rachidia-Sidi Belyout,Rachidia,Sidi Belyout,Casabus,28.43,28,#E63946,casabus/mohammedia
+14863133,L902,bus,L902 :Sidi Moumen- Mohammédia Gare ONCF,Sidi Moumen,Mohammédia Gare ONCF,Casabus,19.0,22,#E63946,casabus/mohammedia
+14863134,L902,bus,L902 :Mohammédia Gare ONCF-Sidi Moumen,Mohammédia Gare ONCF,Sidi Moumen,Casabus,19.1,22,#E63946,casabus/mohammedia
+14863621,L905,bus,L905 Fath II - Mohammédia Gare ONCF,Fath II,Mohammédia Gare ONCF,Casabus,13.13,23,#E63946,casabus/mohammedia

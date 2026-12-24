@@ -1,0 +1,196 @@
+table_name,field_name,language,translation,record_id
+stops,stop_name,ar,مراكش,110
+stops,stop_name,ar,مراكش,110_RAIL
+stops,stop_name,ar,مراكش,110_COACH
+stops,stop_name,ar,بنكرير,120
+stops,stop_name,ar,بنكرير,120_RAIL
+stops,stop_name,ar,سطات,139
+stops,stop_name,ar,سطات,139_RAIL
+stops,stop_name,ar,سيدي العايدي,140
+stops,stop_name,ar,سيدي العايدي,140_RAIL
+stops,stop_name,ar,تمضروست,151
+stops,stop_name,ar,تمضروست,151_RAIL
+stops,stop_name,ar,موالين الواد,153
+stops,stop_name,ar,موالين الواد,153_RAIL
+stops,stop_name,ar,راس العين,155
+stops,stop_name,ar,راس العين,155_RAIL
+stops,stop_name,ar,سيدي حجاج,159
+stops,stop_name,ar,سيدي حجاج,159_RAIL
+stops,stop_name,ar,مريزيك,163
+stops,stop_name,ar,مريزيك,163_RAIL
+stops,stop_name,ar,خريبكة,167
+stops,stop_name,ar,خريبكة,167_RAIL
+stops,stop_name,ar,سيدي الغزواني,168
+stops,stop_name,ar,سيدي الغزواني,168_RAIL
+stops,stop_name,ar,الكفاف,171
+stops,stop_name,ar,الكفاف,171_RAIL
+stops,stop_name,ar,وادزم,173
+stops,stop_name,ar,وادزم,173_RAIL
+stops,stop_name,ar,برشيد,183
+stops,stop_name,ar,برشيد,183_RAIL
+stops,stop_name,ar,النواصر,185
+stops,stop_name,ar,النواصر,185_RAIL
+stops,stop_name,ar,بوسكورة,187
+stops,stop_name,ar,بوسكورة,187_RAIL
+stops,stop_name,ar,مطار محمد الخامس,190
+stops,stop_name,ar,مطار محمد الخامس,190_RAIL
+stops,stop_name,ar,الدار البيضاء الوازيس,191
+stops,stop_name,ar,الدار البيضاء الوازيس,191_RAIL
+stops,stop_name,ar,الكليات,192
+stops,stop_name,ar,الكليات,192_RAIL
+stops,stop_name,ar,النسيم,194
+stops,stop_name,ar,النسيم,194_RAIL
+stops,stop_name,ar,الدار البيضاء المسافرون,200
+stops,stop_name,ar,الدار البيضاء المسافرون,200_RAIL
+stops,stop_name,ar,الدار البيضاء الميناء,206
+stops,stop_name,ar,الدار البيضاء الميناء,206_RAIL
+stops,stop_name,ar,عين السبع,213
+stops,stop_name,ar,عين السبع,213_RAIL
+stops,stop_name,ar,المحمدية,217
+stops,stop_name,ar,المحمدية,217_RAIL
+stops,stop_name,ar,بوزنيقة,221
+stops,stop_name,ar,بوزنيقة,221_RAIL
+stops,stop_name,ar,الصخيرات,223
+stops,stop_name,ar,الصخيرات,223_RAIL
+stops,stop_name,ar,تمارة,227
+stops,stop_name,ar,تمارة,227_RAIL
+stops,stop_name,ar,الرباط الرياض,228
+stops,stop_name,ar,الرباط الرياض,228_RAIL
+stops,stop_name,ar,الرباط أكدال,229
+stops,stop_name,ar,الرباط أكدال,229_RAIL
+stops,stop_name,ar,الرباط المدينة,231
+stops,stop_name,ar,الرباط المدينة,231_RAIL
+stops,stop_name,ar,سلا,237
+stops,stop_name,ar,سلا,237_RAIL
+stops,stop_name,ar,سلا تابريكت,238
+stops,stop_name,ar,سلا تابريكت,238_RAIL
+stops,stop_name,ar,القنيطرة,250
+stops,stop_name,ar,القنيطرة,250_RAIL
+stops,stop_name,ar,سيدي يحيى,259
+stops,stop_name,ar,سيدي يحيى,259_RAIL
+stops,stop_name,ar,دار الكداري,261
+stops,stop_name,ar,دار الكداري,261_RAIL
+stops,stop_name,ar,س . سليمان المدينة,264
+stops,stop_name,ar,س . سليمان المدينة,264_RAIL
+stops,stop_name,ar,طنجة المدينة,303
+stops,stop_name,ar,طنجة المدينة,303_RAIL
+stops,stop_name,ar,طنجة المدينة,303_COACH
+stops,stop_name,ar,الدالية,310
+stops,stop_name,ar,الدالية,310_RAIL
+stops,stop_name,ar,أصيلة,317
+stops,stop_name,ar,أصيلة,317_RAIL
+stops,stop_name,ar,اثنين سيدي اليماني,318
+stops,stop_name,ar,اثنين سيدي اليماني,318_RAIL
+stops,stop_name,ar,ثلاثاء الريسانة,321
+stops,stop_name,ar,ثلاثاء الريسانة,321_RAIL
+stops,stop_name,ar,القصر الكبير,325
+stops,stop_name,ar,القصر الكبير,325_RAIL
+stops,stop_name,ar,سوق الاربعاء,337
+stops,stop_name,ar,سوق الاربعاء,337_RAIL
+stops,stop_name,ar,مشرع بلقصيري,339
+stops,stop_name,ar,مشرع بلقصيري,339_RAIL
+stops,stop_name,ar,سيدي قاسم,350
+stops,stop_name,ar,سيدي قاسم,350_RAIL
+stops,stop_name,ar,مكناس الامير,362
+stops,stop_name,ar,مكناس الامير,362_RAIL
+stops,stop_name,ar,مكناس,363
+stops,stop_name,ar,مكناس,363_RAIL
+stops,stop_name,ar,مكناس,363_COACH
+stops,stop_name,ar,سبع عيون,365
+stops,stop_name,ar,سبع عيون,365_RAIL
+stops,stop_name,ar,عين تاوجدات,367
+stops,stop_name,ar,عين تاوجدات,367_RAIL
+stops,stop_name,ar,فاس,380
+stops,stop_name,ar,فاس,380_RAIL
+stops,stop_name,ar,فاس,380_COACH
+stops,stop_name,ar,سيدي,406
+stops,stop_name,ar,سيدي,406_RAIL
+stops,stop_name,ar,عين سبيت,411
+stops,stop_name,ar,عين سبيت,411_RAIL
+stops,stop_name,ar,الطوابعة,413
+stops,stop_name,ar,الطوابعة,413_RAIL
+stops,stop_name,ar,مطماطة,417
+stops,stop_name,ar,مطماطة,417_RAIL
+stops,stop_name,ar,واد امليل,423
+stops,stop_name,ar,واد امليل,423_RAIL
+stops,stop_name,ar,تازة,431
+stops,stop_name,ar,تازة,431_RAIL
+stops,stop_name,ar,امسون,437
+stops,stop_name,ar,امسون,437_RAIL
+stops,stop_name,ar,كرسيف,441
+stops,stop_name,ar,كرسيف,441_RAIL
+stops,stop_name,ar,تاوريرت,451
+stops,stop_name,ar,تاوريرت,451_RAIL
+stops,stop_name,ar,العيون,459
+stops,stop_name,ar,العيون,459_RAIL
+stops,stop_name,ar,النعيمة,463
+stops,stop_name,ar,النعيمة,463_RAIL
+stops,stop_name,ar,بني وكيل,470
+stops,stop_name,ar,بني وكيل,470_RAIL
+stops,stop_name,ar,وجدة,490
+stops,stop_name,ar,وجدة,490_RAIL
+stops,stop_name,ar,اسفي,57
+stops,stop_name,ar,اسفي,57_RAIL
+stops,stop_name,ar,الجديدة,610
+stops,stop_name,ar,الجديدة,610_RAIL
+stops,stop_name,ar,أزمور توقف,625
+stops,stop_name,ar,أزمور توقف,625_RAIL
+stops,stop_name,ar,بني انصار المدينة,662
+stops,stop_name,ar,بني انصار المدينة,662_RAIL
+stops,stop_name,ar,الناظور المدينة,664
+stops,stop_name,ar,الناظور المدينة,664_RAIL
+stops,stop_name,ar,الناظور الجنوبية,666
+stops,stop_name,ar,الناظور الجنوبية,666_RAIL
+stops,stop_name,ar,سلوان,668
+stops,stop_name,ar,سلوان,668_RAIL
+stops,stop_name,ar,حاسي بركان,670
+stops,stop_name,ar,حاسي بركان,670_RAIL
+stops,stop_name,ar,ملك الويدان,674
+stops,stop_name,ar,ملك الويدان,674_RAIL
+stops,stop_name,ar,آسفي سوبراتور,730
+stops,stop_name,en,Safi (suprat.),730
+stops,stop_name,ar,الصويرة سوبراتور,740
+stops,stop_name,ar,أكادير تاسيلا سوبراتور,744
+stops,stop_name,ar,أكادير سوبراتور,745
+stops,stop_name,en,Agadir (suprat.),745
+stops,stop_name,ar,انزكان سوبراتور,747
+stops,stop_name,en,Inezgane (suprat.),747
+stops,stop_name,ar,تزنيت سوبراتور,750
+stops,stop_name,ar,بويزكارن سوبراتور,755
+stops,stop_name,ar,طاطا,757
+stops,stop_name,ar,كلميم سوبراتور,760
+stops,stop_name,ar,أسا سوبراتور,761
+stops,stop_name,ar,الزاك سوبراتور,762
+stops,stop_name,ar,اليوسفية,77
+stops,stop_name,ar,اليوسفية,77_RAIL
+stops,stop_name,ar,طنطان سوبراتور,770
+stops,stop_name,ar,العركوب سوبراتور,772
+stops,stop_name,ar,تشيكا سوبراتور,774
+stops,stop_name,ar,طنطان الميناء سوبراتور,775
+stops,stop_name,ar,لمهاريز سوبراتور,776
+stops,stop_name,ar,كاركارات سوبراتور,778
+stops,stop_name,ar,طرفاية سوبراتور,780
+stops,stop_name,ar,السمارة سوبراتور,785
+stops,stop_name,ar,العيون سوبراتور,790
+stops,stop_name,ar,العيون الميناء سوبراتور,791
+stops,stop_name,ar,بوجدور سوبراتور,794
+stops,stop_name,ar,الداخلة سوبراتور,796
+stops,stop_name,ar,بني ملال سوبراتور,800
+stops,stop_name,ar,تطوان سوبراتور,806
+stops,stop_name,ar,خنيفرة سوبراتور,818
+stops,stop_name,ar,مريرت سوبراتور,820
+stops,stop_name,ar,ورززات سوبراتور,825
+stops,stop_name,ar,قلعة مكونة سوبراتور,826
+stops,stop_name,ar,بومالن سوبراتور,828
+stops,stop_name,ar,تنغير سوبراتور,830
+stops,stop_name,ar,أكدز سوبراتور,832
+stops,stop_name,ar,زاكورة سوبراتور,834
+stops,stop_name,ar,تينجداد سوبراتور,840
+stops,stop_name,ar,كلميمة سوبراتور,844
+stops,stop_name,ar,الراشدية سوبراتور,860
+stops,stop_name,ar,أرفود سوبراتور,862
+stops,stop_name,ar,الريساني سوبراتور,864
+stops,stop_name,ar,مزروكة سوبراتور,870
+stops,stop_name,ar,شفشاون سوبراتور,888
+stops,stop_name,ar,الفنيدق سوبراتور,892
+stops,stop_name,ar,مارتيل سوبراتور,893

@@ -1,0 +1,11 @@
+route_id,line_ref,stop_id,stop_sequence,stop_name,stop_name_ar,lat,lon,city
+10002_200_303,Al Boraq,200_RAIL,1,Casa Voyageurs,,33.590467,-7.589582,oncf
+10002_200_303,Al Boraq,229_RAIL,2,Rabat Agdal,,34.001427,-6.857109,oncf
+10002_200_303,Al Boraq,250_RAIL,3,Kenitra,,34.251629,-6.581961,oncf
+10002_200_303,Al Boraq,303_RAIL,4,Tanger Ville,,35.768942,-5.784357,oncf
+1000_110_380,1000_110_380,380_COACH,1,Fes,,34.047331,-5.005321,oncf
+1000_110_380,1000_110_380,363_COACH,2,Meknes,,33.896794,-5.531882,oncf
+1000_110_380,1000_110_380,820,3,Mrirt (suprat.),,33.159958,-5.566196,oncf
+1000_110_380,1000_110_380,818,4,Khenifra (suprat.),,32.934147,-5.669181,oncf
+1000_110_380,1000_110_380,800,5,Beni-mellal,,32.336353,-6.35429,oncf
+1000_110_380,1000_110_380,110_COACH,6,Marrakech,,31.630631,-8.017179,oncf

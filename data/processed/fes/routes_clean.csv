@@ -1,0 +1,15 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+6361809,2,bus,Ligne 2: Bab Jiaf - Aouinat el Hajjaj,,,City Bus Fès,17.73,0,#E63946,fes
+6361810,3,bus,Ligne 3: Av d'Egypte - Complexe Ain Noqbi,,,City Bus Fès,9.25,2,#E63946,fes
+7415904,2,bus,Ligne 2: Aouinat el Hajjaj - Bab Jiaf,,,City Bus Fès,15.75,0,#E63946,fes
+7415983,3,bus,Ligne 3: Complexe Ain Noqbi - Av d'Egypte,,,City Bus Fès,12.98,2,#E63946,fes
+12448871,4,bus,Ligne 4:Lotissement My Driss II-Oued fes,,,City Bus Fès,10.93,11,#E63946,fes
+12448872,4,bus,Ligne 4:Oued fes-Lotissement My Driss II,,,City Bus Fès,14.53,11,#E63946,fes
+12459692,19,bus,Ligne 19 :Rcif-La gare ONCF,,,City Bus Fès,10.57,9,#E63946,fes
+12459693,19,bus,Ligne 19 :La gare ONCF-Rcif,,,City Bus Fès,5.02,9,#E63946,fes
+12459894,16,bus,Ligne 16 :La gare ONCF-Aeroport Saiss,,,City Bus Fès,38.11,9,#E63946,fes
+12459895,16,bus,Ligne 16:Aeroport Saiss-La gare ONCF Fes,,,City Bus Fès,38.36,10,#E63946,fes
+12467453,43,bus,Ligne 43: Ain Allah-La Gare ONCF,,,City Bus Fès,16.36,3,#E63946,fes
+12467454,43,bus,Ligne 43: La Gare ONCF-Ain Allah,,,City Bus Fès,34.24,3,#E63946,fes
+12471548,17,bus,Ligne 17 : Place Jbari <> Ain Chkef,,,City Bus Fès,11.36,8,#E63946,fes
+12471549,17,bus,Ligne 17 : Ain Chkef <> Place Jbari,,,City Bus Fès,28.8,8,#E63946,fes

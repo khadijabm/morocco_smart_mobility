@@ -1,0 +1,71 @@
+route_id,line_ref,stop_id,stop_sequence,stop_name,stop_name_ar,lat,lon,city
+T1,T1,66,1,Sidi Moumen Terminus,,33.586647,-7.501958,casablanca
+T1,T1,43,2,Ennassim,,33.584639,-7.504737,casablanca
+T1,T1,58,3,Mohammed Zefzaf,,33.582128,-7.509011,casablanca
+T1,T1,40,4,Centre De Maintenance,,33.579344,-7.513379,casablanca
+T1,T1,29,5,Hôpital Sidi Moumen,,33.576404,-7.517978,casablanca
+T1,T1,34,6,Attacharouk,,33.574052,-7.524465,casablanca
+T1,T1,59,7,Okba Ibn Nafii,,33.573007,-7.532854,casablanca
+T1,T1,45,8,Forces Auxiliaires,,33.5748,-7.539628,casablanca
+T1,T1,53,9,Hay Raja,,33.576612,-7.548226,casablanca
+T1,T1,71,10,Ibn Tachfine,,33.580715,-7.562997,casablanca
+T1,T1,57,11,Hay Mohammadi,,33.585144,-7.566664,casablanca
+T1,T1,33,12,Achouhada,,33.588742,-7.56782,casablanca
+T1,T1,35,13,Ali Yaata,,33.591476,-7.569933,casablanca
+T1,T1,46,14,Grande Ceinture,,33.590609,-7.572976,casablanca
+T1,T1,30,15,Anciens Abattoirs,,33.591181,-7.579402,casablanca
+T1,T1,37,16,Bahmad,,33.59408,-7.587257,casablanca
+T1,T1,22,17,Casa Voyageurs,,33.59062,-7.592358,casablanca
+T1,T1,73,18,Place Al Yassir,,33.592837,-7.596692,casablanca
+T1,T1,64,19,La Résistance,,33.593433,-7.602797,casablanca
+T1,T1,42,20,Mohamed Diouri,,33.593613,-7.607416,casablanca
+T1,T1,55,21,Marché Central,,33.594459,-7.612105,casablanca
+T1,T1,63,22,Place Des Nations Unies,,33.594889,-7.618149,casablanca
+T1,T1,62,23,Place Mohammed V,,33.589746,-7.619919,casablanca
+T1,T1,50,24,Avenue Hassan Ii,,33.584151,-7.623075,casablanca
+T1,T1,52,25,Les Hôpitaux,,33.579969,-7.624865,casablanca
+T1,T1,44,26,Faculté De Médecine,,33.574639,-7.625807,casablanca
+T1,T1,31,27,Abdelmoumen,,33.570892,-7.62597,casablanca
+T1,T1,61,28,Croisement Abd El Moumen,,33.56967,-7.62602,casablanca
+T1,T1,36,29,Bachkou,,33.564119,-7.627425,casablanca
+T1,T1,56,30,Mekka,,33.558359,-7.629648,casablanca
+T1,T1,49,31,Gare Oasis,,33.55497,-7.631016,casablanca
+T1,T1,60,32,Panoramique,,33.547339,-7.631964,casablanca
+T1,T1,72,33,Technopark,,33.544749,-7.63806,casablanca
+T1,T1,74,34,Zenith,,33.540917,-7.643435,casablanca
+T1,T1,47,35,Gare Casa Sud,,33.542217,-7.6511,casablanca
+T1,T1,17,36,Facultés,,33.54573,-7.65761,casablanca
+T1,T1,100,37,Laymoune,,33.540164,-7.666361,casablanca
+T1,T1,99,38,Lissasfa Terminus,,33.535258,-7.669981,casablanca
+T2,T2,78,1,Sidi Bernoussi Terminus,,33.610125,-7.509822,casablanca
+T2,T2,80,2,Abi Dar El Ghafari,,33.606614,-7.518053,casablanca
+T2,T2,81,3,Gare De Ain Sbaa,,33.607444,-7.524403,casablanca
+T2,T2,82,4,Préfecture Ain Sbaa,,33.602133,-7.530003,casablanca
+T2,T2,83,5,Al Amane,,33.599183,-7.532944,casablanca
+T2,T2,84,6,Al Wifaq,,33.595686,-7.538122,casablanca
+T2,T2,85,7,Dar Laman,,33.593836,-7.557414,casablanca
+T2,T2,86,8,Carrières Centrales,,33.592719,-7.564481,casablanca
+T2,T2,87,9,Kissariat Hay Mohammadi,,33.587125,-7.563622,casablanca
+T2,T2,88,10,Mdakra,,33.581275,-7.563372,casablanca
+T2,T2,89,11,Hay Adil,,33.579272,-7.568178,casablanca
+T2,T2,91,12,Derb Milan,,33.57205,-7.580811,casablanca
+T2,T2,92,13,Hay El Farah,,33.571639,-7.586414,casablanca
+T2,T2,93,14,Derb Sultan,,33.572092,-7.595917,casablanca
+T2,T2,94,15,Place Sraghna,,33.569625,-7.602231,casablanca
+T2,T2,95,16,El Fida,,33.566475,-7.607325,casablanca
+T2,T2,96,17,2 Mars,,33.569097,-7.612592,casablanca
+T2,T2,97,18,Hermitage,,33.569186,-7.617908,casablanca
+T2,T2,98,19,Anoual,,33.569419,-7.625025,casablanca
+T2,T2,61,20,Croisement Abd El Moumen,,33.56967,-7.62602,casablanca
+T2,T2,41,21,Derb Ghalef,,33.570059,-7.631693,casablanca
+T2,T2,65,22,Riviera,,33.570943,-7.636231,casablanca
+T2,T2,48,23,Ghandi,,33.56855,-7.64492,casablanca
+T2,T2,38,24,Beauséjour,,33.564245,-7.648021,casablanca
+T2,T2,70,25,Anfa Clubs,,33.561018,-7.653188,casablanca
+T2,T2,68,26,Place Financière,,33.562307,-7.660902,casablanca
+T2,T2,67,27,Abdellah Ben Cherif,,33.565833,-7.660272,casablanca
+T2,T2,39,28,Cité De L'Air,,33.568323,-7.664376,casablanca
+T2,T2,32,29,Sidi Abderrahmane,,33.572274,-7.669556,casablanca
+T2,T2,51,30,Hay Hassani,,33.576567,-7.672932,casablanca
+T2,T2,54,31,Littoral,,33.580927,-7.674802,casablanca
+T2,T2,5,32,Ain Diab Plage Terminus,,33.587608,-7.68095,casablanca

@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version,feed_contact_email,feed_contact_url
+"oncf-gtfs (unofficial, from oncf-voyages.ma data)",https://github.com/orhazal/oncf-gtfs-unofficial,fr,20260818,20280818,2026-08-18,contact@oncf.ma,https://www.oncf2255.ma/

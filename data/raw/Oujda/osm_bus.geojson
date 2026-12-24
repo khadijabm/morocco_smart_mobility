@@ -1,0 +1,227 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-23T23:49:35Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/3109095124",
+      "properties": {
+        "@id": "node/3109095124",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Place de la Gare",
+        "name:fr": "Place de la Gare",
+        "public_transport": "stop_position"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9228302,
+          34.6813067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3239980486",
+      "properties": {
+        "@id": "node/3239980486",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9116669,
+          34.6783922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3241848585",
+      "properties": {
+        "@id": "node/3241848585",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "network": "Mobilys Oujda",
+        "operator": "Equinox Transport",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9192865,
+          34.7008544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3246263959",
+      "properties": {
+        "@id": "node/3246263959",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9390789,
+          34.6573668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3260812335",
+      "properties": {
+        "@id": "node/3260812335",
+        "highway": "bus_stop",
+        "local_ref": "20",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9058004,
+          34.6712774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3623191482",
+      "properties": {
+        "@id": "node/3623191482",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "@relations": [
+          {
+            "role": "",
+            "rel": 5325777,
+            "reltags": {
+              "public_transport:version": "2",
+              "ref": "19",
+              "route": "bus",
+              "type": "route"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9066364,
+          34.6801902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3623193716",
+      "properties": {
+        "@id": "node/3623193716",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "@relations": [
+          {
+            "role": "",
+            "rel": 5325780,
+            "reltags": {
+              "public_transport:version": "2",
+              "ref": "18",
+              "route": "bus",
+              "type": "route"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.906855,
+          34.6801772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3623200691",
+      "properties": {
+        "@id": "node/3623200691",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "@relations": [
+          {
+            "role": "",
+            "rel": 5325783,
+            "reltags": {
+              "public_transport:version": "2",
+              "ref": "19",
+              "route": "bus",
+              "type": "route"
+            }
+          },
+          {
+            "role": "",
+            "rel": 5325784,
+            "reltags": {
+              "public_transport:version": "2",
+              "ref": "18",
+              "route": "bus",
+              "type": "route"
+            }
+          },
+          {
+            "role": "",
+            "rel": 5325785,
+            "reltags": {
+              "public_transport:version": "2",
+              "ref": "13",
+              "route": "bus",
+              "type": "route"
+            }
+          },
+          {
+            "role": "",
+            "rel": 5325786,
+            "reltags": {
+              "public_transport:version": "2",
+              "ref": "12",
+              "route": "bus",
+              "type": "route"
+            }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9014593,
+          34.6793203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5665223488",
+      "properties": {
+        "@id": "node/5665223488",
+        "bench": "yes",
+        "highway": "bus_stop",
+        "shelter": "yes",
+        "source": "Kaart Ground Survey 2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9270357,
+          34.6757777
+        ]
+      }
+    }
+  ]
+}

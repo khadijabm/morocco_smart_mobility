@@ -1,0 +1,23 @@
+area_id,area_name
+area_139,Settat
+area_183,Berrechid
+area_187,Bouskoura
+area_190,Aeroport Med V
+area_191,Casa Oasis
+area_192,Facultes
+area_194,Ennassim
+area_200,Casa Voyageurs
+area_206,Casa Port
+area_213,Ain Sebaa
+area_217,Mohammedia
+area_221,Bouznika
+area_223,Skhirat
+area_227,Temara
+area_228,Rabat Riad
+area_229,Rabat Agdal
+area_231,Rabat Ville
+area_237,Sale
+area_238,Sale Tabriquet
+area_250,Kenitra
+area_610,El Jadida
+area_625,Azemmour Halte

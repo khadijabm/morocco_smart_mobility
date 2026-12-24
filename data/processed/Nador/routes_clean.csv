@@ -1,0 +1,29 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+12411376,L4,bus,L4 T. Place Shabiba - hay al matar( bourourou),T. Place Shabiba,hay al matar( bourourou),Vectalia Bus Nador,6.96,17,#E63946,Nador
+12411377,L4,bus,L4 hay al matar( bourourou) - T. Place Shabiba,hay al matar( bourourou),T. Place Shabiba,Vectalia Bus Nador,7.42,16,#E63946,Nador
+12415207,L23,bus,L23 Nador - Aeroport Nador(Aroui)( Airbus),Nador,Aeroport Nador(Aroui),Vectalia Bus Nador,26.26,6,#E63946,Nador
+12415208,L23,bus,L23 Aeroport Nador(Aroui) - Nador( Airbus),Aeroport Nador(Aroui),Nador,Vectalia Bus Nador,26.22,6,#E63946,Nador
+12418214,L20,bus,L20 Nador-Farkhana,Nador,Farkhana,Vectalia Bus Nador,21.99,37,#E63946,Nador
+12418215,L20,bus,L20 Farkhana-Nador,Farkhana,Nador,Vectalia Bus Nador,31.23,36,#E63946,Nador
+12423241,L19,bus,L19 Bni Ensar-Terminus Place Shabiba,Bni Ensar,Nador,Vectalia Bus Nador,12.57,17,#E63946,Nador
+12423242,L19,bus,L19 Terminus Place Shabiba-Bni Ensar,Nador,Bni Ensar,Vectalia Bus Nador,12.4,19,#E63946,Nador
+12428752,L26,bus,L26 Zaio-cité université-Terminus Place Shabiba,Zaio,Selouane,Vectalia Bus Nador,73.19,52,#E63946,Nador
+12428753,L26,bus,L26 Terminus Place Shabiba-cité université-Zaio,Terminus Place Shabiba,Zaio,Vectalia Bus Nador,41.85,55,#E63946,Nador
+14554664,L1,bus,L1 Terminus Place Shabiba - Oulad Boutayeb,Oulad Boutayeb,Nador,Vectalia Bus Nador,4.64,13,#E63946,Nador
+14554665,L1,bus,L1 Oulad Boutayeb-Terminus Place Shabiba,Nador,Oulad Boutayeb,Vectalia Bus Nador,4.18,13,#E63946,Nador
+14554718,L2,bus,L2 Terminus Place Shabiba-Barraka,Nador,Barraka,Vectalia Bus Nador,5.19,14,#E63946,Nador
+14554719,L2,bus,L2 Barraka - Terminus Place Shabiba,Barraka,Nador,Vectalia Bus Nador,3.23,10,#E63946,Nador
+14554787,L3,bus,L3 Nador-Arid III,Nador,Arid III,Vectalia Bus Nador,6.94,16,#E63946,Nador
+14554788,L3,bus,L3 Arid III - Nador,Arid III,Nador,Vectalia Bus Nador,6.18,16,#E63946,Nador
+14561515,L21,bus,L21 Nador-Selouane,Nador,Selouane,Vectalia Bus Nador,18.11,34,#E63946,Nador
+14561516,L21,bus,L21 Selouane-Nador,Selouane,Nador,Vectalia Bus Nador,30.24,37,#E63946,Nador
+14561693,L8,bus,L8 Nador-Arekmane,Nador,Arekmane,Vectalia Bus Nador,35.24,18,#E63946,Nador
+14561694,L8,bus,L8 Arekmane-Nador,Arekmane,Nador,Vectalia Bus Nador,26.64,27,#E63946,Nador
+14562495,L15,bus,L15 Nador-Zeghangane,Nador,Zeghangane,Vectalia Bus Nador,9.85,22,#E63946,Nador
+14562496,L15,bus,L15 Zeghangane- Terminus Place Shabiba,Zeghangane,Nador,Vectalia Bus Nador,9.18,23,#E63946,Nador
+14563408,L7,bus,L7 Nador-Taouima,Nador,Taouima,Vectalia Bus Nador,10.38,22,#E63946,Nador
+14563409,L7,bus,L7 Taouima-Nador,Taouima,Nador,Vectalia Bus Nador,9.85,23,#E63946,Nador
+14563546,L22,bus,L22 Aroui-Nador,Aroui,Nador,Vectalia Bus Nador,29.72,46,#E63946,Nador
+14563547,L22,bus,L22 Terminus Place Shabiba-Aroui,Nador,Aroui,Vectalia Bus Nador,29.8,45,#E63946,Nador
+18112999,L4B,bus,L4B Terminus Nador Vectalia - hay al matar(bourourou),T. Nador Vectalia,hay al matar(bourourou),Vectalia Bus Nador,4.56,10,#E63946,Nador
+18113000,L4B,bus,L4B hay al matar- bourourou - Terminus Nador Vectalia,hay al matar(bourourou),T. Nador Vectalia,Vectalia Bus Nador,4.61,10,#E63946,Nador

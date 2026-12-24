@@ -1,0 +1,12 @@
+stop_id,stop_name,stop_name_ar,lat,lon,lines,modes,routes_count,has_shelter,has_bench,city
+3107794427,Arrêt 3107794427,,34.712055,-1.887514,,bus,0,False,False,Oujda
+3109095124,Place de la Gare,,34.681307,-1.92283,,bus,0,False,False,Oujda
+3239980486,Arrêt 3239980486,,34.678392,-1.911667,,bus,0,False,False,Oujda
+3241848585,Arrêt 3241848585,,34.700854,-1.919286,,bus,0,False,False,Oujda
+3246263959,Arrêt 3246263959,,34.657367,-1.939079,,bus,0,False,False,Oujda
+3250227063,Arrêt 3250227063,,34.715016,-1.884666,,bus,0,False,False,Oujda
+3260812335,Arrêt 3260812335,,34.671277,-1.9058,,bus,0,False,False,Oujda
+3623191482,Arrêt 3623191482,,34.68019,-1.906636,,bus,0,False,False,Oujda
+3623193716,Arrêt 3623193716,,34.680177,-1.906855,,bus,0,False,False,Oujda
+3623200691,Arrêt 3623200691,,34.67932,-1.901459,,bus,0,False,False,Oujda
+5665223488,Arrêt 5665223488,,34.675778,-1.927036,,bus,0,True,True,Oujda

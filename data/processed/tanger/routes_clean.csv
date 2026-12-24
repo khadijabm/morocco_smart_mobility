@@ -1,0 +1,98 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+6013839,L10,bus,Dradeb-Z. I. Mghogha,Dradeb,Z. I. Mghogha,ALSA TANGER,9.22,22,#E63946,tanger
+6304295,L1,bus,Beni Makada-Boukhalef,Cinema Tarik,Cite Universitaire,ALSA TANGER,21.02,20,#E63946,tanger
+6304296,L1B,bus,Beni Makada-Mesnana-Boukhalef,Cinema Tarik,Cite Universitaire,ALSA TANGER,17.95,23,#E63946,tanger
+6315952,L2,bus,Gare Ferroviaire -Boukhalef,Gare Ferroviaire,Cite Universitaire,ALSA TANGER,23.79,33,#E63946,tanger
+6316024,L2A,bus,Castilla-Jbilat,,,ALSA TANGER,14.3,29,#E63946,tanger
+6316148,L4,bus,Iberia-Rahrah,,,ALSA TANGER,11.45,4,#E63946,tanger
+6316150,L5,bus,Iberia-Mediouna,Maison de Juennes,Mediouna,ALSA TANGER,11.74,22,#E63946,tanger
+6318564,L16,bus,Castilla-El Mnar,Castilla,Dchar M'nar,ALSA TANGER,11.82,22,#E63946,tanger
+6324236,L6,bus,Badriwen-Iberia,Badriwen,Iberia,ALSA TANGER,12.89,29,#E63946,tanger
+6324237,L7,bus,Iberia-Ahlan,Iberia,Hotel Ahlan,ALSA TANGER,10.96,29,#E63946,tanger
+6330573,L9A,bus,Dradeb-Gzenaya,Dradeb,Gzenaya,ALSA TANGER,27.91,31,#E63946,tanger
+6330593,L13,bus,Marjane Ikhlass-Gare Ferroviaire,Doha Ikhlass,Gare Ferroviaire,ALSA TANGER,15.72,17,#E63946,tanger
+7418114,L2A,bus,Jbilat-Castilla,,,ALSA TANGER,14.25,28,#E63946,tanger
+7418258,L1B,bus,Boukhalef-Mesnana-Beni Makada,Cite Universitaire,Cinema Tarik,ALSA TANGER,10.25,23,#E63946,tanger
+7418371,L1,bus,Boukhalef-Beni Makada,Cite Universitaire,Cinema Tarik,ALSA TANGER,18.86,20,#E63946,tanger
+7418444,L2,bus,Boukhalef-Gare Ferroviaire,Cite Universitaire,Gare Ferroviaire,ALSA TANGER,13.22,33,#E63946,tanger
+7418645,L6,bus,Iberia-Badriwen,Hopital Italien,Badriwen,ALSA TANGER,11.82,28,#E63946,tanger
+7418890,L9A,bus,Gzenaya-Dradeb,Gzenaya,Dradeb,ALSA TANGER,27.77,31,#E63946,tanger
+7418907,L10,bus,Z. I. Mghogha-Dradeb,Z. I. Mghogha,Dradeb,ALSA TANGER,9.27,22,#E63946,tanger
+7418962,L7,bus,Ahlan-Iberia,Hotel Ahlan,Iberia,ALSA TANGER,10.89,31,#E63946,tanger
+7418985,L4,bus,Rahrah-Iberia,,,ALSA TANGER,12.24,3,#E63946,tanger
+7419049,L16,bus,El Mnar-Castilla,Dchar M'nar,Castilla,ALSA TANGER,12.02,22,#E63946,tanger
+7419063,L5,bus,Mediouna-Iberia,Mediouna,Maison des Juenes,ALSA TANGER,11.85,22,#E63946,tanger
+7419088,L13,bus,Gare Ferroviaire-Marjane Ikhlass,Gare Ferroviaire,Doha Ikhlass,ALSA TANGER,13.75,14,#E63946,tanger
+7419478,L18,bus,Iberia-Mghogha Sghera,Hopital Italiene,Souk Mghoga,ALSA TANGER,7.88,15,#E63946,tanger
+7419518,L18,bus,Mghogha Sghera-Iberia,Souk Mghouga,Iberia,ALSA TANGER,11.21,16,#E63946,tanger
+7420624,LI16,bus,LI16 Melloussa-Castilla,Melloussa,Castilla,ALSA TANGER,27.54,41,#E63946,tanger
+7420625,LI16,bus,LI16 Castilla-Melloussa,Castilla,Melloussa,ALSA TANGER,27.82,41,#E63946,tanger
+7420884,LI9,bus,LI9 Gare Ferroviaire-Sidi Hssain,Gare Ferroviaire,Sidi Hssain,ALSA TANGER,37.16,45,#E63946,tanger
+7421287,L9,bus,Gzenaya-Gare Routière,,,ALSA TANGER,0.01,0,#E63946,tanger
+7422176,LI10,bus,LI10 Iberia-Bougdour,Iberia,Ain Dalia,ALSA TANGER,43.89,46,#E63946,tanger
+7422199,LI10,bus,LI10 Bougdour-Iberia,Bougdour,Iberia,ALSA TANGER,41.43,46,#E63946,tanger
+7422247,LI11,bus,LI11 Iberia-Had El Garbia,Iberia,Okros(Had El Garbia),ALSA TANGER,53.06,47,#E63946,tanger
+7422275,LI11,bus,LI11 Had El Garbia-Iberia,Okros(Had El Garbia),Iberia,ALSA TANGER,74.29,47,#E63946,tanger
+7423321,L11,bus,Dradeb-Aouama,Dradeb,Chriaa 1,ALSA TANGER,15.45,39,#E63946,tanger
+7423546,L11,bus,Aouama-Dradeb,Chriaa 1,Dradeb,ALSA TANGER,15.34,39,#E63946,tanger
+7424220,L12,bus,Iberia-El Mers,Iberia,Pharmacie Maha,ALSA TANGER,11.4,34,#E63946,tanger
+7424261,L12,bus,El Mers-Iberia,Pharmacie Maha,Iberia,ALSA TANGER,11.23,35,#E63946,tanger
+7425104,L14,bus,Iberia-Sania,Hopital Italien,Hrarech,ALSA TANGER,11.1,20,#E63946,tanger
+7425154,L14,bus,Sania-Iberia,Hrarech,Iberia,ALSA TANGER,16.79,21,#E63946,tanger
+7425200,LI5,bus,LI5 Iberia-Nouinouich,Iberia,Nouinouich,ALSA TANGER,14.17,26,#E63946,tanger
+7425451,LI5,bus,LI5 Nouinouich-Iberia,Nouinouich,Iberia,ALSA TANGER,14.13,26,#E63946,tanger
+7425496,L17,bus,Mesnana-Marshan,Mesnana,Cemetiere Marshan,ALSA TANGER,8.78,23,#E63946,tanger
+7426017,L17,bus,Marshan-Mesnana,Cemetiere Marshan,Mesnana,ALSA TANGER,7.42,19,#E63946,tanger
+14619021,L3,bus,Beni Makada-Iberia,Hay Assalam,Iberia,ALSA TANGER,5.29,16,#E63946,tanger
+14619022,L3,bus,Iberia-Beni Makada,Iberia,Hay Assalam,ALSA TANGER,5.3,16,#E63946,tanger
+14638667,LI9,bus,LI9 Sidi Hssain-Gare Ferroviaire,Sidi Hssain,Gare Ferroviaire,ALSA TANGER,37.41,44,#E63946,tanger
+14638834,LI19,bus,LI19 Boukhalef-Ibn Batouta,Cite Universitaire,Ibn Khaldoun,ALSA TANGER,20.94,24,#E63946,tanger
+14638835,LI19,bus,LI19 Ibn Batouta-Boukhalef,Ibn Khaldoun,Cite Universitaire,ALSA TANGER,12.95,20,#E63946,tanger
+14638913,L20,bus,Tanja Balia-Boukhalef,Circo Malabata,Bouhkalef,ALSA TANGER,29.6,37,#E63946,tanger
+14638914,L20,bus,Boukhalef-Tanja Balia,Boukhalef,Circo Malabata,ALSA TANGER,21.88,35,#E63946,tanger
+14639919,L21,bus,Dradeb-Boukhalef,Dradeb,Cite Universitaire,ALSA TANGER,10.66,20,#E63946,tanger
+14639920,L21,bus,Boukhalef-Dradeb,Cite Universitaire,Dradeb,ALSA TANGER,10.56,20,#E63946,tanger
+14640067,L23,bus,Castilla-Ain Mechlawa,Castilla,Ain Mechlawa,ALSA TANGER,28.88,26,#E63946,tanger
+14640068,L23,bus,Ain Mechlawa-Castilla,Ain Mechlawa,Castilla,ALSA TANGER,21.79,26,#E63946,tanger
+14640187,L26,bus,Castilla-Achakkar,Castilla,Mediouna Soufla,ALSA TANGER,26.61,30,#E63946,tanger
+14640188,L26,bus,Achakkar-Castilla,Mediouna Soufla,Castilla,ALSA TANGER,17.19,31,#E63946,tanger
+14641392,L27,bus,Castilla-Aouama,Castilla,Pont Dchar(Aouma),ALSA TANGER,9.46,22,#E63946,tanger
+14641393,L27,bus,Aouama-Castilla,Pont Dchar(Aouma),Castilla,ALSA TANGER,9.61,22,#E63946,tanger
+14642078,L30,bus,Boukhalef-Aouama-Gare Ferroviaire,Boukhalef,Gare Ferroviaire,ALSA TANGER,17.08,32,#E63946,tanger
+14642079,L30,bus,Gare Ferroviaire-Aouama-Boukhalef,Gare Ferroviaire,Boukhalef,ALSA TANGER,18.28,34,#E63946,tanger
+14642243,L20B,bus,Complexe Hassani-Gare Ferroviaire,Complexe Hassani,Gare Ferroviaire,ALSA TANGER,11.25,22,#E63946,tanger
+14642244,L20B,bus,Gare Ferroviaire-Complexe Hassani,Gare Ferroviaire,Complexe Hassani,ALSA TANGER,12.39,23,#E63946,tanger
+14642299,L8,bus,Hawma L'Ouad - L'Kharba,Sania Wikaia,Residence Vertes,ALSA TANGER,20.09,27,#E63946,tanger
+14642300,L8,bus,L'Kharba – Hawma L'Ouad,Residence Vertes,Sania Wikaia,ALSA TANGER,11.04,26,#E63946,tanger
+14642413,L4B,bus,Iberia-Hawmat Jbala,Mosquee Mohamed V,Bobana Terminus,ALSA TANGER,5.94,17,#E63946,tanger
+14642414,L4B,bus,Hawmat Jbala-Iberia,,,ALSA TANGER,6.12,17,#E63946,tanger
+14642529,LI3,bus,LI3 Gare Ferroviaire-Port Tanger Med,Gare Ferroviaire,Port Tanger Med,ALSA TANGER,69.98,51,#E63946,tanger
+14642530,LI3,bus,LI3 Port Tanger Med-Gare Ferroviaire,Port Tanger Med,Hotel Ibis,ALSA TANGER,40.89,53,#E63946,tanger
+14643366,LI12,bus,LI12 Gare Ferroviaire-Ksar Sghir,Gare Ferroviaire,Ksar Sghir,ALSA TANGER,35.1,40,#E63946,tanger
+14643367,LI12,bus,LI12 Ksar Sghir-Gare Ferroviaire,Ksar Sghir,Hotel Ibis,ALSA TANGER,34.75,40,#E63946,tanger
+14643578,LI8,bus,LI8 Castilla-Sguedla,Castilla,Sguedla,ALSA TANGER,40.7,38,#E63946,tanger
+14643579,LI8,bus,LI8 Sguedla-Castilla,Sguedla,Castilla,ALSA TANGER,42.59,38,#E63946,tanger
+14644121,LI17,bus,LI17 Castilla-Al Menzla,Castilla,Jbel Lahbib(Al Menzla),ALSA TANGER,87.69,56,#E63946,tanger
+14644122,LI17,bus,LI17 Al Menzla-Castilla,Jbel Lahbib(Al Menzla),Castilla,ALSA TANGER,82.1,49,#E63946,tanger
+14645622,LI1,bus,LI1 Casabarata-Sidi Hssain,Casabarata(Hatim Tai),Sidi Hssain,ALSA TANGER,15.85,36,#E63946,tanger
+14645623,LI1,bus,LI1 Sidi Hssain-Casabarata,Sidi Hssain,Casabarata(Hatim Tai),ALSA TANGER,15.91,36,#E63946,tanger
+14645678,LI6,bus,LI6 Daimouss-Castilla,Daimouss,Castilla,ALSA TANGER,14.75,34,#E63946,tanger
+14645679,LI6,bus,LI6 Castilla-Daimouss,Castilla,Daimouss,ALSA TANGER,17.5,36,#E63946,tanger
+14647868,LI2,bus,LI2 Castilla-Asilah,Castilla,Gare routière d'Assilah,ALSA TANGER,84.33,49,#E63946,tanger
+14647869,LI2,bus,LI2 Asilah-Castilla,Gare routière d'Assilah,Castilla,ALSA TANGER,83.77,46,#E63946,tanger
+14648013,LI14,bus,LI14 Chaouia-Cinema Tarik,Chaouia,Cinema Tarik,ALSA TANGER,18.85,36,#E63946,tanger
+14648014,LI14,bus,LI14 Cinema Tarik-Chaouia,Cinema Tarik,Chaouia,ALSA TANGER,18.94,38,#E63946,tanger
+14648593,LI13,bus,LI13 Gare Ferroviaire-Sebt Zinat,Gare Ferroviaire,Sebt Zinat,ALSA TANGER,23.09,41,#E63946,tanger
+14648594,LI13,bus,LI13 Sebt Zinat-Gare Ferroviaire,Sebt Zinat,Gare Ferroviaire,ALSA TANGER,22.68,41,#E63946,tanger
+14648595,LI4,bus,LI4 Gare Ferroviaire-Dar Chaoui,Gare Ferroviaire,Mosquee Dar Chaoui,ALSA TANGER,39.43,49,#E63946,tanger
+14648596,LI4,bus,LI4 Dar Chaoui-Gare Ferroviaire,Mosquee Dar Chaoui,Gare Ferroviaire,ALSA TANGER,39.06,49,#E63946,tanger
+14648643,LI7,bus,LI7 Castilla-Z.I.Cherafat,Castilla,Z.I.Cherafat,ALSA TANGER,23.26,34,#E63946,tanger
+14648644,LI7,bus,LI7 Z.I.Cherafat-Castilla,Z.I.Cherafat,Castilla,ALSA TANGER,22.9,36,#E63946,tanger
+18190044,AE,bus,Gare Ferroviaire-Aeroport Ibn Batouta (Tanger),Gare Ferroviaire,Aeroport Ibn Batouta (Tanger),ALSA TANGER,27.04,7,#E63946,tanger
+18190045,AE,bus,Aeroport Ibn Batouta (Tanger) - Gare Ferroviaire,Aeroport Ibn Batouta (Tanger),Gare Ferroviaire,ALSA TANGER,26.65,7,#E63946,tanger
+18194577,L28,bus,Parc Riad Tetouan-Marjane Ikhlass,Parc Riad Tetouan,Marjane Ikhlass,ALSA TANGER,9.46,21,#E63946,tanger
+18194578,L28,bus,Marjane Ikhlass - Parc Riad Tetouan,Marjane Ikhlass,Parc Riad Tetouan,ALSA TANGER,9.52,22,#E63946,tanger
+18219083,LI18,bus,LI18 Gare Ferroviaire-CHU,Gare Ferroviaire,CHU,ALSA TANGER,36.31,25,#E63946,tanger
+18219084,LI18,bus,LI18 CHU - Gare Ferroviaire,CHU,Gare Ferroviaire,ALSA TANGER,35.86,27,#E63946,tanger
+18220497,LI24,bus,LI4B Castilla - Dar Chaoui,Castilla,Mosquee Dar Chaoui,ALSA TANGER,40.43,58,#E63946,tanger
+18220498,LI24,bus,LI4B Dar Chaoui - Castilla,Mosquee Dar Chaoui,Castilla,ALSA TANGER,40.37,58,#E63946,tanger

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morocco Smart Mobility — Itinéraires multimodaux</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="style.css?v=2" />
+</head>
+
+<body>
+  <div id="map" role="application" aria-label="Carte interactive du réseau national"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Planificateur d'itinéraire">
+    <div class="sidebar-handle-row">
+      <button type="button" class="sheet-toggle" id="sheetToggle" aria-expanded="true"
+        aria-label="Réduire ou agrandir le panneau">
+        <span class="sheet-bar"></span>
+      </button>
+    </div>
+
+    <header class="sidebar-header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 6v6" />
+            <path d="M16 6v6" />
+            <path d="M4 12h16" />
+            <rect x="4" y="3" width="16" height="15" rx="3" />
+            <circle cx="8.5" cy="15" r="1" />
+            <circle cx="15.5" cy="15" r="1" />
+            <path d="M7 18l-2 3" />
+            <path d="M17 18l2 3" />
+          </svg>
+        </div>
+        <div>
+          <h1>Morocco Smart Mobility</h1>
+          <p class="subtitle">Train, Tramway &amp; Bus • Planificateur</p>
+        </div>
+      </div>
+      <span class="api-status" id="apiStatus" title="Vérification de l'API...">
+        <span class="status-dot"></span>
+        <span class="status-label">API</span>
+      </span>
+    </header>
+
+    <div class="sidebar-body">
+      <form id="routeForm" class="search-card" novalidate>
+        <div class="inputs-stack">
+          <div class="input-group">
+            <label for="fromInput" class="sr-only">Départ</label>
+            <span class="pin-dot pin-from" aria-hidden="true"></span>
+            <div class="autocomplete">
+              <input id="fromInput" type="text" placeholder="Arrêt de départ (ex. Rabat Ville)" autocomplete="off"
+                aria-autocomplete="list" aria-controls="fromSuggestions" />
+              <ul id="fromSuggestions" class="suggestions" role="listbox" hidden></ul>
+            </div>
+            <button type="button" class="icon-btn clear-btn" id="clearFromBtn" title="Effacer le départ"
+              aria-label="Effacer le départ" hidden>
+              &times;
+            </button>
+            <button type="button" class="icon-btn pick-btn" id="pickFromBtn" title="Choisir le départ sur la carte"
+              aria-label="Choisir le départ sur la carte" aria-pressed="false">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M12 2v4M12 18v4M2 12h4M18 12h4" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="connector-row">
+            <span class="connector-line" aria-hidden="true"></span>
+            <button type="button" class="swap-btn" id="swapBtn" title="Inverser départ et arrivée"
+              aria-label="Inverser départ et arrivée">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 16V4m0 0L3 8m4-4l4 4" />
+                <path d="M17 8v12m0 0l4-4m-4 4l-4-4" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="input-group">
+            <label for="toInput" class="sr-only">Arrivée</label>
+            <span class="pin-dot pin-to" aria-hidden="true"></span>
+            <div class="autocomplete">
+              <input id="toInput" type="text" placeholder="Arrêt d'arrivée (ex. Casa Voyageurs)" autocomplete="off"
+                aria-autocomplete="list" aria-controls="toSuggestions" />
+              <ul id="toSuggestions" class="suggestions" role="listbox" hidden></ul>
+            </div>
+            <button type="button" class="icon-btn clear-btn" id="clearToBtn" title="Effacer l'arrivée"
+              aria-label="Effacer l'arrivée" hidden>
+              &times;
+            </button>
+            <button type="button" class="icon-btn pick-btn" id="pickToBtn" title="Choisir l'arrivée sur la carte"
+              aria-label="Choisir l'arrivée sur la carte" aria-pressed="false">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M12 2v4M12 18v4M2 12h4M18 12h4" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="options-row">
+          <div class="option-field">
+            <label for="departureTime">Heure de départ</label>
+            <input type="time" id="departureTime" value="08:00" />
+          </div>
+          <div class="option-field">
+            <label for="criterionSelect">Critère</label>
+            <select id="criterionSelect">
+              <option value="time">Plus rapide</option>
+              <option value="transfers">Moins de corresp.</option>
+              <option value="walk">Moins de marche</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="map-hint" id="mapHint">
+          Astuce : cliquez sur la carte pour sélectionner l'arrêt le plus proche.
+        </p>
+
+        <button type="submit" class="btn btn-primary" id="computeBtn">
+          Calculer l'itinéraire
+        </button>
+
+        <div class="secondary-actions">
+          <button type="button" class="btn btn-secondary" id="toggleNetworkBtn" aria-pressed="false">
+            Afficher le réseau
+          </button>
+          <button type="button" class="btn btn-ghost" id="resetBtn">
+            Réinitialiser
+          </button>
+        </div>
+      </form>
+
+      <div id="alertBox" class="alert" role="alert" hidden></div>
+
+      <section id="resultsSection" class="results-card" hidden aria-live="polite">
+        <div class="compare-tabs" id="compareTabs" role="tablist" aria-label="Comparaison des critères">
+          <button type="button" class="compare-tab active" data-criterion="time" role="tab" aria-selected="true">
+            <span class="tab-title">Rapide</span>
+            <span class="tab-meta" id="compareTimeMeta">—</span>
+          </button>
+          <button type="button" class="compare-tab" data-criterion="transfers" role="tab" aria-selected="false">
+            <span class="tab-title">Corresp.</span>
+            <span class="tab-meta" id="compareTransfersMeta">—</span>
+          </button>
+          <button type="button" class="compare-tab" data-criterion="walk" role="tab" aria-selected="false">
+            <span class="tab-title">Marche</span>
+            <span class="tab-meta" id="compareWalkMeta">—</span>
+          </button>
+        </div>
+
+        <div class="time-banner" id="timeBanner" hidden>
+          Départ <strong id="summaryDeparture">—</strong> • Arrivée estimée <strong id="summaryArrival">—</strong>
+        </div>
+
+        <div class="summary-grid">
+          <div class="kpi">
+            <span class="kpi-value" id="summaryDuration">—</span>
+            <span class="kpi-label">Durée</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-value" id="summaryDistance">—</span>
+            <span class="kpi-label">Distance</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-value" id="summaryTransfers">—</span>
+            <span class="kpi-label">Corresp.</span>
+          </div>
+        </div>
+
+        <h2 class="section-title">Étapes du trajet</h2>
+        <ol id="segmentsList" class="segments-list"></ol>
+
+        <details class="steps-details" id="stepsDetails">
+          <summary>Voir tous les arrêts (<span id="stepsCount">0</span>)</summary>
+          <ol id="stepsList" class="steps-list"></ol>
+        </details>
+      </section>
+
+      <section class="perturbations-card" id="perturbationsSection">
+        <div class="perturbations-header">
+          <h2 class="section-title">Perturbations (Arrêts fermés)</h2>
+          <span class="legend-count" id="perturbationsCount">0</span>
+        </div>
+        <div class="perturbation-form">
+          <input id="perturbationStopInput" type="text" placeholder="Ex: stop_id à fermer" />
+          <button type="button" class="btn btn-danger-sm" id="addPerturbationBtn">Fermer</button>
+        </div>
+        <ul id="perturbationsList" class="perturbations-list"></ul>
+      </section>
+
+      <section id="networkLegend" class="network-legend" hidden>
+        <div class="legend-header">
+          <span class="legend-title">Réseau National</span>
+          <span class="legend-count" id="networkCount">0 lignes</span>
+        </div>
+        <div class="legend-chips">
+          <span class="legend-chip"><span class="swatch swatch-train"></span>Train</span>
+          <span class="legend-chip"><span class="swatch swatch-tram"></span>Tramway</span>
+          <span class="legend-chip"><span class="swatch swatch-bus"></span>Bus</span>
+          <span class="legend-chip"><span class="swatch swatch-walk"></span>Marche</span>
+        </div>
+      </section>
+    </div>
+  </aside>
+
+  <div class="map-pick-banner" id="mapPickBanner" hidden>
+    <span id="mapPickText">Cliquez sur la carte</span>
+    <button type="button" id="cancelPickBtn">Annuler</button>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js?v=2"></script>
+</body>
+
+</html>

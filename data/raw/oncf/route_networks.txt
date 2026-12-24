@@ -1,0 +1,5 @@
+network_id,route_id
+TNR,48_139_206
+TNR,48_190_206
+TNR,48_206_250
+TNR,48_206_610

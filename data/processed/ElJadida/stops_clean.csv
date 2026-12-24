@@ -1,0 +1,225 @@
+stop_id,stop_name,stop_name_ar,lat,lon,lines,modes,routes_count,has_shelter,has_bench,city
+1415786939,Ahfir,,33.257349,-8.504481,L1;L10;L19;L5;L6,bus,5,False,False,ElJadida
+10047598918,L1-L6-L19 Ouled Saad,,33.205629,-8.492661,L1;L19;L6,bus,3,False,False,ElJadida
+10047667271,Jabrane Khalil Jabrane,,33.244346,-8.478177,L5,bus,1,False,False,ElJadida
+10047667272,Jabrane Khalil Jabrane,,33.244533,-8.478382,L5,bus,1,False,False,ElJadida
+10047667285,Sidi Mesbah,,33.245556,-8.459878,L5,bus,1,False,False,ElJadida
+10047783677,L6 Avenue Khalil Jabrane,,33.226568,-8.493437,19;L1;L19;L6,bus,4,False,False,ElJadida
+10047783678,L6 Avenue Khalil Jabrane,,33.226596,-8.493193,L1;L19;L6,bus,3,False,False,ElJadida
+10047850118,Douar Lachhab,,33.230043,-8.470667,10;L10,bus,2,False,False,ElJadida
+10048411121,Gare Routière,,33.245557,-8.499477,14;L10;L19;L6,bus,4,False,False,ElJadida
+10048411128,Mohammed Trii,,33.259304,-8.507106,1;17;L1;L19,bus,4,False,False,ElJadida
+10048411129,Mohammed Trii,,33.259131,-8.507127,L1;L19,bus,2,False,False,ElJadida
+10048411130,Fqih Mohammed Errifi,,33.258677,-8.510119,1;17;L1;L19,bus,4,False,False,ElJadida
+10048411132,Hopital Mohammed V,,33.251156,-8.510566,L19,bus,1,False,False,ElJadida
+10048411134,Complexe Artisanal,,33.248153,-8.508934,L19,bus,1,False,False,ElJadida
+10048411135,Bank Al Maghreb,,33.250738,-8.502142,10;12;18;19;2;6;L10;L19;L5;L6,bus,10,False,False,ElJadida
+10048411156,Place de France,,33.242472,-8.498481,10;12;18;19;2;6;L10;L19;L6,bus,9,False,False,ElJadida
+11397081676,Hay Salam,,33.225357,-8.499968,,bus,0,False,False,ElJadida
+11397081677,Hay Salam,,33.225427,-8.498575,1,bus,1,False,False,ElJadida
+11397081678,Centrale Laitière,,33.224159,-8.492937,1;12;19;2;6;L1;L19;L6,bus,8,False,False,ElJadida
+11397081679,Centrale Laitière,,33.22445,-8.49285,L1;L19;L6,bus,3,False,False,ElJadida
+11397735179,Sidi Yahya,,33.241176,-8.497847,19;4;6;L10;L19;L6,bus,6,False,False,ElJadida
+11397735180,Sidi Yahya,,33.240121,-8.497167,L19;L6,bus,2,False,False,ElJadida
+11401877050,Cité Universitaire,,33.224879,-8.483506,14,bus,1,False,False,ElJadida
+11401877051,Cité Universitaire,,33.224358,-8.48311,18,bus,1,False,False,ElJadida
+11401877052,El Boustane,,33.230099,-8.487809,14;4,bus,2,False,False,ElJadida
+11401877053,El Boustane,,33.230401,-8.487835,12;18;2,bus,3,False,False,ElJadida
+11403217342,Ariha,,33.232833,-8.492814,4;6;L19;L6,bus,4,False,False,ElJadida
+11403217343,Bir Anzarane,,33.233092,-8.493522,19;L19;L6,bus,3,False,False,ElJadida
+12007165565,Marjane,,33.225182,-8.529786,1,bus,1,False,False,ElJadida
+12007165566,Marjane,,33.225218,-8.529267,,bus,0,False,False,ElJadida
+12007165567,Najmat Al Janoub,,33.237122,-8.532076,,bus,0,False,False,ElJadida
+12007165568,Najmat Al Janoub,,33.237352,-8.532103,1;14;17,bus,3,False,False,ElJadida
+12018069577,Quartier Industrielle,,33.211352,-8.49321,L1;L19;L6,bus,3,False,False,ElJadida
+12018069579,El Jadida Sud,,33.217683,-8.4921,L1;L19;L6,bus,3,False,False,ElJadida
+12018069580,El Jadida Sud,,33.217529,-8.492318,1;12;19;2;6;L1;L19;L6,bus,8,False,False,ElJadida
+12018069581,El Gaour El Haj Abbas,,33.226998,-8.516772,,bus,0,False,False,ElJadida
+12018069582,El Gaour El Haj Abbas,,33.226726,-8.515955,1,bus,1,False,False,ElJadida
+12018069583,Al Alya,,33.230566,-8.52772,,bus,0,False,False,ElJadida
+12018069584,Al Alya,,33.230612,-8.527872,1,bus,1,False,False,ElJadida
+12018069585,Ibrahim Al Khalil,,33.235575,-8.533549,,bus,0,False,False,ElJadida
+12018069593,Falora,,33.248405,-8.517125,,bus,0,False,False,ElJadida
+12018069594,Falora,,33.248653,-8.517007,1;14;17,bus,3,False,False,ElJadida
+12018069595,Grand Taxi,,33.250558,-8.514822,L1,bus,1,False,False,ElJadida
+12018069596,Grand Taxi,,33.250304,-8.515317,1;17;L1,bus,3,False,False,ElJadida
+12018069597,Qadi Ayyad,,33.25136,-8.514452,L1,bus,1,False,False,ElJadida
+12018069598,Qadi Ayyad,,33.251422,-8.514557,1;17;L1,bus,3,False,False,ElJadida
+12124100569,Douar Lachhab,,33.230176,-8.470746,L10,bus,1,False,False,ElJadida
+12128761718,Ibrahim El Khalil,,33.235153,-8.534331,,bus,0,False,False,ElJadida
+12128761719,Al Bahara (Nord),,33.233461,-8.536472,,bus,0,False,False,ElJadida
+12128761720,Al Bahara (Nord),,33.233527,-8.536701,14;17,bus,2,False,False,ElJadida
+12135930989,Hypodrome Lalla Malika,,33.244759,-8.462882,L5,bus,1,False,False,ElJadida
+12135930990,Hypodrome Lalla Malika,,33.243905,-8.466361,L5,bus,1,False,False,ElJadida
+12135930991,Aquaparc,,33.243679,-8.4697,4;L5,bus,2,False,False,ElJadida
+12136013804,Plage Deauville,,33.244011,-8.488481,L5,bus,1,False,False,ElJadida
+12136013805,Plage Deauville,,33.244185,-8.486757,L5,bus,1,False,False,ElJadida
+12136045504,Place de France,,33.242522,-8.498332,14;L10;L19;L6,bus,4,False,False,ElJadida
+12136045505,Poste Central,,33.251204,-8.502251,14;L10;L19;L5;L6,bus,5,False,False,ElJadida
+12136045506,Avenue FAR,,33.247535,-8.500736,10;12;18;19;2;6;L10;L19;L6,bus,9,False,False,ElJadida
+12136045507,Avenue FAR,,33.249025,-8.501275,14;L10;L19;L6,bus,4,False,False,ElJadida
+12136045508,Gare Routière,,33.245232,-8.499473,10;12;18;19;2;6;L10;L19;L6,bus,9,False,False,ElJadida
+12136045509,Avenue Errafii,,33.250467,-8.503659,L19,bus,1,False,False,ElJadida
+12136646378,Ahfir,,33.257477,-8.504263,1;10;12;17;18;19;2;6;L1;L10;L19;L5;L6,bus,13,False,False,ElJadida
+12136676287,Lalla Zahra,,33.253336,-8.514716,L1,bus,1,False,False,ElJadida
+12136676288,Lalla Zahra,,33.253199,-8.514805,1;17;L1,bus,3,False,False,ElJadida
+12136676290,Al Khiyari,,33.255638,-8.514952,L1,bus,1,False,False,ElJadida
+13019585007,Mellah,,33.257885,-8.502995,1;10;12;17;18;19;2;6;L1;L10;L19;L5;L6,bus,13,False,False,ElJadida
+13019585008,Stade El Aabdi,,33.240891,-8.494316,14;L10,bus,2,False,False,ElJadida
+13019585009,Stade El Aabdi,,33.240759,-8.494366,10;12;18;2;L10,bus,5,False,False,ElJadida
+13019585010,OFPPT,,33.239243,-8.490989,10;12;18;2;L10,bus,5,False,False,ElJadida
+13019585011,OFPPT,,33.239151,-8.489934,14;L10,bus,2,False,False,ElJadida
+13019585012,Avenue Al Massira,,33.237031,-8.483529,14;L10,bus,2,False,False,ElJadida
+13019585013,Sidi Moussa,,33.236372,-8.483335,12;18;2;L10,bus,4,False,False,ElJadida
+13019585014,Sidi Moussa,,33.236357,-8.483066,14;4;L10,bus,3,False,False,ElJadida
+13019585015,El Bathaa,,33.233852,-8.485191,12;18;2,bus,3,False,False,ElJadida
+13019585016,Faculté des Sciences,,33.226533,-8.486099,18,bus,1,False,False,ElJadida
+13019585017,Faculté des Sciences,,33.226532,-8.485909,14,bus,1,False,False,ElJadida
+13019714558,Cimetière El Ghorba,,33.221479,-8.477462,18,bus,1,False,False,ElJadida
+13019714559,Cimetière El Ghorba,,33.221582,-8.477107,14,bus,1,False,False,ElJadida
+13019714560,Centre El Ghorba,,33.220385,-8.474699,14,bus,1,False,False,ElJadida
+13019714561,Centre El Ghorba,,33.220287,-8.47487,18,bus,1,False,False,ElJadida
+13019714562,El Ghorba Sud,,33.218787,-8.472194,14,bus,1,False,False,ElJadida
+13019714563,El Ghorba Sud,,33.218685,-8.472411,18,bus,1,False,False,ElJadida
+13032546976,Barq Allil,,33.259092,-8.506327,L1;L19,bus,2,False,False,ElJadida
+13032546977,Fqih Mohammed Errifi,,33.258748,-8.510005,L1;L19,bus,2,False,False,ElJadida
+13032546978,Lalla Meryem,,33.25582,-8.511466,1;17;L1;L19,bus,4,False,False,ElJadida
+13032546979,Lalla Meryem,,33.256115,-8.511206,L1;L19,bus,2,False,False,ElJadida
+13032546980,Al Khiyari,,33.2559,-8.51436,1;17;L1,bus,3,False,False,ElJadida
+13032546981,Derb Belafkih,,33.25507,-8.515084,1;17;L1,bus,3,False,False,ElJadida
+13032546982,Résidence Oualidia,,33.24568,-8.51956,,bus,0,False,False,ElJadida
+13032546983,Bir Anzarane,,33.247412,-8.518185,1;14;17,bus,3,False,False,ElJadida
+13032546984,L'Océan,,33.24293,-8.523427,1;14;17,bus,3,False,False,ElJadida
+13032546985,L'Océan,,33.242639,-8.523522,,bus,0,False,False,ElJadida
+13032546986,Essaada,,33.239854,-8.529114,1;14;17,bus,3,False,False,ElJadida
+13032546987,Essaada,,33.239936,-8.528593,,bus,0,False,False,ElJadida
+13032568092,Ibrahim El Khalil,,33.235302,-8.534469,14;17,bus,2,False,False,ElJadida
+13032568094,Al Bahara,,33.231357,-8.539147,,bus,0,False,False,ElJadida
+13033983446,Bir Anzarane,,33.232795,-8.493322,L19;L6,bus,2,False,False,ElJadida
+13033983447,Ben Badis,,33.22873,-8.49361,L1;L19;L6,bus,3,False,False,ElJadida
+13033983448,Ben Badis,,33.228224,-8.493809,19;L1;L19;L6,bus,4,False,False,ElJadida
+13033983449,Hajja Izza,,33.236213,-8.494573,L19;L6,bus,2,False,False,ElJadida
+13033983450,Hajja Izza,,33.236444,-8.494936,19;4;6;L19;L6,bus,5,False,False,ElJadida
+13039405288,L'Université,,33.229056,-8.488584,12,bus,1,False,False,ElJadida
+13040989637,Ariha,,33.233024,-8.492764,L19;L6,bus,2,False,False,ElJadida
+13040989640,Les Facultés,,33.22992,-8.488513,4;6,bus,2,False,False,ElJadida
+13040989641,Les Facultés,,33.230061,-8.488383,,bus,0,False,False,ElJadida
+13040989645,Abouab Al Madina,,33.207486,-8.492774,12;19;6;L1;L19;L6,bus,6,False,False,ElJadida
+13047945100,Douar Dahhak,,33.232902,-8.530394,1,bus,1,False,False,ElJadida
+13047992401,Douar Dahhak,,33.233009,-8.530274,,bus,0,False,False,ElJadida
+13047992402,Al Alya 2,,33.226605,-8.532011,1,bus,1,False,False,ElJadida
+13047992403,Al Alya 2,,33.226809,-8.531864,,bus,0,False,False,ElJadida
+13047992406,Hay Al Matar,,33.228303,-8.524792,,bus,0,False,False,ElJadida
+13047992407,Hay Al Matar,,33.228327,-8.524613,1,bus,1,False,False,ElJadida
+13047992408,Rond-Point El Gaour,,33.227251,-8.520165,1;L1,bus,2,False,False,ElJadida
+13047992409,Rond-Point El Gaour,,33.227535,-8.520497,L1,bus,1,False,False,ElJadida
+13047992411,Najd,,33.225673,-8.507742,,bus,0,False,False,ElJadida
+13047992412,Najd,,33.225436,-8.507081,1,bus,1,False,False,ElJadida
+13047992413,Ibrahim Al Khalil,,33.235433,-8.533676,1,bus,1,False,False,ElJadida
+13048128005,Haras National,,33.244064,-8.477505,L5,bus,1,False,False,ElJadida
+13048128006,Haras National,,33.244083,-8.476725,4;L5,bus,2,False,False,ElJadida
+13048128007,Aquaparc,,33.243815,-8.469738,L5,bus,1,False,False,ElJadida
+13056178261,Avenue Hassan 2,,33.251626,-8.504523,14;L19,bus,2,False,False,ElJadida
+13056178262,Plateau,,33.248394,-8.510251,14;L19,bus,2,False,False,ElJadida
+13056178263,Stade Lach'hab,,33.248856,-8.514689,14;L1,bus,2,False,False,ElJadida
+13056188940,Complexe Artisanal,,33.248031,-8.509168,L19,bus,1,False,False,ElJadida
+13056188941,Hopital Mohammed V,,33.251137,-8.510633,L19,bus,1,False,False,ElJadida
+13090819689,Khalil Jabrane,,33.236653,-8.483295,10;L10,bus,2,False,False,ElJadida
+13090819690,Floride,,33.23363,-8.478343,10;L10,bus,2,False,False,ElJadida
+13090819691,Floride,,33.233165,-8.477143,L10,bus,1,False,False,ElJadida
+13090819692,Al Fadl,,33.230951,-8.472318,L10,bus,1,False,False,ElJadida
+13039405272,Arrêt 13039405272,,32.968975,-8.491394,12,bus,1,False,False,ElJadida
+13039405274,Arrêt 13039405274,,32.975569,-8.489675,12,bus,1,False,False,ElJadida
+13039405276,Arrêt 13039405276,,32.988395,-8.488441,12,bus,1,False,False,ElJadida
+10048411160,Arrêt 10048411160,,33.067585,-8.509218,19;L19,bus,2,False,False,ElJadida
+13034079068,Arrêt 13034079068,,33.073257,-8.505162,19;L19,bus,2,False,False,ElJadida
+13034079065,Arrêt 13034079065,,33.07786,-8.498964,19;L19,bus,2,False,False,ElJadida
+13039405279,Arrêt 13039405279,,33.047976,-8.479021,12,bus,1,False,False,ElJadida
+13039405281,Arrêt 13039405281,,33.08084,-8.47512,12,bus,1,False,False,ElJadida
+13034079059,Arrêt 13034079059,,33.096777,-8.478672,19;L19,bus,2,False,False,ElJadida
+13039405282,Arrêt 13039405282,,33.096319,-8.47831,12;L19,bus,2,False,False,ElJadida
+13034079062,Arrêt 13034079062,,33.111316,-8.483052,12;19;L19,bus,3,False,False,ElJadida
+13034079064,Arrêt 13034079064,,33.120318,-8.484572,12;19;L19,bus,3,False,False,ElJadida
+13034079056,Arrêt 13034079056,,33.13826,-8.48211,12;19;L19,bus,3,False,False,ElJadida
+13034079057,Arrêt 13034079057,,33.134126,-8.482919,12;19;L19,bus,3,False,False,ElJadida
+13034079054,Arrêt 13034079054,,33.142989,-8.480901,12;19;L19,bus,3,False,False,ElJadida
+13039405284,Arrêt 13039405284,,33.150415,-8.479973,12;19;L19,bus,3,False,False,ElJadida
+13032575508,Arrêt 13032575508,,33.194577,-8.593624,17,bus,1,False,False,ElJadida
+13032575509,Arrêt 13032575509,,33.193934,-8.592032,17,bus,1,False,False,ElJadida
+13032575510,Arrêt 13032575510,,33.194042,-8.592001,2,bus,1,False,False,ElJadida
+13049241330,Arrêt 13049241330,,33.194705,-8.59361,2,bus,1,False,False,ElJadida
+13049241331,Arrêt 13049241331,,33.19626,-8.592452,2,bus,1,False,False,ElJadida
+12131578196,Arrêt 12131578196,,33.19368,-8.588244,2,bus,1,False,False,ElJadida
+12131578197,Arrêt 12131578197,,33.193604,-8.588503,17,bus,1,False,False,ElJadida
+13032575511,Arrêt 13032575511,,33.191931,-8.586469,17,bus,1,False,False,ElJadida
+13032575512,Arrêt 13032575512,,33.1922,-8.58658,2,bus,1,False,False,ElJadida
+13032575502,Arrêt 13032575502,,33.199731,-8.586358,17,bus,1,False,False,ElJadida
+13032575504,Arrêt 13032575504,,33.198594,-8.58883,17,bus,1,False,False,ElJadida
+13032575505,Arrêt 13032575505,,33.198484,-8.588573,2,bus,1,False,False,ElJadida
+13032575506,Arrêt 13032575506,,33.197697,-8.590394,17,bus,1,False,False,ElJadida
+13032575507,Arrêt 13032575507,,33.197732,-8.590256,2,bus,1,False,False,ElJadida
+13049241332,Arrêt 13049241332,,33.198532,-8.588325,2,bus,1,False,False,ElJadida
+13049241327,Arrêt 13049241327,,33.193326,-8.581211,2,bus,1,False,False,ElJadida
+13049241329,Arrêt 13049241329,,33.191137,-8.584934,2,bus,1,False,False,ElJadida
+13032568099,Arrêt 13032568099,,33.1988,-8.580426,17,bus,1,False,False,ElJadida
+13032575501,Arrêt 13032575501,,33.199057,-8.583185,17,bus,1,False,False,ElJadida
+13032568097,Arrêt 13032568097,,33.198532,-8.575622,17,bus,1,False,False,ElJadida
+13049241324,Arrêt 13049241324,,33.188506,-8.564624,2,bus,1,False,False,ElJadida
+13049241322,Arrêt 13049241322,,33.186204,-8.548985,2,bus,1,False,False,ElJadida
+13049241316,Arrêt 13049241316,,33.17742,-8.508399,2,bus,1,False,False,ElJadida
+13049241320,Arrêt 13049241320,,33.184476,-8.536742,2,bus,1,False,False,ElJadida
+13049241318,Arrêt 13049241318,,33.178882,-8.522289,2,bus,1,False,False,ElJadida
+12018069573,Arrêt 12018069573,,33.196395,-8.493725,1;12;19;2;6;L19,bus,6,False,False,ElJadida
+12128761727,Arrêt 12128761727,,33.209753,-8.562328,17,bus,1,False,False,ElJadida
+12128761725,Arrêt 12128761725,,33.21317,-8.558487,17,bus,1,False,False,ElJadida
+12128761723,Arrêt 12128761723,,33.21715,-8.554221,17,bus,1,False,False,ElJadida
+13032568095,Arrêt 13032568095,,33.223753,-8.548014,17,bus,1,False,False,ElJadida
+12128761717,Arrêt 12128761717,,33.227523,-8.544342,14;17,bus,2,False,False,ElJadida
+12018069578,Arrêt 12018069578,,33.212597,-8.493511,1;12;19;2;6;L1;L19;L6,bus,8,False,False,ElJadida
+13032568093,Arrêt 13032568093,,33.231232,-8.539672,14;17,bus,2,False,False,ElJadida
+10048411161,Arrêt 10048411161,,33.161423,-8.481055,12;19;L19,bus,3,False,False,ElJadida
+13033983453,Arrêt 13033983453,,33.169614,-8.487223,12;19;L19,bus,3,False,False,ElJadida
+13033983451,Arrêt 13033983451,,33.173847,-8.488017,12;19;L19,bus,3,False,False,ElJadida
+12018062167,Arrêt 12018062167,,33.180492,-8.489926,1;12;19;6;L19,bus,5,False,False,ElJadida
+13049241315,Arrêt 13049241315,,33.180286,-8.490031,2;L19,bus,2,False,False,ElJadida
+10048411159,Arrêt 10048411159,,33.190067,-8.491948,1;12;19;2;6;L19,bus,6,False,False,ElJadida
+12018069570,Arrêt 12018069570,,33.186998,-8.491431,1;12;19;2;6;L19,bus,6,False,False,ElJadida
+12018069572,Arrêt 12018069572,,33.192276,-8.492511,1;12;19;2;6;L19,bus,6,False,False,ElJadida
+13039405287,Arrêt 13039405287,,33.194128,-8.493091,1;12;19;2;6;L19,bus,6,False,False,ElJadida
+13040989646,Arrêt 13040989646,,33.193619,-8.492665,12;19;6;L19,bus,4,False,False,ElJadida
+12018069576,Arrêt 12018069576,,33.202479,-8.493207,1;12;19;2;6;L19,bus,6,False,False,ElJadida
+13019714582,Arrêt 13019714582,,33.188665,-8.447984,18,bus,1,False,False,ElJadida
+13019714585,Arrêt 13019714585,,33.184405,-8.442805,18,bus,1,False,False,ElJadida
+13019714573,Arrêt 13019714573,,33.195823,-8.457215,18,bus,1,False,False,ElJadida
+13019714571,Arrêt 13019714571,,33.1996,-8.459852,18,bus,1,False,False,ElJadida
+13019714576,Arrêt 13019714576,,33.192254,-8.453249,18,bus,1,False,False,ElJadida
+13019804313,Arrêt 13019804313,,33.174065,-8.430147,18,bus,1,False,False,ElJadida
+13019804319,Arrêt 13019804319,,33.169497,-8.414848,18,bus,1,False,False,ElJadida
+13019804315,Arrêt 13019804315,,33.171148,-8.420339,18,bus,1,False,False,ElJadida
+13019804317,Arrêt 13019804317,,33.168069,-8.410713,18,bus,1,False,False,ElJadida
+13019804321,Arrêt 13019804321,,33.164519,-8.401764,18,bus,1,False,False,ElJadida
+13019804311,Arrêt 13019804311,,33.178695,-8.434338,18,bus,1,False,False,ElJadida
+13090819696,Arrêt 13090819696,,33.200469,-8.419492,10,bus,1,False,False,ElJadida
+13090819699,Arrêt 13090819699,,33.180604,-8.394224,10,bus,1,False,False,ElJadida
+13090819698,Arrêt 13090819698,,33.192,-8.412002,10,bus,1,False,False,ElJadida
+10047598920,Arrêt 10047598920,,33.205047,-8.492947,1;12;19;2;6;L1;L19;L6,bus,8,False,False,ElJadida
+13040989644,Arrêt 13040989644,,33.207325,-8.492936,1;12;19;2;6;L1;L19;L6,bus,8,False,False,ElJadida
+13019714570,Arrêt 13019714570,,33.211864,-8.468634,18,bus,1,False,False,ElJadida
+13090819693,Arrêt 13090819693,,33.216336,-8.443674,10,bus,1,False,False,ElJadida
+10047667284,Arrêt 10047667284,,33.245465,-8.459558,4;L5,bus,2,False,False,ElJadida
+12135930985,Arrêt 12135930985,,33.248968,-8.444259,4;L5,bus,2,False,False,ElJadida
+12135930987,Arrêt 12135930987,,33.248731,-8.447533,4;L5,bus,2,False,False,ElJadida
+12135921690,Arrêt 12135921690,,33.251913,-8.436593,L5,bus,1,False,False,ElJadida
+12135921691,Arrêt 12135921691,,33.251829,-8.436008,4;L5,bus,2,False,False,ElJadida
+13048128008,Arrêt 13048128008,,33.255806,-8.414711,4,bus,1,False,False,ElJadida
+13006715886,Arrêt 13006715886,,33.261804,-8.398007,4,bus,1,False,False,ElJadida
+13048128010,Arrêt 13048128010,,33.267886,-8.387244,4,bus,1,False,False,ElJadida
+13006715888,Arrêt 13006715888,,33.270859,-8.379091,4,bus,1,False,False,ElJadida
+13048128015,Arrêt 13048128015,,33.276977,-8.364706,4,bus,1,False,False,ElJadida
+13006715889,Arrêt 13006715889,,33.281232,-8.35776,4,bus,1,False,False,ElJadida
+13006715891,Arrêt 13006715891,,33.28286,-8.354059,4,bus,1,False,False,ElJadida
+13006715893,Arrêt 13006715893,,33.285376,-8.348775,4,bus,1,False,False,ElJadida
+13048128016,Arrêt 13048128016,,33.286569,-8.348247,4,bus,1,False,False,ElJadida
+13048128018,Arrêt 13048128018,,33.290367,-8.346477,4,bus,1,False,False,ElJadida
+6983565800,Arrêt 6983565800,,33.291032,-8.342289,4,bus,1,False,False,ElJadida
+13048128019,Arrêt 13048128019,,33.290621,-8.342604,4,bus,1,False,False,ElJadida

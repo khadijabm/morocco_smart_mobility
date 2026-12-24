@@ -1,0 +1,1545 @@
+city,lat,lon,mode,name,stop_id,stop_name
+tetouan,35.7703198,-5.8084488,bus,Arrêt node_29829910,tetouan_bus_node_29829910,Arrêt node_29829910
+tetouan,35.6009742,-5.3045793,bus,Arrêt node_287804755,tetouan_bus_node_287804755,Arrêt node_287804755
+tetouan,35.6191833,-5.2728941,bus,Arrêt node_287805280,tetouan_bus_node_287805280,Arrêt node_287805280
+tetouan,35.5650983,-5.3450069,bus,Arrêt node_287807440,tetouan_bus_node_287807440,Arrêt node_287807440
+tetouan,35.5771762,-5.3071776,bus,Arrêt node_287808446,tetouan_bus_node_287808446,Arrêt node_287808446
+tetouan,35.5807629,-5.2902191,bus,Arrêt node_287808452,tetouan_bus_node_287808452,Arrêt node_287808452
+tetouan,35.5634433,-5.2496322,bus,Arrêt node_287808472,tetouan_bus_node_287808472,Arrêt node_287808472
+tetouan,35.5506804,-5.2426685,bus,Arrêt node_287808480,tetouan_bus_node_287808480,Arrêt node_287808480
+tetouan,35.6155891,-5.2751715,bus,Arrêt node_321434826,tetouan_bus_node_321434826,Arrêt node_321434826
+tetouan,35.7498789,-5.3462789,bus,Arrêt node_332030255,tetouan_bus_node_332030255,Arrêt node_332030255
+tetouan,35.7497952,-5.3464107,bus,Arrêt node_332031496,tetouan_bus_node_332031496,Arrêt node_332031496
+tetouan,35.7707865,-5.8120321,bus,Arrêt node_371691318,tetouan_bus_node_371691318,Arrêt node_371691318
+tetouan,35.7169342,-5.8043936,bus,Arrêt node_371708423,tetouan_bus_node_371708423,Arrêt node_371708423
+tetouan,35.7739756,-5.8169827,bus,Arrêt node_371727499,tetouan_bus_node_371727499,Arrêt node_371727499
+tetouan,35.7772272,-5.8197346,bus,Arrêt node_371728192,tetouan_bus_node_371728192,Arrêt node_371728192
+tetouan,35.7595825,-5.8128863,bus,Arrêt node_372531086,tetouan_bus_node_372531086,Arrêt node_372531086
+tetouan,35.7261796,-5.8040177,bus,Arrêt node_372880931,tetouan_bus_node_372880931,Arrêt node_372880931
+tetouan,35.7373231,-5.805316,bus,Arrêt node_378508712,tetouan_bus_node_378508712,Arrêt node_378508712
+tetouan,35.5860834,-5.3477357,bus,Arrêt node_389783911,tetouan_bus_node_389783911,Arrêt node_389783911
+tetouan,35.5692772,-5.3821657,bus,Arrêt node_389783943,tetouan_bus_node_389783943,Arrêt node_389783943
+tetouan,35.5265569,-5.230612,bus,Arrêt node_389795912,tetouan_bus_node_389795912,Arrêt node_389795912
+tetouan,35.5083292,-5.1566863,bus,Arrêt node_389799935,tetouan_bus_node_389799935,Arrêt node_389799935
+tetouan,35.7827827,-5.7594042,bus,Arrêt node_421414881,tetouan_bus_node_421414881,Arrêt node_421414881
+tetouan,35.7727416,-5.7754615,bus,Arrêt node_421414928,tetouan_bus_node_421414928,Arrêt node_421414928
+tetouan,35.757005,-5.8106314,bus,Arrêt node_421423009,tetouan_bus_node_421423009,Arrêt node_421423009
+tetouan,35.7462807,-5.8077576,bus,Arrêt node_421424190,tetouan_bus_node_421424190,Arrêt node_421424190
+tetouan,35.7507469,-5.8092129,bus,Arrêt node_421424195,tetouan_bus_node_421424195,Arrêt node_421424195
+tetouan,35.7519206,-5.8012304,bus,Arrêt node_421425869,tetouan_bus_node_421425869,Arrêt node_421425869
+tetouan,35.74459,-5.8071367,bus,Arrêt node_421427547,tetouan_bus_node_421427547,Arrêt node_421427547
+tetouan,35.7718724,-5.7961852,bus,Arrêt node_424019040,tetouan_bus_node_424019040,Arrêt node_424019040
+tetouan,35.8414041,-5.3550585,bus,Arrêt node_554181904,tetouan_bus_node_554181904,Arrêt node_554181904
+tetouan,35.6027526,-5.3362522,bus,Arrêt node_554370445,tetouan_bus_node_554370445,Arrêt node_554370445
+tetouan,35.8900544,-5.3190283,bus,Juan Pablo II - Puente del Cristo,tetouan_bus_node_566450739,Juan Pablo II - Puente del Cristo
+tetouan,35.5604857,-5.3710179,bus,Gare Routière,tetouan_bus_node_566450850,Gare Routière
+tetouan,35.4346451,-5.3908143,bus,Arrêt node_655283935,tetouan_bus_node_655283935,Arrêt node_655283935
+tetouan,35.3387297,-5.3633624,bus,Arrêt node_655284066,tetouan_bus_node_655284066,Arrêt node_655284066
+tetouan,35.6009022,-5.3044908,bus,Arrêt node_655295690,tetouan_bus_node_655295690,Arrêt node_655295690
+tetouan,35.6150899,-5.2792499,bus,Arrêt node_655295731,tetouan_bus_node_655295731,Arrêt node_655295731
+tetouan,35.5887407,-5.3243237,bus,Arrêt node_655295774,tetouan_bus_node_655295774,Arrêt node_655295774
+tetouan,35.5724895,-5.3554024,bus,Arrêt node_1017273066,tetouan_bus_node_1017273066,Arrêt node_1017273066
+tetouan,35.5553568,-5.4012635,bus,Arrêt node_1017273087,tetouan_bus_node_1017273087,Arrêt node_1017273087
+tetouan,35.5578836,-5.4086946,bus,Arrêt node_1017273135,tetouan_bus_node_1017273135,Arrêt node_1017273135
+tetouan,35.5507316,-5.3607535,bus,Arrêt node_1017273216,tetouan_bus_node_1017273216,Arrêt node_1017273216
+tetouan,35.5554311,-5.3812608,bus,Arrêt node_1017273247,tetouan_bus_node_1017273247,Arrêt node_1017273247
+tetouan,35.5551165,-5.3789462,bus,Arrêt node_1017273340,tetouan_bus_node_1017273340,Arrêt node_1017273340
+tetouan,35.5591713,-5.3846565,bus,Arrêt node_1017273393,tetouan_bus_node_1017273393,Arrêt node_1017273393
+tetouan,35.574723,-5.3450578,bus,Arrêt node_1017273817,tetouan_bus_node_1017273817,Arrêt node_1017273817
+tetouan,35.5570632,-5.3524259,bus,Arrêt node_1017273934,tetouan_bus_node_1017273934,Arrêt node_1017273934
+tetouan,35.5571972,-5.3835711,bus,Arrêt node_1017274012,tetouan_bus_node_1017274012,Arrêt node_1017274012
+tetouan,35.5561936,-5.392203,bus,Arrêt node_1017274066,tetouan_bus_node_1017274066,Arrêt node_1017274066
+tetouan,35.5503268,-5.3690629,bus,Arrêt node_1017274237,tetouan_bus_node_1017274237,Arrêt node_1017274237
+tetouan,35.5523007,-5.3673685,bus,Arrêt node_1017274369,tetouan_bus_node_1017274369,Arrêt node_1017274369
+tetouan,35.604711,-5.484235,bus,Arrêt node_1017289209,tetouan_bus_node_1017289209,Arrêt node_1017289209
+tetouan,35.5631017,-5.4601819,bus,Arrêt node_1017289236,tetouan_bus_node_1017289236,Arrêt node_1017289236
+tetouan,35.573937,-5.4667584,bus,Arrêt node_1017289254,tetouan_bus_node_1017289254,Arrêt node_1017289254
+tetouan,35.5909,-5.4751258,bus,Arrêt node_1017289268,tetouan_bus_node_1017289268,Arrêt node_1017289268
+tetouan,35.5684234,-5.4647756,bus,Arrêt node_1017289432,tetouan_bus_node_1017289432,Arrêt node_1017289432
+tetouan,35.6123387,-5.4926531,bus,Arrêt node_1017289481,tetouan_bus_node_1017289481,Arrêt node_1017289481
+tetouan,35.6324326,-5.5008754,bus,Arrêt node_1017289506,tetouan_bus_node_1017289506,Arrêt node_1017289506
+tetouan,35.5836703,-5.4705852,bus,Arrêt node_1017289522,tetouan_bus_node_1017289522,Arrêt node_1017289522
+tetouan,35.5985105,-5.4817919,bus,Arrêt node_1017289537,tetouan_bus_node_1017289537,Arrêt node_1017289537
+tetouan,35.6209126,-5.4957623,bus,Arrêt node_1017289539,tetouan_bus_node_1017289539,Arrêt node_1017289539
+tetouan,35.5655441,-5.4615917,bus,Arrêt node_1017289574,tetouan_bus_node_1017289574,Arrêt node_1017289574
+tetouan,35.5910702,-5.3340925,bus,Arrêt node_1083942179,tetouan_bus_node_1083942179,Arrêt node_1083942179
+tetouan,35.6264139,-5.3415951,bus,Arrêt node_1083942589,tetouan_bus_node_1083942589,Arrêt node_1083942589
+tetouan,35.6261365,-5.3315516,bus,Arrêt node_1083942799,tetouan_bus_node_1083942799,Arrêt node_1083942799
+tetouan,35.566292,-5.3601659,bus,Arrêt node_1085631271,tetouan_bus_node_1085631271,Arrêt node_1085631271
+tetouan,35.5829892,-5.3329886,bus,Arrêt node_1085631275,tetouan_bus_node_1085631275,Arrêt node_1085631275
+tetouan,35.3469454,-5.3674661,bus,Arrêt node_1089096972,tetouan_bus_node_1089096972,Arrêt node_1089096972
+tetouan,35.3559772,-5.3709006,bus,Arrêt node_1089096992,tetouan_bus_node_1089096992,Arrêt node_1089096992
+tetouan,35.4398742,-5.3909785,bus,Arrêt node_1089097080,tetouan_bus_node_1089097080,Arrêt node_1089097080
+tetouan,35.5552259,-5.3767227,bus,Arrêt node_1091141171,tetouan_bus_node_1091141171,Arrêt node_1091141171
+tetouan,35.5696286,-5.3833149,bus,Arrêt node_1197241933,tetouan_bus_node_1197241933,Arrêt node_1197241933
+tetouan,35.5728918,-5.3808735,bus,Arrêt node_1197242038,tetouan_bus_node_1197242038,Arrêt node_1197242038
+tetouan,35.5749608,-5.3913152,bus,Arrêt node_1201525655,tetouan_bus_node_1201525655,Arrêt node_1201525655
+tetouan,35.5690899,-5.3627779,bus,Arrêt node_1202839527,tetouan_bus_node_1202839527,Arrêt node_1202839527
+tetouan,35.5731579,-5.36303,bus,Arrêt node_1202839528,tetouan_bus_node_1202839528,Arrêt node_1202839528
+tetouan,35.5771472,-5.3626806,bus,Arrêt node_1202839658,tetouan_bus_node_1202839658,Arrêt node_1202839658
+tetouan,35.5793685,-5.3589289,bus,Arrêt node_1205562934,tetouan_bus_node_1205562934,Arrêt node_1205562934
+tetouan,35.5810117,-5.360555,bus,Arrêt node_1205563001,tetouan_bus_node_1205563001,Arrêt node_1205563001
+tetouan,35.5888933,-5.3584917,bus,Arrêt node_1205563026,tetouan_bus_node_1205563026,Arrêt node_1205563026
+tetouan,35.5854295,-5.3587787,bus,Arrêt node_1205563064,tetouan_bus_node_1205563064,Arrêt node_1205563064
+tetouan,35.583902,-5.3652636,bus,Arrêt node_1205563096,tetouan_bus_node_1205563096,Arrêt node_1205563096
+tetouan,35.5816348,-5.3561059,bus,Arrêt node_1205563147,tetouan_bus_node_1205563147,Arrêt node_1205563147
+tetouan,35.5699768,-5.3993511,bus,Arrêt node_1205810034,tetouan_bus_node_1205810034,Arrêt node_1205810034
+tetouan,35.5850652,-5.3521416,bus,Arrêt node_1207415698,tetouan_bus_node_1207415698,Arrêt node_1207415698
+tetouan,35.7445263,-5.8074098,bus,Arrêt node_1219712859,tetouan_bus_node_1219712859,Arrêt node_1219712859
+tetouan,35.7536644,-5.8097905,bus,Arrêt node_1221226782,tetouan_bus_node_1221226782,Arrêt node_1221226782
+tetouan,35.7775463,-5.8189813,bus,Arrêt node_1368148200,tetouan_bus_node_1368148200,Arrêt node_1368148200
+tetouan,35.5862284,-5.3373545,bus,Arrêt node_1512421319,tetouan_bus_node_1512421319,Arrêt node_1512421319
+tetouan,35.5837106,-5.3425594,bus,Arrêt node_1512421345,tetouan_bus_node_1512421345,Arrêt node_1512421345
+tetouan,35.5930608,-5.3506093,bus,Arrêt node_1512449006,tetouan_bus_node_1512449006,Arrêt node_1512449006
+tetouan,35.5935686,-5.3459148,bus,Arrêt node_1512449032,tetouan_bus_node_1512449032,Arrêt node_1512449032
+tetouan,35.5375367,-5.2132145,bus,Arrêt node_1523041964,tetouan_bus_node_1523041964,Arrêt node_1523041964
+tetouan,35.5471003,-5.2356452,bus,Arrêt node_1523043185,tetouan_bus_node_1523043185,Arrêt node_1523043185
+tetouan,35.4772102,-5.1169125,bus,Arrêt node_1523061177,tetouan_bus_node_1523061177,Arrêt node_1523061177
+tetouan,35.449152,-5.0916831,bus,Arrêt node_1523164252,tetouan_bus_node_1523164252,Arrêt node_1523164252
+tetouan,35.5626007,-5.3631882,bus,Arrêt node_1534873510,tetouan_bus_node_1534873510,Arrêt node_1534873510
+tetouan,35.5623638,-5.3629187,bus,Arrêt node_1534873624,tetouan_bus_node_1534873624,Arrêt node_1534873624
+tetouan,35.573036,-5.3534988,bus,Arrêt node_1545675212,tetouan_bus_node_1545675212,Arrêt node_1545675212
+tetouan,35.5752811,-5.3494457,bus,Arrêt node_1545675321,tetouan_bus_node_1545675321,Arrêt node_1545675321
+tetouan,35.5591737,-5.4614083,bus,Arrêt node_1558350606,tetouan_bus_node_1558350606,Arrêt node_1558350606
+tetouan,35.5610008,-5.4736358,bus,Arrêt node_1558350730,tetouan_bus_node_1558350730,Arrêt node_1558350730
+tetouan,35.5602372,-5.4678941,bus,Arrêt node_1558350760,tetouan_bus_node_1558350760,Arrêt node_1558350760
+tetouan,35.5525299,-5.5131704,bus,Arrêt node_1558350779,tetouan_bus_node_1558350779,Arrêt node_1558350779
+tetouan,35.5578526,-5.4534193,bus,Arrêt node_1558350809,tetouan_bus_node_1558350809,Arrêt node_1558350809
+tetouan,35.559634,-5.4450116,bus,Arrêt node_1558350872,tetouan_bus_node_1558350872,Arrêt node_1558350872
+tetouan,35.55962,-5.436544,bus,Arrêt node_1558350948,tetouan_bus_node_1558350948,Arrêt node_1558350948
+tetouan,35.5632689,-5.4893285,bus,Arrêt node_1558350952,tetouan_bus_node_1558350952,Arrêt node_1558350952
+tetouan,35.7661478,-5.3487309,bus,Arrêt node_1558472031,tetouan_bus_node_1558472031,Arrêt node_1558472031
+tetouan,35.7959675,-5.3562318,bus,Arrêt node_1558472056,tetouan_bus_node_1558472056,Arrêt node_1558472056
+tetouan,35.8075211,-5.3527617,bus,Arrêt node_1558472075,tetouan_bus_node_1558472075,Arrêt node_1558472075
+tetouan,35.8372946,-5.355444,bus,Arrêt node_1558472300,tetouan_bus_node_1558472300,Arrêt node_1558472300
+tetouan,35.7876404,-5.3535419,bus,Arrêt node_1558472309,tetouan_bus_node_1558472309,Arrêt node_1558472309
+tetouan,35.7663175,-5.3486811,bus,Arrêt node_1558472379,tetouan_bus_node_1558472379,Arrêt node_1558472379
+tetouan,35.7777571,-5.3484357,bus,Arrêt node_1558472533,tetouan_bus_node_1558472533,Arrêt node_1558472533
+tetouan,35.807417,-5.3526993,bus,Arrêt node_1558472545,tetouan_bus_node_1558472545,Arrêt node_1558472545
+tetouan,35.7781121,-5.3485409,bus,Arrêt node_1558472695,tetouan_bus_node_1558472695,Arrêt node_1558472695
+tetouan,35.6309153,-5.3258023,bus,Arrêt node_1558652409,tetouan_bus_node_1558652409,Arrêt node_1558652409
+tetouan,35.6600728,-5.318599,bus,Arrêt node_1558652484,tetouan_bus_node_1558652484,Arrêt node_1558652484
+tetouan,35.6368765,-5.3242989,bus,Arrêt node_1558652489,tetouan_bus_node_1558652489,Arrêt node_1558652489
+tetouan,35.6370446,-5.3240983,bus,Arrêt node_1558652490,tetouan_bus_node_1558652490,Arrêt node_1558652490
+tetouan,35.6666152,-5.3180963,bus,Arrêt node_1558652496,tetouan_bus_node_1558652496,Arrêt node_1558652496
+tetouan,35.6827541,-5.3207928,bus,Arrêt node_1558652513,tetouan_bus_node_1558652513,Arrêt node_1558652513
+tetouan,35.6597645,-5.3187674,bus,Arrêt node_1558652515,tetouan_bus_node_1558652515,Arrêt node_1558652515
+tetouan,35.6553455,-5.3192802,bus,Arrêt node_1558652598,tetouan_bus_node_1558652598,Arrêt node_1558652598
+tetouan,35.7359315,-5.3420271,bus,Arrêt node_1558652613,tetouan_bus_node_1558652613,Arrêt node_1558652613
+tetouan,35.5653322,-5.4120853,bus,Arrêt node_1558966448,tetouan_bus_node_1558966448,Arrêt node_1558966448
+tetouan,35.5670587,-5.4071684,bus,Arrêt node_1558966522,tetouan_bus_node_1558966522,Arrêt node_1558966522
+tetouan,35.5655456,-5.3984311,bus,Arrêt node_1558966587,tetouan_bus_node_1558966587,Arrêt node_1558966587
+tetouan,35.565359,-5.4014795,bus,Arrêt node_1558966659,tetouan_bus_node_1558966659,Arrêt node_1558966659
+tetouan,35.5632479,-5.489969,bus,Arrêt node_1584822124,tetouan_bus_node_1584822124,Arrêt node_1584822124
+tetouan,35.5593189,-5.5004254,bus,Arrêt node_1584822273,tetouan_bus_node_1584822273,Arrêt node_1584822273
+tetouan,35.5592622,-5.4613772,bus,Arrêt node_1584822524,tetouan_bus_node_1584822524,Arrêt node_1584822524
+tetouan,35.5610862,-5.4736125,bus,Arrêt node_1584822586,tetouan_bus_node_1584822586,Arrêt node_1584822586
+tetouan,35.5525569,-5.513315,bus,Arrêt node_1584822598,tetouan_bus_node_1584822598,Arrêt node_1584822598
+tetouan,35.5603353,-5.4678709,bus,Arrêt node_1584842678,tetouan_bus_node_1584842678,Arrêt node_1584842678
+tetouan,35.5495058,-5.5227242,bus,Arrêt node_1584842790,tetouan_bus_node_1584842790,Arrêt node_1584842790
+tetouan,35.5613836,-5.4329364,bus,Arrêt node_1584864576,tetouan_bus_node_1584864576,Arrêt node_1584864576
+tetouan,35.5597278,-5.4449311,bus,Arrêt node_1584864596,tetouan_bus_node_1584864596,Arrêt node_1584864596
+tetouan,35.5579646,-5.453488,bus,Arrêt node_1584864679,tetouan_bus_node_1584864679,Arrêt node_1584864679
+tetouan,35.571571,-5.4188253,bus,Arrêt node_1584864706,tetouan_bus_node_1584864706,Arrêt node_1584864706
+tetouan,35.5695671,-5.4204058,bus,Arrêt node_1584864726,tetouan_bus_node_1584864726,Arrêt node_1584864726
+tetouan,35.5673027,-5.4218361,bus,Arrêt node_1584864728,tetouan_bus_node_1584864728,Arrêt node_1584864728
+tetouan,35.5649968,-5.4214056,bus,Arrêt node_1584864752,tetouan_bus_node_1584864752,Arrêt node_1584864752
+tetouan,35.5597051,-5.4363851,bus,Arrêt node_1584864760,tetouan_bus_node_1584864760,Arrêt node_1584864760
+tetouan,35.6006193,-5.3267801,bus,Arrêt node_1590938660,tetouan_bus_node_1590938660,Arrêt node_1590938660
+tetouan,35.5979921,-5.324625,bus,Arrêt node_1590938736,tetouan_bus_node_1590938736,Arrêt node_1590938736
+tetouan,35.5865922,-5.3492749,bus,Arrêt node_1591033796,tetouan_bus_node_1591033796,Arrêt node_1591033796
+tetouan,35.567972,-5.3736594,bus,Arrêt node_1591177893,tetouan_bus_node_1591177893,Arrêt node_1591177893
+tetouan,35.5484837,-5.371854,bus,Arrêt node_1594775514,tetouan_bus_node_1594775514,Arrêt node_1594775514
+tetouan,35.5629306,-5.3687042,bus,Arrêt node_1594777733,tetouan_bus_node_1594777733,Arrêt node_1594777733
+tetouan,35.5702789,-5.4016605,bus,Arrêt node_1596472483,tetouan_bus_node_1596472483,Arrêt node_1596472483
+tetouan,35.591393,-5.4062189,bus,Arrêt node_1596502336,tetouan_bus_node_1596502336,Arrêt node_1596502336
+tetouan,35.570424,-5.4040872,bus,Arrêt node_1596502676,tetouan_bus_node_1596502676,Arrêt node_1596502676
+tetouan,35.5800996,-5.3450438,bus,Arrêt node_1605932307,tetouan_bus_node_1605932307,Arrêt node_1605932307
+tetouan,35.5830191,-5.3438435,bus,Arrêt node_1638509832,tetouan_bus_node_1638509832,Arrêt node_1638509832
+tetouan,35.5921913,-5.3429791,bus,Arrêt node_1671386080,tetouan_bus_node_1671386080,Arrêt node_1671386080
+tetouan,35.6001138,-5.3405745,bus,Arrêt node_1671386188,tetouan_bus_node_1671386188,Arrêt node_1671386188
+tetouan,35.5894485,-5.361473,bus,Arrêt node_1770626831,tetouan_bus_node_1770626831,Arrêt node_1770626831
+tetouan,35.4704985,-5.4028653,bus,Arrêt node_1783953833,tetouan_bus_node_1783953833,Arrêt node_1783953833
+tetouan,35.5477757,-5.3983426,bus,Arrêt node_1786890446,tetouan_bus_node_1786890446,Arrêt node_1786890446
+tetouan,35.5449681,-5.2254528,bus,Arrêt node_1786899140,tetouan_bus_node_1786899140,Arrêt node_1786899140
+tetouan,35.6032063,-5.3415763,bus,Arrêt node_1834830765,tetouan_bus_node_1834830765,Arrêt node_1834830765
+tetouan,35.5922365,-5.3591602,bus,Arrêt node_1859565493,tetouan_bus_node_1859565493,Arrêt node_1859565493
+tetouan,35.773915,-5.8171943,bus,Arrêt node_1862256493,tetouan_bus_node_1862256493,Arrêt node_1862256493
+tetouan,35.7777131,-5.3483998,bus,Grand Hôtel,tetouan_bus_node_1872001921,Grand Hôtel
+tetouan,35.5714778,-5.4209939,bus,Arrêt node_1872001990,tetouan_bus_node_1872001990,Arrêt node_1872001990
+tetouan,35.7547402,-5.347181,bus,Marina,tetouan_bus_node_1872002247,Marina
+tetouan,35.7358314,-5.3420889,bus,Arrêt node_1872002774,tetouan_bus_node_1872002774,Arrêt node_1872002774
+tetouan,35.7612129,-5.3484896,bus,Marina 2,tetouan_bus_node_1872002938,Marina 2
+tetouan,35.7534799,-5.3464246,bus,Marina,tetouan_bus_node_1872003110,Marina
+tetouan,35.7498575,-5.3461828,bus,Marina Smir,tetouan_bus_node_1872003113,Marina Smir
+tetouan,35.5832651,-5.3321722,bus,Arrêt node_1875420544,tetouan_bus_node_1875420544,Arrêt node_1875420544
+tetouan,35.6553907,-5.3191827,bus,Arrêt node_1954845836,tetouan_bus_node_1954845836,Arrêt node_1954845836
+tetouan,35.6854572,-5.3229341,bus,Arrêt node_2134361886,tetouan_bus_node_2134361886,Arrêt node_2134361886
+tetouan,35.5721334,-5.359814,bus,Arrêt node_2134361898,tetouan_bus_node_2134361898,Arrêt node_2134361898
+tetouan,35.7421301,-5.3437788,bus,Studio,tetouan_bus_node_2134361904,Studio
+tetouan,35.5657071,-5.3686006,bus,Arrêt node_2134361927,tetouan_bus_node_2134361927,Arrêt node_2134361927
+tetouan,35.7201608,-5.3379969,bus,Kabila,tetouan_bus_node_2134361957,Kabila
+tetouan,35.6767787,-5.3213955,bus,Gorna,tetouan_bus_node_2134361984,Gorna
+tetouan,35.6855202,-5.3228045,bus,Arrêt node_2134361985,tetouan_bus_node_2134361985,Arrêt node_2134361985
+tetouan,35.6135562,-5.2839037,bus,Arrêt node_2149007956,tetouan_bus_node_2149007956,Arrêt node_2149007956
+tetouan,35.7690828,-5.7621972,bus,Arrêt node_2173742416,tetouan_bus_node_2173742416,Arrêt node_2173742416
+tetouan,35.5556012,-5.504998,bus,Arrêt node_2206756597,tetouan_bus_node_2206756597,Arrêt node_2206756597
+tetouan,35.5556274,-5.5051348,bus,Arrêt node_2206756599,tetouan_bus_node_2206756599,Arrêt node_2206756599
+tetouan,35.7222351,-5.7298735,bus,Machlaoua Terminus,tetouan_bus_node_2564339553,Machlaoua Terminus
+tetouan,35.5723044,-5.2634365,bus,Arrêt node_2612605787,tetouan_bus_node_2612605787,Arrêt node_2612605787
+tetouan,35.7318356,-5.8029618,bus,Arrêt node_2682220980,tetouan_bus_node_2682220980,Arrêt node_2682220980
+tetouan,35.6384056,-5.4469764,bus,Arrêt node_2682404147,tetouan_bus_node_2682404147,Arrêt node_2682404147
+tetouan,35.5784467,-5.3613044,bus,Arrêt node_2813207747,tetouan_bus_node_2813207747,Arrêt node_2813207747
+tetouan,35.5783695,-5.3613003,bus,Arrêt node_2813208342,tetouan_bus_node_2813208342,Arrêt node_2813208342
+tetouan,35.7407305,-5.7743087,bus,Arrêt node_2823593769,tetouan_bus_node_2823593769,Arrêt node_2823593769
+tetouan,35.7874559,-5.3535182,bus,Arrêt node_2968202009,tetouan_bus_node_2968202009,Arrêt node_2968202009
+tetouan,35.7879954,-5.7549342,bus,Arrêt node_2985499868,tetouan_bus_node_2985499868,Arrêt node_2985499868
+tetouan,35.7363599,-5.7664124,bus,Arrêt node_3017357798,tetouan_bus_node_3017357798,Arrêt node_3017357798
+tetouan,35.4230024,-5.1219195,bus,Arrêt node_3024941797,tetouan_bus_node_3024941797,Arrêt node_3024941797
+tetouan,35.571252,-5.4000914,bus,Arrêt node_3025354582,tetouan_bus_node_3025354582,Arrêt node_3025354582
+tetouan,35.5656473,-5.4117346,bus,Arrêt node_3025354591,tetouan_bus_node_3025354591,Arrêt node_3025354591
+tetouan,35.56839,-5.4022568,bus,Arrêt node_3025354830,tetouan_bus_node_3025354830,Arrêt node_3025354830
+tetouan,35.7268144,-5.7477296,bus,Arrêt node_3687261015,tetouan_bus_node_3687261015,Arrêt node_3687261015
+tetouan,35.9128815,-5.3804991,bus,Benzú IV - Biliones,tetouan_bus_node_3824142301,Benzú IV - Biliones
+tetouan,35.8883812,-5.3126243,bus,Plaza de la Constitución,tetouan_bus_node_3914654431,Plaza de la Constitución
+tetouan,35.8862685,-5.3046321,bus,Batería del Pintor,tetouan_bus_node_3915395058,Batería del Pintor
+tetouan,35.8869243,-5.3021855,bus,C/ Sevilla,tetouan_bus_node_3915395059,C/ Sevilla
+tetouan,35.8912352,-5.2974991,bus,Arrêt node_3915395520,tetouan_bus_node_3915395520,Arrêt node_3915395520
+tetouan,35.8919838,-5.2985073,bus,Casa Lola - Campus Universitario,tetouan_bus_node_3915396023,Casa Lola - Campus Universitario
+tetouan,35.8921591,-5.2991657,bus,Arrêt node_3915396024,tetouan_bus_node_3915396024,Arrêt node_3915396024
+tetouan,35.8955052,-5.299512,bus,San Amaro - Tanatorio,tetouan_bus_node_3915396025,San Amaro - Tanatorio
+tetouan,35.8974349,-5.298409,bus,Parque de San Amaro,tetouan_bus_node_3915396027,Parque de San Amaro
+tetouan,35.8850201,-5.3395567,bus,Claudio Vázquez - frente Matadero Municipal,tetouan_bus_node_3916540873,Claudio Vázquez - frente Matadero Municipal
+tetouan,35.4826991,-5.411471,bus,Arrêt node_3967870074,tetouan_bus_node_3967870074,Arrêt node_3967870074
+tetouan,35.497228,-5.4343034,bus,Arrêt node_3967870102,tetouan_bus_node_3967870102,Arrêt node_3967870102
+tetouan,35.5035651,-5.4359825,bus,Arrêt node_3967870108,tetouan_bus_node_3967870108,Arrêt node_3967870108
+tetouan,35.5062971,-5.4390266,bus,Arrêt node_3967870113,tetouan_bus_node_3967870113,Arrêt node_3967870113
+tetouan,35.5628929,-5.4289097,bus,Arrêt node_3967870171,tetouan_bus_node_3967870171,Arrêt node_3967870171
+tetouan,35.5596889,-5.4997991,bus,Arrêt node_3967870206,tetouan_bus_node_3967870206,Arrêt node_3967870206
+tetouan,35.549599,-5.5227622,bus,Arrêt node_3968260375,tetouan_bus_node_3968260375,Arrêt node_3968260375
+tetouan,35.7259187,-5.7418499,bus,Arrêt node_3968273394,tetouan_bus_node_3968273394,Arrêt node_3968273394
+tetouan,35.3189738,-5.356759,bus,Arrêt node_3969641591,tetouan_bus_node_3969641591,Arrêt node_3969641591
+tetouan,35.3327908,-5.360408,bus,Arrêt node_3969641668,tetouan_bus_node_3969641668,Arrêt node_3969641668
+tetouan,35.5850423,-5.3541049,bus,Arrêt node_4013390720,tetouan_bus_node_4013390720,Arrêt node_4013390720
+tetouan,35.5659812,-5.3671193,bus,Arrêt node_4026734087,tetouan_bus_node_4026734087,Arrêt node_4026734087
+tetouan,35.7689483,-5.8118625,bus,Arrêt node_4040739497,tetouan_bus_node_4040739497,Arrêt node_4040739497
+tetouan,35.7876737,-5.3534892,bus,Al Mina,tetouan_bus_node_4066473836,Al Mina
+tetouan,35.714203,-5.80417,bus,Arrêt node_4110533662,tetouan_bus_node_4110533662,Arrêt node_4110533662
+tetouan,35.5677754,-5.3365687,bus,Arrêt node_4114793188,tetouan_bus_node_4114793188,Arrêt node_4114793188
+tetouan,35.5924094,-5.3395486,bus,Arrêt node_4141326192,tetouan_bus_node_4141326192,Arrêt node_4141326192
+tetouan,35.8105723,-5.739218,bus,Arrêt node_4245276493,tetouan_bus_node_4245276493,Arrêt node_4245276493
+tetouan,35.5678844,-5.3735983,bus,Jardin Chellal,tetouan_bus_node_4613737094,Jardin Chellal
+tetouan,35.5696287,-5.3834478,bus,Lycée Jaber Ibnou Hayane,tetouan_bus_node_4613737391,Lycée Jaber Ibnou Hayane
+tetouan,35.5701258,-5.387292,bus,Souk Al Imam Malik,tetouan_bus_node_4613785689,Souk Al Imam Malik
+tetouan,35.1678109,-5.2755768,bus,محطة السيزوكي,tetouan_bus_node_4660853989,محطة السيزوكي
+tetouan,35.8908835,-5.3238269,bus,Avenida de España - Colegio San Daniel,tetouan_bus_node_4875948585,Avenida de España - Colegio San Daniel
+tetouan,35.8918849,-5.3256639,bus,Sardinero - BBVA,tetouan_bus_node_4875948586,Sardinero - BBVA
+tetouan,35.8917025,-5.3246336,bus,Sardinero - Mercadona,tetouan_bus_node_4875948587,Sardinero - Mercadona
+tetouan,35.8593831,-5.5324966,bus,Ksar sghir en face Tanger Med 210817,tetouan_bus_node_5048242221,Ksar sghir en face Tanger Med 210817
+tetouan,35.882722,-5.5025577,bus,LI3 Port Pietons,tetouan_bus_node_5498327222,LI3 Port Pietons
+tetouan,35.6276508,-5.282327,bus,Grand Taxi,tetouan_bus_node_6247573987,Grand Taxi
+tetouan,35.5670893,-5.3693247,bus,Grand-Taxi Martil,tetouan_bus_node_6255853687,Grand-Taxi Martil
+tetouan,35.8729835,-5.343142,bus,Frontera - cambio de sentido,tetouan_bus_node_6435913386,Frontera - cambio de sentido
+tetouan,35.5684636,-5.3889385,bus,Avenue Moulay Al Hassan Belmehdi,tetouan_bus_node_6539347336,Avenue Moulay Al Hassan Belmehdi
+tetouan,35.8179328,-5.7109809,bus,LI3-LI12 Talaa Lakrah,tetouan_bus_node_6789049010,LI3-LI12 Talaa Lakrah
+tetouan,35.7359584,-5.3419747,bus,Sania,tetouan_bus_node_6894216890,Sania
+tetouan,35.58871,-5.3242629,bus,Palais Riad,tetouan_bus_node_6897143972,Palais Riad
+tetouan,35.6274679,-5.2813908,bus,Dalia,tetouan_bus_node_6897143977,Dalia
+tetouan,35.5693785,-5.3635284,bus,Bab El Okla,tetouan_bus_node_6897143980,Bab El Okla
+tetouan,35.6122407,-5.287572,bus,Chonbira,tetouan_bus_node_6897145301,Chonbira
+tetouan,35.6135796,-5.2836419,bus,Café Bohour,tetouan_bus_node_6897145353,Café Bohour
+tetouan,35.6191982,-5.2729363,bus,Miramar,tetouan_bus_node_6897145384,Miramar
+tetouan,35.5717349,-5.3588598,bus,Abdelkhalek Torres - Esso,tetouan_bus_node_6897145456,Abdelkhalek Torres - Esso
+tetouan,35.5803367,-5.3368586,bus,Faculté Ossoul-Eddine,tetouan_bus_node_6897145457,Faculté Ossoul-Eddine
+tetouan,35.62493,-5.2747,bus,Chbar,tetouan_bus_node_6897145472,Chbar
+tetouan,35.5729564,-5.3534498,bus,Mosquée Al Oumma,tetouan_bus_node_6897145480,Mosquée Al Oumma
+tetouan,35.6309437,-5.2845246,bus,Ahrik,tetouan_bus_node_6897145507,Ahrik
+tetouan,35.5740791,-5.3487898,bus,Terrain Saniat Rmel,tetouan_bus_node_6897145541,Terrain Saniat Rmel
+tetouan,35.568433,-5.4647201,bus,Poste Electricité,tetouan_bus_node_6898257881,Poste Electricité
+tetouan,35.59856,-5.4818172,bus,Lafarge,tetouan_bus_node_6898279952,Lafarge
+tetouan,35.5653044,-5.4120719,bus,La Paloma,tetouan_bus_node_6898279955,La Paloma
+tetouan,35.6645263,-5.5107344,bus,Kmis Anjra,tetouan_bus_node_6898279962,Kmis Anjra
+tetouan,35.6324501,-5.5007831,bus,Zouada,tetouan_bus_node_6898279984,Zouada
+tetouan,35.6209323,-5.4957145,bus,Souk Lakdim,tetouan_bus_node_6898280082,Souk Lakdim
+tetouan,35.5938462,-5.4774097,bus,Bounazzal 2,tetouan_bus_node_6898280116,Bounazzal 2
+tetouan,35.5650996,-5.4148938,bus,Nakkata,tetouan_bus_node_6898280152,Nakkata
+tetouan,35.5739843,-5.466697,bus,Usine De Carreaux,tetouan_bus_node_6898280162,Usine De Carreaux
+tetouan,35.5655704,-5.3984659,bus,Marché De Gros,tetouan_bus_node_6898280186,Marché De Gros
+tetouan,35.5651834,-5.397679,bus,Marché De Gros,tetouan_bus_node_6898280222,Marché De Gros
+tetouan,35.6047356,-5.4841454,bus,Rwida,tetouan_bus_node_6898280314,Rwida
+tetouan,35.5766864,-5.4108085,bus,Mosquée El Kabdani,tetouan_bus_node_6898503413,Mosquée El Kabdani
+tetouan,35.6384045,-5.4469453,bus,Laalaouia,tetouan_bus_node_6898503457,Laalaouia
+tetouan,35.5972366,-5.430764,bus,Lafarge,tetouan_bus_node_6898503462,Lafarge
+tetouan,35.620427,-5.452721,bus,Seddina,tetouan_bus_node_6898503606,Seddina
+tetouan,35.5755493,-5.4085495,bus,Résidence El Wikaya,tetouan_bus_node_6898562579,Résidence El Wikaya
+tetouan,35.5725706,-5.404657,bus,Orangina,tetouan_bus_node_6898562580,Orangina
+tetouan,35.5747391,-5.4051578,bus,Résidence Jardin Taboula,tetouan_bus_node_6898562582,Résidence Jardin Taboula
+tetouan,35.5665953,-5.4016354,bus,Koudia,tetouan_bus_node_6898570087,Koudia
+tetouan,35.5705802,-5.3830029,bus,Dar Takafa,tetouan_bus_node_6898570089,Dar Takafa
+tetouan,35.57038,-5.40396,bus,Gorna Abattoirs,tetouan_bus_node_6898570092,Gorna Abattoirs
+tetouan,35.5650838,-5.368615,bus,Aakbat El Halouf 1,tetouan_bus_node_6899069778,Aakbat El Halouf 1
+tetouan,35.470403,-5.4029614,bus,Zinat,tetouan_bus_node_6899167636,Zinat
+tetouan,35.48685,-5.4200649,bus,Barrage Martil,tetouan_bus_node_6899167639,Barrage Martil
+tetouan,35.5581515,-5.4125937,bus,Grt Louha,tetouan_bus_node_6899170969,Grt Louha
+tetouan,35.5076407,-5.4255147,bus,Beni Karrich,tetouan_bus_node_6899183589,Beni Karrich
+tetouan,35.5481905,-5.423283,bus,Borojo,tetouan_bus_node_6899183595,Borojo
+tetouan,35.5035431,-5.4360507,bus,El Akba,tetouan_bus_node_6899183691,El Akba
+tetouan,35.5579311,-5.4086598,bus,Route De Torreta,tetouan_bus_node_6899183692,Route De Torreta
+tetouan,35.3189694,-5.3566772,bus,Beni Hassan,tetouan_bus_node_6899208014,Beni Hassan
+tetouan,35.4468845,-5.3937602,bus,Café Sed,tetouan_bus_node_6899217482,Café Sed
+tetouan,35.5572162,-5.3835317,bus,Pharmacie Rkaina,tetouan_bus_node_6899234168,Pharmacie Rkaina
+tetouan,35.5551827,-5.3789048,bus,Saf Al Hamam 1,tetouan_bus_node_6899234179,Saf Al Hamam 1
+tetouan,35.5693023,-5.3821603,bus,Clinique Nakhil,tetouan_bus_node_6899235256,Clinique Nakhil
+tetouan,35.5506094,-5.2427006,bus,Azla,tetouan_bus_node_6899394691,Azla
+tetouan,35.4521159,-5.0930824,bus,Oued Laou,tetouan_bus_node_6899394694,Oued Laou
+tetouan,35.5623392,-5.3629243,bus,Faculté Des Sciences,tetouan_bus_node_6899394696,Faculté Des Sciences
+tetouan,35.5629607,-5.3687594,bus,Aakbat El Halouf 2,tetouan_bus_node_6899394700,Aakbat El Halouf 2
+tetouan,35.5645952,-5.352505,bus,Abdellah El Fakhar - Afriquia,tetouan_bus_node_6899394709,Abdellah El Fakhar - Afriquia
+tetouan,35.44921,-5.09164,bus,Mssala,tetouan_bus_node_6899394731,Mssala
+tetouan,35.5265745,-5.2307824,bus,Amssa,tetouan_bus_node_6899394732,Amssa
+tetouan,35.4294975,-5.1175414,bus,El Contro,tetouan_bus_node_6899394734,El Contro
+tetouan,35.5815854,-5.3561199,bus,Mohamed Al Kharaz 3,tetouan_bus_node_6900310858,Mohamed Al Kharaz 3
+tetouan,35.5781541,-5.3562039,bus,Avenue Des Far - Rettaha,tetouan_bus_node_6900310862,Avenue Des Far - Rettaha
+tetouan,35.5838109,-5.352335,bus,Mohamed Al Kharaz 4,tetouan_bus_node_6900317691,Mohamed Al Kharaz 4
+tetouan,35.608204,-5.3344024,bus,Setine 60,tetouan_bus_node_6900317719,Setine 60
+tetouan,35.6265658,-5.3415416,bus,Mallalienne ملأليين,tetouan_bus_node_6900317722,Mallalienne ملأليين
+tetouan,35.62617,-5.33138,bus,Mandi,tetouan_bus_node_6900317724,Mandi
+tetouan,35.580984,-5.3530339,bus,Avenue Des Far - Safir,tetouan_bus_node_6900317725,Avenue Des Far - Safir
+tetouan,35.6207401,-5.3290857,bus,R'Milat,tetouan_bus_node_6900317732,R'Milat
+tetouan,35.592158,-5.3429637,bus,Avenue Des Far - El Yazidi,tetouan_bus_node_6900317767,Avenue Des Far - El Yazidi
+tetouan,35.5862937,-5.3473908,bus,Avenue Des Far - Rif,tetouan_bus_node_6900317820,Avenue Des Far - Rif
+tetouan,35.5686698,-5.3612239,bus,Lycée Charif Al Idrissi,tetouan_bus_node_6900317845,Lycée Charif Al Idrissi
+tetouan,35.6249085,-5.3272872,bus,Rp El Mallalienne,tetouan_bus_node_6900317866,Rp El Mallalienne
+tetouan,35.5858792,-5.3508847,bus,Afka,tetouan_bus_node_6900317881,Afka
+tetouan,35.5667752,-5.366529,bus,Ancienne Gare,tetouan_bus_node_6900317884,Ancienne Gare
+tetouan,35.6026613,-5.3361572,bus,Marjane,tetouan_bus_node_6900317890,Marjane
+tetouan,35.5896314,-5.3451002,bus,Avenue Des Far - Wilaya,tetouan_bus_node_6900317909,Avenue Des Far - Wilaya
+tetouan,35.5568212,-5.4043205,bus,Lafarge,tetouan_bus_node_6903918966,Lafarge
+tetouan,35.5651631,-5.4012288,bus,Taboula,tetouan_bus_node_6903919028,Taboula
+tetouan,35.5498525,-5.3971749,bus,Ain Dar Zkiek,tetouan_bus_node_6903919029,Ain Dar Zkiek
+tetouan,35.5654039,-5.4014909,bus,Taboula,tetouan_bus_node_6903919030,Taboula
+tetouan,35.5503472,-5.3690924,bus,Torreta,tetouan_bus_node_6903988254,Torreta
+tetouan,35.567478,-5.3657857,bus,Casa Bloque,tetouan_bus_node_6903988259,Casa Bloque
+tetouan,35.5913741,-5.4061743,bus,Ain Semsa,tetouan_bus_node_6903992628,Ain Semsa
+tetouan,35.5752881,-5.3937828,bus,Palais Essalam,tetouan_bus_node_6903993049,Palais Essalam
+tetouan,35.5746449,-5.3813711,bus,Abdelkrim El Khattabi - Poste Maroc,tetouan_bus_node_6903993053,Abdelkrim El Khattabi - Poste Maroc
+tetouan,35.574385,-5.3865526,bus,Cinéma Victoria,tetouan_bus_node_6903993072,Cinéma Victoria
+tetouan,35.5735287,-5.3795482,bus,Diour Lahjar,tetouan_bus_node_6903993083,Diour Lahjar
+tetouan,35.574463,-5.3833428,bus,Souk El Fahm,tetouan_bus_node_6903993084,Souk El Fahm
+tetouan,35.5724525,-5.3876766,bus,Hôpital Espagnol,tetouan_bus_node_6904008870,Hôpital Espagnol
+tetouan,35.5728035,-5.3809034,bus,Lycée Cadi Ayad,tetouan_bus_node_6904008875,Lycée Cadi Ayad
+tetouan,35.5739597,-5.3962,bus,Jamaa Mezouak,tetouan_bus_node_6904008880,Jamaa Mezouak
+tetouan,35.57859,-5.3993,bus,Route Semsa,tetouan_bus_node_6904026495,Route Semsa
+tetouan,35.5898106,-5.3381754,bus,Wilaya,tetouan_bus_node_6904040661,Wilaya
+tetouan,35.5754564,-5.349432,bus,Kaboul - Tekniya,tetouan_bus_node_6904040664,Kaboul - Tekniya
+tetouan,35.59609,-5.3285168,bus,Cité Universitaire,tetouan_bus_node_6904040671,Cité Universitaire
+tetouan,35.6004469,-5.3264283,bus,Lot Souani (Place Palestine),tetouan_bus_node_6904040672,Lot Souani (Place Palestine)
+tetouan,35.5980358,-5.3245656,bus,Avenue D'Egypte,tetouan_bus_node_6904040683,Avenue D'Egypte
+tetouan,35.5874396,-5.3376483,bus,Mosquée Mohammed VI,tetouan_bus_node_6904096997,Mosquée Mohammed VI
+tetouan,35.5910066,-5.3340674,bus,Aéroport,tetouan_bus_node_6904097002,Aéroport
+tetouan,35.563297,-5.4899853,bus,Barrage,tetouan_bus_node_6906735221,Barrage
+tetouan,35.5593324,-5.500544,bus,El Manar,tetouan_bus_node_6906735239,El Manar
+tetouan,35.5673019,-5.4062939,bus,Abattoirs,tetouan_bus_node_6906735263,Abattoirs
+tetouan,35.5481721,-5.5547027,bus,Ain Lahcen,tetouan_bus_node_6906735333,Ain Lahcen
+tetouan,35.5670437,-5.4071623,bus,Abattoirs,tetouan_bus_node_6906735337,Abattoirs
+tetouan,35.5603924,-5.4678834,bus,Sahtrienne,tetouan_bus_node_6906735360,Sahtrienne
+tetouan,35.5496315,-5.522785,bus,Spirada,tetouan_bus_node_6906735407,Spirada
+tetouan,35.5862044,-5.3373358,bus,Ecole Mohamed Aziman,tetouan_bus_node_6907296517,Ecole Mohamed Aziman
+tetouan,35.5798142,-5.3464809,bus,Etablissement Tofola,tetouan_bus_node_6907340451,Etablissement Tofola
+tetouan,35.5800408,-5.3450823,bus,Supermarché Taw,tetouan_bus_node_6907371629,Supermarché Taw
+tetouan,35.5765224,-5.3502171,bus,Ecole Omar Ibn Abdelaziz,tetouan_bus_node_6907371653,Ecole Omar Ibn Abdelaziz
+tetouan,35.5789083,-5.3492168,bus,Pharmacie Afassi,tetouan_bus_node_6907371680,Pharmacie Afassi
+tetouan,35.5837081,-5.3424188,bus,Ain Maloul,tetouan_bus_node_6907371690,Ain Maloul
+tetouan,35.5779537,-5.3507065,bus,Résidence El Manar,tetouan_bus_node_6907371725,Résidence El Manar
+tetouan,35.5829137,-5.343826,bus,Café Warda,tetouan_bus_node_6907393004,Café Warda
+tetouan,35.5946745,-5.3477419,bus,Bennouna Boussafou,tetouan_bus_node_6907426185,Bennouna Boussafou
+tetouan,35.5850683,-5.3540265,bus,Boujarrah,tetouan_bus_node_6907426186,Boujarrah
+tetouan,35.5936159,-5.3460025,bus,Boussafou,tetouan_bus_node_6907426190,Boussafou
+tetouan,35.6001033,-5.3405546,bus,Jnan El Haouzi,tetouan_bus_node_6907472786,Jnan El Haouzi
+tetouan,35.603206,-5.3414883,bus,Hjar Laaroussa,tetouan_bus_node_6907472790,Hjar Laaroussa
+tetouan,35.597047,-5.3434095,bus,Mohamed Smaili,tetouan_bus_node_6907472792,Mohamed Smaili
+tetouan,35.5783398,-5.3613186,bus,Mohamed Al Kharaz 1,tetouan_bus_node_6907522587,Mohamed Al Kharaz 1
+tetouan,35.578935,-5.3638127,bus,Touilaa 2,tetouan_bus_node_6907522588,Touilaa 2
+tetouan,35.5922409,-5.3591682,bus,Kallaline,tetouan_bus_node_6907541829,Kallaline
+tetouan,35.5853943,-5.358776,bus,Fatima Al Fihria,tetouan_bus_node_6910361862,Fatima Al Fihria
+tetouan,35.5888945,-5.3585065,bus,Mokhtar Soussi,tetouan_bus_node_6910361863,Mokhtar Soussi
+tetouan,35.5836525,-5.3588154,bus,Haj Mohamed Bennouna 2,tetouan_bus_node_6910361864,Haj Mohamed Bennouna 2
+tetouan,35.8785187,-5.5089143,bus,Terminal 1 Tanger Med,tetouan_bus_node_6944382786,Terminal 1 Tanger Med
+tetouan,35.8829901,-5.502548,bus,LI3 Port Pietons,tetouan_bus_node_6944385486,LI3 Port Pietons
+tetouan,35.5722839,-5.3597485,bus,Avenue Des Far,tetouan_bus_node_7807273021,Avenue Des Far
+tetouan,35.8881828,-5.3130784,bus,Plaza de la Constitución,tetouan_bus_node_8095088896,Plaza de la Constitución
+tetouan,35.8889504,-5.3304558,bus,Barriada Zurrón,tetouan_bus_node_8095101997,Barriada Zurrón
+tetouan,35.8817977,-5.3446472,bus,Rotonda Colegio Reina Sofía,tetouan_bus_node_8132405603,Rotonda Colegio Reina Sofía
+tetouan,35.5832086,-5.3322244,bus,9 Avril,tetouan_bus_node_8154841013,9 Avril
+tetouan,35.5673009,-5.4218576,bus,Prison Locale,tetouan_bus_node_8171402874,Prison Locale
+tetouan,35.583677,-5.4704529,bus,Piste Lawta,tetouan_bus_node_8171402875,Piste Lawta
+tetouan,35.5196748,-5.1766463,bus,Tamernout,tetouan_bus_node_8171402876,Tamernout
+tetouan,35.5629431,-5.4289422,bus,Soussi,tetouan_bus_node_8171402877,Soussi
+tetouan,35.4826816,-5.1245486,bus,Tamgart,tetouan_bus_node_8171402878,Tamgart
+tetouan,35.4362603,-5.108442,bus,Riyasna,tetouan_bus_node_8171402879,Riyasna
+tetouan,35.5320344,-5.4288767,bus,Dar El Khayat,tetouan_bus_node_8171402880,Dar El Khayat
+tetouan,35.8413091,-5.3549748,bus,Fnideq,tetouan_bus_node_8171402881,Fnideq
+tetouan,35.5715891,-5.4188265,bus,Nassim,tetouan_bus_node_8171402882,Nassim
+tetouan,35.6370187,-5.3240406,bus,Rayhana,tetouan_bus_node_8171402883,Rayhana
+tetouan,35.80739,-5.3526088,bus,Fadesa,tetouan_bus_node_8171402884,Fadesa
+tetouan,35.60779,-5.29749,bus,Oum Keltoum,tetouan_bus_node_8171402885,Oum Keltoum
+tetouan,35.5648096,-5.3474279,bus,Grt Coelma,tetouan_bus_node_8171402886,Grt Coelma
+tetouan,35.6131894,-5.3327232,bus,Koudia,tetouan_bus_node_8171402887,Koudia
+tetouan,35.57661,-5.34076,bus,Nada,tetouan_bus_node_8171402888,Nada
+tetouan,35.5809947,-5.3606725,bus,Haj Mohamed Bennouna 1,tetouan_bus_node_8171402889,Haj Mohamed Bennouna 1
+tetouan,35.5695827,-5.3307598,bus,Fabrique Rbahi,tetouan_bus_node_8171402890,Fabrique Rbahi
+tetouan,35.6827889,-5.3207546,bus,El Marssa,tetouan_bus_node_8171402891,El Marssa
+tetouan,35.5650588,-5.34499,bus,Coelma,tetouan_bus_node_8171402892,Coelma
+tetouan,35.3467,-5.36759,bus,Halhala,tetouan_bus_node_8171402893,Halhala
+tetouan,35.5597589,-5.4450024,bus,Grankha,tetouan_bus_node_8171402894,Grankha
+tetouan,35.6989593,-5.3313936,bus,Holiday,tetouan_bus_node_8171402895,Holiday
+tetouan,35.4634601,-5.1001928,bus,Mkad,tetouan_bus_node_8171402896,Mkad
+tetouan,35.33866,-5.36364,bus,Krouche,tetouan_bus_node_8171402897,Krouche
+tetouan,35.36773,-5.37359,bus,Berraka,tetouan_bus_node_8171402898,Berraka
+tetouan,35.6122997,-5.4924539,bus,Machachates,tetouan_bus_node_8171402899,Machachates
+tetouan,35.5649246,-5.4207973,bus,Louziyen,tetouan_bus_node_8171402900,Louziyen
+tetouan,35.5677005,-5.336648,bus,El Manar,tetouan_bus_node_8171402901,El Manar
+tetouan,35.5737272,-5.4024969,bus,Mosquée El Aela,tetouan_bus_node_8171402902,Mosquée El Aela
+tetouan,35.4825576,-5.4115902,bus,El Ksab,tetouan_bus_node_8171402903,El Ksab
+tetouan,35.4346611,-5.3909043,bus,Enissar Joue,tetouan_bus_node_8171402904,Enissar Joue
+tetouan,35.55623,-5.4163,bus,Tamuda,tetouan_bus_node_8171402905,Tamuda
+tetouan,35.6402037,-5.3232338,bus,El Filaha,tetouan_bus_node_8171402906,El Filaha
+tetouan,35.5597673,-5.43643,bus,Dechrien,tetouan_bus_node_8171402907,Dechrien
+tetouan,35.5552493,-5.3767434,bus,Saf Al Hamam 2,tetouan_bus_node_8171402908,Saf Al Hamam 2
+tetouan,35.569565,-5.4204344,bus,Torreta,tetouan_bus_node_8171402909,Torreta
+tetouan,35.4512804,-5.396582,bus,Barrage Nakhla,tetouan_bus_node_8171402910,Barrage Nakhla
+tetouan,35.5699954,-5.3993743,bus,Ecole Chouhadae,tetouan_bus_node_8171402911,Ecole Chouhadae
+tetouan,35.7265733,-5.3400568,bus,Kabila 2,tetouan_bus_node_8171402912,Kabila 2
+tetouan,35.5297369,-5.1968002,bus,Tamrabet,tetouan_bus_node_8171402913,Tamrabet
+tetouan,35.6855333,-5.3227943,bus,M'Diq,tetouan_bus_node_8171402914,M'Diq
+tetouan,35.5595791,-5.3501422,bus,Mosquée Boujdad,tetouan_bus_node_8171402915,Mosquée Boujdad
+tetouan,35.556751,-5.3889471,bus,Tahen,tetouan_bus_node_8171402916,Tahen
+tetouan,35.4601844,-5.4048222,bus,Moulay Abdessalam,tetouan_bus_node_8171441717,Moulay Abdessalam
+tetouan,35.5823166,-5.3641961,bus,Teffaline,tetouan_bus_node_8171441718,Teffaline
+tetouan,35.5557397,-5.5051673,bus,Chtab,tetouan_bus_node_8171441719,Chtab
+tetouan,35.5614273,-5.4329711,bus,Traksat,tetouan_bus_node_8171441720,Traksat
+tetouan,35.666621,-5.3180502,bus,Krouche,tetouan_bus_node_8171441721,Krouche
+tetouan,35.53744,-5.21337,bus,Campigne,tetouan_bus_node_8171441722,Campigne
+tetouan,35.3885231,-5.373295,bus,Beni Moussa,tetouan_bus_node_8171441723,Beni Moussa
+tetouan,35.61493,-5.27938,bus,Chomouae,tetouan_bus_node_8171441724,Chomouae
+tetouan,35.5540311,-5.3550246,bus,Kharrouba,tetouan_bus_node_8171441725,Kharrouba
+tetouan,35.5634119,-5.2496707,bus,Chwabel,tetouan_bus_node_8171441726,Chwabel
+tetouan,35.55706,-5.35251,bus,Ettoub,tetouan_bus_node_8171441727,Ettoub
+tetouan,35.8372749,-5.3553975,bus,Kondisa,tetouan_bus_node_8171441728,Kondisa
+tetouan,35.5806738,-5.2901637,bus,El Kharrouba,tetouan_bus_node_8171441729,El Kharrouba
+tetouan,35.5580193,-5.4535068,bus,Khmis,tetouan_bus_node_8171441730,Khmis
+tetouan,35.5449708,-5.2255135,bus,Senssla,tetouan_bus_node_8171441731,Senssla
+tetouan,35.6155214,-5.2751108,bus,Borj,tetouan_bus_node_8171441732,Borj
+tetouan,35.4234534,-5.3923962,bus,Kchoue,tetouan_bus_node_8171441734,Kchoue
+tetouan,35.5508177,-5.3635239,bus,Mgaz Lhjar 1,tetouan_bus_node_8171441735,Mgaz Lhjar 1
+tetouan,35.5524711,-5.365588,bus,Mgaz Lhjar 2,tetouan_bus_node_8171441736,Mgaz Lhjar 2
+tetouan,35.5577014,-5.3861777,bus,Boulangerie El Morabet,tetouan_bus_node_8171441737,Boulangerie El Morabet
+tetouan,35.5616996,-5.4814184,bus,Boukhari,tetouan_bus_node_8171441738,Boukhari
+tetouan,35.56565,-5.46152,bus,Maison Renault,tetouan_bus_node_8171441739,Maison Renault
+tetouan,35.5593109,-5.4613839,bus,Trik,tetouan_bus_node_8171441740,Trik
+tetouan,35.57701,-5.30724,bus,Jamae,tetouan_bus_node_8171441741,Jamae
+tetouan,35.45671,-5.09585,bus,Café Dakhla مقهى الداخلة‎,tetouan_bus_node_8171441742,Café Dakhla مقهى الداخلة‎
+tetouan,35.4399143,-5.3910695,bus,Café Ayad,tetouan_bus_node_8171441743,Café Ayad
+tetouan,35.5749802,-5.3913251,bus,Snack Loujdi,tetouan_bus_node_8171441744,Snack Loujdi
+tetouan,35.5562407,-5.392253,bus,Zariaa,tetouan_bus_node_8171441745,Zariaa
+tetouan,35.5082754,-5.1567961,bus,Awchtam,tetouan_bus_node_8171441746,Awchtam
+tetouan,35.5532026,-5.3990337,bus,Amina Bent Wahab,tetouan_bus_node_8171441747,Amina Bent Wahab
+tetouan,35.8216072,-5.3537549,bus,Rifiyenne,tetouan_bus_node_8171441748,Rifiyenne
+tetouan,35.5531007,-5.3601022,bus,Jamaat Zitoune,tetouan_bus_node_8171441749,Jamaat Zitoune
+tetouan,35.7959419,-5.3561359,bus,El Amin,tetouan_bus_node_8171441750,El Amin
+tetouan,35.6097255,-5.2939058,bus,Faculté De Lettres,tetouan_bus_node_8171441751,Faculté De Lettres
+tetouan,35.5722692,-5.2636452,bus,Sidi Abdeslam,tetouan_bus_node_8171441752,Sidi Abdeslam
+tetouan,35.5807903,-5.3640035,bus,Mosquée Ben Aboud,tetouan_bus_node_8171441753,Mosquée Ben Aboud
+tetouan,35.5747256,-5.3450305,bus,Cnss,tetouan_bus_node_8171441754,Cnss
+tetouan,35.590947,-5.4751137,bus,Bounazzal 1,tetouan_bus_node_8171441755,Bounazzal 1
+tetouan,35.4087059,-5.3793718,bus,Mrija,tetouan_bus_node_8171441756,Mrija
+tetouan,35.49717,-5.43449,bus,Aboudi,tetouan_bus_node_8171441757,Aboudi
+tetouan,35.491558,-5.4238176,bus,Ben Dakoo,tetouan_bus_node_8171441758,Ben Dakoo
+tetouan,35.4878837,-5.1357048,bus,Abita,tetouan_bus_node_8171441759,Abita
+tetouan,35.5507643,-5.360733,bus,Beni Salah,tetouan_bus_node_8171441760,Beni Salah
+tetouan,35.7663701,-5.3486353,bus,Restinga,tetouan_bus_node_8171441761,Restinga
+tetouan,35.5470717,-5.2356963,bus,Kae El Mejri,tetouan_bus_node_8171441762,Kae El Mejri
+tetouan,35.6600927,-5.3186093,bus,Jamae,tetouan_bus_node_8171441763,Jamae
+tetouan,35.5914864,-5.3536499,bus,Boujarrah 2,tetouan_bus_node_8171441764,Boujarrah 2
+tetouan,35.5838968,-5.3652749,bus,Ksar El Khalifa,tetouan_bus_node_8171441765,Ksar El Khalifa
+tetouan,35.6008215,-5.3043628,bus,Zone Industrielle,tetouan_bus_node_8171441766,Zone Industrielle
+tetouan,35.5611235,-5.473662,bus,El Harcha,tetouan_bus_node_8171441767,El Harcha
+tetouan,35.33264,-5.36049,bus,Jamae,tetouan_bus_node_8171441768,Jamae
+tetouan,35.4143684,-5.3844659,bus,Café El Mrabet,tetouan_bus_node_8171441769,Café El Mrabet
+tetouan,35.6451104,-5.3219219,bus,Campo,tetouan_bus_node_8171441770,Campo
+tetouan,35.5526751,-5.5133769,bus,El Hjar,tetouan_bus_node_8171441771,El Hjar
+tetouan,35.5865603,-5.3680674,bus,Aakbat Chata,tetouan_bus_node_8171441772,Aakbat Chata
+tetouan,35.4947861,-5.428433,bus,Ain Aicha,tetouan_bus_node_8171441773,Ain Aicha
+tetouan,35.3776807,-5.3745835,bus,Koades,tetouan_bus_node_8171441774,Koades
+tetouan,35.6309896,-5.3256934,bus,Sdouki,tetouan_bus_node_8171441775,Sdouki
+tetouan,35.4771742,-5.1171073,bus,Khandak De Riyas,tetouan_bus_node_8171441776,Khandak De Riyas
+tetouan,35.5631188,-5.4601172,bus,Bousfiha,tetouan_bus_node_8171441777,Bousfiha
+tetouan,35.5822941,-5.4011234,bus,Route Semsa 2,tetouan_bus_node_8171441778,Route Semsa 2
+tetouan,35.35601,-5.37099,bus,El Kharrouba,tetouan_bus_node_8171441779,El Kharrouba
+tetouan,35.5712607,-5.4001296,bus,Bni Khanous 1,tetouan_bus_node_8171441780,Bni Khanous 1
+tetouan,35.5728412,-5.401187,bus,Bni Khanous 2,tetouan_bus_node_8171441781,Bni Khanous 2
+tetouan,35.6553749,-5.3191485,bus,Colinord,tetouan_bus_node_8171441782,Colinord
+tetouan,35.5591949,-5.3846528,bus,Bourras,tetouan_bus_node_8171441783,Bourras
+tetouan,35.650002,-5.3205933,bus,Ghniwat,tetouan_bus_node_8171441784,Ghniwat
+tetouan,35.5714742,-5.4210141,bus,Malik Ibn Dirar - Mosquée,tetouan_bus_node_8171441785,Malik Ibn Dirar - Mosquée
+tetouan,35.565907,-5.3929798,bus,Rif (Rommana),tetouan_bus_node_8188018824,Rif (Rommana)
+tetouan,35.5685157,-5.3889969,bus,Avenue Moulay Al Hassan Belmehdi,tetouan_bus_node_8188018825,Avenue Moulay Al Hassan Belmehdi
+tetouan,35.5680726,-5.3737987,bus,Jardin Chellal,tetouan_bus_node_8188018826,Jardin Chellal
+tetouan,35.5657455,-5.3686282,bus,Mekki Nassiri - Aakbat El Halouf,tetouan_bus_node_8188018827,Mekki Nassiri - Aakbat El Halouf
+tetouan,35.5687382,-5.361292,bus,Lycée Charif Al Idrissi,tetouan_bus_node_8188018828,Lycée Charif Al Idrissi
+tetouan,35.5722042,-5.3598935,bus,Avenue Des Far,tetouan_bus_node_8188018829,Avenue Des Far
+tetouan,35.5782671,-5.3563287,bus,Avenue Des Far - Rettaha,tetouan_bus_node_8188018830,Avenue Des Far - Rettaha
+tetouan,35.5810287,-5.3532079,bus,Avenue Des Far - Safir,tetouan_bus_node_8188018831,Avenue Des Far - Safir
+tetouan,35.5861576,-5.3477545,bus,Avenue Des Far - Rif,tetouan_bus_node_8188018832,Avenue Des Far - Rif
+tetouan,35.5896333,-5.3452504,bus,Avenue Des Far - Wilaya,tetouan_bus_node_8188018833,Avenue Des Far - Wilaya
+tetouan,35.5922428,-5.3431235,bus,Avenue Des Far - El Yazidi,tetouan_bus_node_8188018834,Avenue Des Far - El Yazidi
+tetouan,35.5935163,-5.3458709,bus,Boussafou,tetouan_bus_node_8188018835,Boussafou
+tetouan,35.5945729,-5.3478232,bus,Bennouna Boussafou,tetouan_bus_node_8188018836,Bennouna Boussafou
+tetouan,35.5930051,-5.3505658,bus,Boujarrah 1,tetouan_bus_node_8188018837,Boujarrah 1
+tetouan,35.5931308,-5.3505911,bus,Boujarrah 1,tetouan_bus_node_8188018838,Boujarrah 1
+tetouan,35.5913967,-5.3535708,bus,Boujarrah 2,tetouan_bus_node_8188018839,Boujarrah 2
+tetouan,35.5877091,-5.3556898,bus,Boujarrah 3,tetouan_bus_node_8188018840,Boujarrah 3
+tetouan,35.5850082,-5.3541801,bus,Boujarrah,tetouan_bus_node_8188018841,Boujarrah
+tetouan,35.5704535,-5.3634643,bus,Bab El Okla,tetouan_bus_node_8188220733,Bab El Okla
+tetouan,35.5731609,-5.3630732,bus,Bab Saida,tetouan_bus_node_8188220734,Bab Saida
+tetouan,35.5754878,-5.3633656,bus,Ziana,tetouan_bus_node_8188220735,Ziana
+tetouan,35.5771402,-5.3627246,bus,Souk Ziana,tetouan_bus_node_8188220736,Souk Ziana
+tetouan,35.5784722,-5.3613655,bus,Mohamed Al Kharaz 1,tetouan_bus_node_8188220737,Mohamed Al Kharaz 1
+tetouan,35.579394,-5.3589601,bus,Mohamed Al Kharaz 2,tetouan_bus_node_8188220738,Mohamed Al Kharaz 2
+tetouan,35.5816482,-5.3561666,bus,Mohamed Al Kharaz 3,tetouan_bus_node_8188220739,Mohamed Al Kharaz 3
+tetouan,35.583863,-5.3524175,bus,Mohamed Al Kharaz 4,tetouan_bus_node_8188220740,Mohamed Al Kharaz 4
+tetouan,35.5849926,-5.3521767,bus,Jbel Toubkal,tetouan_bus_node_8188220741,Jbel Toubkal
+tetouan,35.585949,-5.3508893,bus,Afka,tetouan_bus_node_8188220742,Afka
+tetouan,35.5866092,-5.3492182,bus,Jbel Atlas,tetouan_bus_node_8188220743,Jbel Atlas
+tetouan,35.5925007,-5.3398727,bus,Mohamed El Yazidi,tetouan_bus_node_8188220744,Mohamed El Yazidi
+tetouan,35.5910927,-5.3341337,bus,Aéroport,tetouan_bus_node_8188220745,Aéroport
+tetouan,35.5934902,-5.3322036,bus,I.T.A,tetouan_bus_node_8188220746,I.T.A
+tetouan,35.5961468,-5.328553,bus,Cité Universitaire,tetouan_bus_node_8188220747,Cité Universitaire
+tetouan,35.5979801,-5.3247486,bus,Avenue D'Egypte,tetouan_bus_node_8188220748,Avenue D'Egypte
+tetouan,35.5923584,-5.3396148,bus,Mohamed El Yazidi,tetouan_bus_node_8188220749,Mohamed El Yazidi
+tetouan,35.5865599,-5.3492657,bus,Jbel Atlas,tetouan_bus_node_8188220750,Jbel Atlas
+tetouan,35.5850419,-5.3520912,bus,Jbel Toubkal,tetouan_bus_node_8188220751,Jbel Toubkal
+tetouan,35.5793336,-5.3589001,bus,Mohamed Al Kharaz 2,tetouan_bus_node_8188220752,Mohamed Al Kharaz 2
+tetouan,35.5771156,-5.3626753,bus,Souk Ziana,tetouan_bus_node_8188220753,Souk Ziana
+tetouan,35.5732038,-5.3630318,bus,Bab Saida,tetouan_bus_node_8188220755,Bab Saida
+tetouan,35.5704033,-5.3634212,bus,Bab El Okla,tetouan_bus_node_8188220756,Bab El Okla
+tetouan,35.5676411,-5.3658366,bus,Casa Bloque,tetouan_bus_node_8188220757,Casa Bloque
+tetouan,35.5670333,-5.3690373,bus,Jardin Moulay Rachid,tetouan_bus_node_8188220758,Jardin Moulay Rachid
+tetouan,35.6005528,-5.3267662,bus,Lot Souani (Place Palestine),tetouan_bus_node_8188220759,Lot Souani (Place Palestine)
+tetouan,35.5659175,-5.3930369,bus,Rif (Rommana),tetouan_bus_node_8188220760,Rif (Rommana)
+tetouan,35.5888901,-5.3584796,bus,Mokhtar Soussi,tetouan_bus_node_8188287495,Mokhtar Soussi
+tetouan,35.5854184,-5.3587443,bus,Fatima Al Fihria,tetouan_bus_node_8188287496,Fatima Al Fihria
+tetouan,35.5835984,-5.358729,bus,Haj Mohamed Bennouna 2,tetouan_bus_node_8188287497,Haj Mohamed Bennouna 2
+tetouan,35.5809362,-5.3605929,bus,Haj Mohamed Bennouna 1,tetouan_bus_node_8188287498,Haj Mohamed Bennouna 1
+tetouan,35.5791461,-5.3620989,bus,Cheikh Ben Larbi Alaoui,tetouan_bus_node_8188287499,Cheikh Ben Larbi Alaoui
+tetouan,35.5922368,-5.3591504,bus,Kallaline,tetouan_bus_node_8188287500,Kallaline
+tetouan,35.5791267,-5.3621719,bus,Cheikh Ben Larbi Alaoui,tetouan_bus_node_8188287501,Cheikh Ben Larbi Alaoui
+tetouan,35.5477759,-5.3983726,bus,Dar Zkiek,tetouan_bus_node_8191086253,Dar Zkiek
+tetouan,35.549828,-5.397225,bus,Ain Dar Zkiek,tetouan_bus_node_8191086254,Ain Dar Zkiek
+tetouan,35.5531709,-5.399117,bus,Amina Bent Wahab,tetouan_bus_node_8191086255,Amina Bent Wahab
+tetouan,35.5578418,-5.4086838,bus,Route De Torreta,tetouan_bus_node_8191086256,Route De Torreta
+tetouan,35.5581562,-5.4126681,bus,Grt Louha,tetouan_bus_node_8191086257,Grt Louha
+tetouan,35.5656616,-5.4117685,bus,Afriquia - Mly Hassan Bel Mehdi,tetouan_bus_node_8191086258,Afriquia - Mly Hassan Bel Mehdi
+tetouan,35.5654908,-5.392422,bus,Rommana,tetouan_bus_node_8191086259,Rommana
+tetouan,35.5654767,-5.3924111,bus,Rommana,tetouan_bus_node_8191086260,Rommana
+tetouan,35.5477586,-5.3983237,bus,Dar Zkiek,tetouan_bus_node_8191086261,Dar Zkiek
+tetouan,35.5705301,-5.383038,bus,Dar Takafa,tetouan_bus_node_8191086267,Dar Takafa
+tetouan,35.5715608,-5.4188166,bus,Nassim,tetouan_bus_node_8191149531,Nassim
+tetouan,35.5714598,-5.4209934,bus,Malik Ibn Dirar - Mosquée,tetouan_bus_node_8191149532,Malik Ibn Dirar - Mosquée
+tetouan,35.5695347,-5.4204153,bus,Torreta,tetouan_bus_node_8191149533,Torreta
+tetouan,35.5672853,-5.4218436,bus,Prison Locale,tetouan_bus_node_8191149534,Prison Locale
+tetouan,35.5650487,-5.4214327,bus,Louziyen,tetouan_bus_node_8191149535,Louziyen
+tetouan,35.5652477,-5.414973,bus,Nakkata,tetouan_bus_node_8191149536,Nakkata
+tetouan,35.5747066,-5.4051683,bus,Résidence Jardin Taboula,tetouan_bus_node_8191186411,Résidence Jardin Taboula
+tetouan,35.5737344,-5.4024899,bus,Mosquée El Aela,tetouan_bus_node_8191186412,Mosquée El Aela
+tetouan,35.5728522,-5.4011538,bus,Bni Khanous 2,tetouan_bus_node_8191186413,Bni Khanous 2
+tetouan,35.5712765,-5.4000786,bus,Bni Khanous 1,tetouan_bus_node_8191186414,Bni Khanous 1
+tetouan,35.5699653,-5.3993799,bus,Ecole Chouhadae,tetouan_bus_node_8191186415,Ecole Chouhadae
+tetouan,35.5683481,-5.4022438,bus,Résidence Yassmine,tetouan_bus_node_8191229017,Résidence Yassmine
+tetouan,35.5666376,-5.4015962,bus,Koudia,tetouan_bus_node_8191229018,Koudia
+tetouan,35.5683643,-5.4022989,bus,Résidence Yassmine,tetouan_bus_node_8191229019,Résidence Yassmine
+tetouan,35.5755092,-5.4085856,bus,Résidence El Wikaya,tetouan_bus_node_8191229021,Résidence El Wikaya
+tetouan,35.5766557,-5.4108184,bus,Mosquée El Kabdani,tetouan_bus_node_8191229022,Mosquée El Kabdani
+tetouan,35.5725426,-5.3553392,bus,Hopital Civil,tetouan_bus_node_8191355103,Hopital Civil
+tetouan,35.5730627,-5.3534404,bus,Mosquée Al Oumma,tetouan_bus_node_8191355104,Mosquée Al Oumma
+tetouan,35.5765026,-5.3502355,bus,Ecole Omar Ibn Abdelaziz,tetouan_bus_node_8191355105,Ecole Omar Ibn Abdelaziz
+tetouan,35.5779553,-5.3507416,bus,Résidence El Manar,tetouan_bus_node_8191355106,Résidence El Manar
+tetouan,35.5789534,-5.3492412,bus,Pharmacie Afassi,tetouan_bus_node_8191355107,Pharmacie Afassi
+tetouan,35.5798588,-5.3465148,bus,Etablissement Tofola,tetouan_bus_node_8191355108,Etablissement Tofola
+tetouan,35.5801367,-5.3450962,bus,Supermarché Taw,tetouan_bus_node_8191355109,Supermarché Taw
+tetouan,35.5830365,-5.3438885,bus,Café Warda,tetouan_bus_node_8191355110,Café Warda
+tetouan,35.5837182,-5.342579,bus,Ain Maloul,tetouan_bus_node_8191355111,Ain Maloul
+tetouan,35.5862488,-5.3373754,bus,Ecole Mohamed Aziman,tetouan_bus_node_8191355112,Ecole Mohamed Aziman
+tetouan,35.5874192,-5.3377749,bus,Mosquée Mohammed VI,tetouan_bus_node_8191355113,Mosquée Mohammed VI
+tetouan,35.5897844,-5.3383121,bus,Wilaya,tetouan_bus_node_8191355114,Wilaya
+tetouan,35.5970981,-5.3434755,bus,Mohamed Smaili,tetouan_bus_node_8193747822,Mohamed Smaili
+tetouan,35.6001065,-5.3405872,bus,Jnan El Haouzi,tetouan_bus_node_8193747823,Jnan El Haouzi
+tetouan,35.603177,-5.3415928,bus,Hjar Laaroussa,tetouan_bus_node_8193747824,Hjar Laaroussa
+tetouan,35.5894507,-5.3614386,bus,El Kariane,tetouan_bus_node_8193820473,El Kariane
+tetouan,35.5865582,-5.3680228,bus,Aakbat Chata,tetouan_bus_node_8193820474,Aakbat Chata
+tetouan,35.5839087,-5.3652474,bus,Ksar El Khalifa,tetouan_bus_node_8193820475,Ksar El Khalifa
+tetouan,35.582342,-5.3641577,bus,Teffaline,tetouan_bus_node_8193820476,Teffaline
+tetouan,35.5807754,-5.3639385,bus,Mosquée Ben Aboud,tetouan_bus_node_8193820477,Mosquée Ben Aboud
+tetouan,35.5789712,-5.3637621,bus,Touilaa 2,tetouan_bus_node_8193820478,Touilaa 2
+tetouan,35.5894331,-5.3614839,bus,El Kariane,tetouan_bus_node_8193820479,El Kariane
+tetouan,35.5735038,-5.3795836,bus,Diour Lahjar,tetouan_bus_node_8193863893,Diour Lahjar
+tetouan,35.5746115,-5.3813648,bus,Abdelkrim El Khattabi - Poste Maroc,tetouan_bus_node_8193863894,Abdelkrim El Khattabi - Poste Maroc
+tetouan,35.5744257,-5.3833447,bus,Souk El Fahm,tetouan_bus_node_8193863895,Souk El Fahm
+tetouan,35.5743319,-5.3865656,bus,Cinéma Victoria,tetouan_bus_node_8193863896,Cinéma Victoria
+tetouan,35.5746606,-5.3898262,bus,Cafe Terasa,tetouan_bus_node_8193863897,Cafe Terasa
+tetouan,35.5749489,-5.3913045,bus,Snack Loujdi,tetouan_bus_node_8193863898,Snack Loujdi
+tetouan,35.5752562,-5.3938099,bus,Palais Essalam,tetouan_bus_node_8193863899,Palais Essalam
+tetouan,35.575827,-5.396399,bus,Pharmacie Semsa صيدلية سمسة,tetouan_bus_node_8193863900,Pharmacie Semsa صيدلية سمسة
+tetouan,35.5785872,-5.3994564,bus,Route Semsa,tetouan_bus_node_8193863901,Route Semsa
+tetouan,35.582229,-5.4012528,bus,Route Semsa 2,tetouan_bus_node_8193863902,Route Semsa 2
+tetouan,35.591366,-5.4062439,bus,Ain Semsa,tetouan_bus_node_8193863903,Ain Semsa
+tetouan,35.5746753,-5.389792,bus,Cafe Terasa,tetouan_bus_node_8193863905,Cafe Terasa
+tetouan,35.5740642,-5.3961661,bus,Jamaa Mezouak,tetouan_bus_node_8196047483,Jamaa Mezouak
+tetouan,35.6028084,-5.3362878,bus,Marjane,tetouan_bus_node_8196133392,Marjane
+tetouan,35.6079001,-5.3346368,bus,Setine 60,tetouan_bus_node_8196133393,Setine 60
+tetouan,35.6134878,-5.3328362,bus,Koudia,tetouan_bus_node_8196133394,Koudia
+tetouan,35.6207436,-5.3293531,bus,R'Milat,tetouan_bus_node_8196133395,R'Milat
+tetouan,35.6247783,-5.3276191,bus,Rp El Mallalienne,tetouan_bus_node_8196133396,Rp El Mallalienne
+tetouan,35.565013,-5.3685056,bus,Aakbat El Halouf 1,tetouan_bus_node_8196137641,Aakbat El Halouf 1
+tetouan,35.5629673,-5.3686215,bus,Aakbat El Halouf 2,tetouan_bus_node_8196137642,Aakbat El Halouf 2
+tetouan,35.5604512,-5.370855,bus,Gare Routière,tetouan_bus_node_8196137643,Gare Routière
+tetouan,35.5552072,-5.3767084,bus,Saf Al Hamam 2,tetouan_bus_node_8196137644,Saf Al Hamam 2
+tetouan,35.5551051,-5.3788779,bus,Saf Al Hamam 1,tetouan_bus_node_8196137645,Saf Al Hamam 1
+tetouan,35.5554006,-5.3812682,bus,Les Jardins d'Andalous,tetouan_bus_node_8196137646,Les Jardins d'Andalous
+tetouan,35.5572127,-5.3836568,bus,Pharmacie Rkaina,tetouan_bus_node_8196137647,Pharmacie Rkaina
+tetouan,35.55915,-5.3846695,bus,Bourras,tetouan_bus_node_8196137648,Bourras
+tetouan,35.5576265,-5.386072,bus,Boulangerie El Morabet,tetouan_bus_node_8196137649,Boulangerie El Morabet
+tetouan,35.5566654,-5.3888879,bus,Tahen,tetouan_bus_node_8196137650,Tahen
+tetouan,35.5561387,-5.3922218,bus,Zariaa,tetouan_bus_node_8196137651,Zariaa
+tetouan,35.5554172,-5.4012762,bus,Lotissement Wikaya,tetouan_bus_node_8196137652,Lotissement Wikaya
+tetouan,35.5567895,-5.4043632,bus,Lafarge,tetouan_bus_node_8196137653,Lafarge
+tetouan,35.5561089,-5.4162305,bus,Tamuda,tetouan_bus_node_8196137654,Tamuda
+tetouan,35.5554429,-5.3812355,bus,Les Jardins d'Andalous,tetouan_bus_node_8196137655,Les Jardins d'Andalous
+tetouan,35.5626232,-5.3631793,bus,Faculté Des Sciences,tetouan_bus_node_8196161705,Faculté Des Sciences
+tetouan,35.5652783,-5.356494,bus,Casablanca 2,tetouan_bus_node_8196161706,Casablanca 2
+tetouan,35.5647603,-5.3524183,bus,Abdellah El Fakhar - Afriquia,tetouan_bus_node_8196161707,Abdellah El Fakhar - Afriquia
+tetouan,35.5648803,-5.3474246,bus,Grt Coelma,tetouan_bus_node_8196161708,Grt Coelma
+tetouan,35.5651288,-5.3450678,bus,Coelma,tetouan_bus_node_8196161709,Coelma
+tetouan,35.5678104,-5.3366103,bus,El Manar,tetouan_bus_node_8196161710,El Manar
+tetouan,35.5696925,-5.3307758,bus,Fabrique Rbahi,tetouan_bus_node_8196161711,Fabrique Rbahi
+tetouan,35.577263,-5.3073817,bus,Jamae,tetouan_bus_node_8196161712,Jamae
+tetouan,35.5808478,-5.2902524,bus,El Kharrouba,tetouan_bus_node_8196161713,El Kharrouba
+tetouan,35.5724286,-5.2634889,bus,Sidi Abdeslam,tetouan_bus_node_8196161714,Sidi Abdeslam
+tetouan,35.5634854,-5.249601,bus,Chwabel,tetouan_bus_node_8196161715,Chwabel
+tetouan,35.5506511,-5.2425521,bus,Azla,tetouan_bus_node_8196161716,Azla
+tetouan,35.5471189,-5.2355865,bus,Kae El Mejri,tetouan_bus_node_8196235917,Kae El Mejri
+tetouan,35.5449916,-5.2254207,bus,Senssla,tetouan_bus_node_8196235918,Senssla
+tetouan,35.5266981,-5.2305927,bus,Amssa,tetouan_bus_node_8196235919,Amssa
+tetouan,35.5652288,-5.3565348,bus,Casablanca 2,tetouan_bus_node_8196235920,Casablanca 2
+tetouan,35.5376328,-5.2133131,bus,Campigne,tetouan_bus_node_8196697917,Campigne
+tetouan,35.5297657,-5.1971373,bus,Tamrabet,tetouan_bus_node_8196697918,Tamrabet
+tetouan,35.5198068,-5.1767429,bus,Tamernout,tetouan_bus_node_8196697920,Tamernout
+tetouan,35.5084565,-5.1567094,bus,Awchtam,tetouan_bus_node_8196697921,Awchtam
+tetouan,35.4878653,-5.1354806,bus,Abita,tetouan_bus_node_8196697922,Abita
+tetouan,35.4828186,-5.1244393,bus,Tamgart,tetouan_bus_node_8196697923,Tamgart
+tetouan,35.4773038,-5.1169529,bus,Khandak De Riyas,tetouan_bus_node_8196697924,Khandak De Riyas
+tetouan,35.4635121,-5.1000611,bus,Mkad,tetouan_bus_node_8196697925,Mkad
+tetouan,35.4567995,-5.0956543,bus,Café Dakhla مقهى الداخلة‎,tetouan_bus_node_8196697926,Café Dakhla مقهى الداخلة‎
+tetouan,35.4521486,-5.0930215,bus,Oued Laou,tetouan_bus_node_8196697927,Oued Laou
+tetouan,35.4491552,-5.0916181,bus,Mssala,tetouan_bus_node_8196697928,Mssala
+tetouan,35.4361074,-5.108273,bus,Riyasna,tetouan_bus_node_8196697929,Riyasna
+tetouan,35.4294147,-5.1174795,bus,El Contro,tetouan_bus_node_8196697930,El Contro
+tetouan,35.4230656,-5.1218309,bus,Oued Laou,tetouan_bus_node_8196697931,Oued Laou
+tetouan,35.5480623,-5.5546304,bus,Ain Lahcen,tetouan_bus_node_8196758062,Ain Lahcen
+tetouan,35.5494808,-5.5227145,bus,Spirada,tetouan_bus_node_8196758063,Spirada
+tetouan,35.5523583,-5.5132637,bus,El Hjar,tetouan_bus_node_8196758064,El Hjar
+tetouan,35.5556082,-5.5048484,bus,Chtab,tetouan_bus_node_8196758065,Chtab
+tetouan,35.5595815,-5.499769,bus,El Manar,tetouan_bus_node_8196758066,El Manar
+tetouan,35.5632039,-5.4893513,bus,Barrage,tetouan_bus_node_8196758067,Barrage
+tetouan,35.5615571,-5.4816634,bus,Boukhari,tetouan_bus_node_8196758068,Boukhari
+tetouan,35.5609304,-5.4736671,bus,El Harcha,tetouan_bus_node_8196758069,El Harcha
+tetouan,35.5601724,-5.4679191,bus,Sahtrienne,tetouan_bus_node_8196758070,Sahtrienne
+tetouan,35.5591351,-5.4614285,bus,Trik,tetouan_bus_node_8196758071,Trik
+tetouan,35.557803,-5.4534355,bus,Khmis,tetouan_bus_node_8196758072,Khmis
+tetouan,35.5595911,-5.4449704,bus,Grankha,tetouan_bus_node_8196758073,Grankha
+tetouan,35.5595558,-5.4365181,bus,Dechrien,tetouan_bus_node_8196758074,Dechrien
+tetouan,35.5611649,-5.4330454,bus,Traksat,tetouan_bus_node_8196758075,Traksat
+tetouan,35.5627251,-5.4292614,bus,Soussi,tetouan_bus_node_8196758076,Soussi
+tetouan,35.5631068,-5.4602581,bus,Bousfiha,tetouan_bus_node_8196766600,Bousfiha
+tetouan,35.5654617,-5.4615837,bus,Maison Renault,tetouan_bus_node_8196766601,Maison Renault
+tetouan,35.5683961,-5.4648072,bus,Poste Electricité,tetouan_bus_node_8196766602,Poste Electricité
+tetouan,35.5739307,-5.466853,bus,Usine De Carreaux,tetouan_bus_node_8196766603,Usine De Carreaux
+tetouan,35.5836242,-5.4706996,bus,Piste Lawta,tetouan_bus_node_8196766604,Piste Lawta
+tetouan,35.5908602,-5.4751779,bus,Bounazzal 1,tetouan_bus_node_8196766605,Bounazzal 1
+tetouan,35.5937433,-5.477583,bus,Bounazzal 2,tetouan_bus_node_8196766606,Bounazzal 2
+tetouan,35.5984468,-5.481881,bus,Lafarge,tetouan_bus_node_8196766607,Lafarge
+tetouan,35.6046756,-5.4843194,bus,Rwida,tetouan_bus_node_8196766608,Rwida
+tetouan,35.6124709,-5.4928949,bus,Machachates,tetouan_bus_node_8196766609,Machachates
+tetouan,35.6209421,-5.4958242,bus,Souk Lakdim,tetouan_bus_node_8196766610,Souk Lakdim
+tetouan,35.6324017,-5.5009707,bus,Zouada,tetouan_bus_node_8196766611,Zouada
+tetouan,35.6643989,-5.5107635,bus,Kmis Anjra,tetouan_bus_node_8196766612,Kmis Anjra
+tetouan,35.638389,-5.4470003,bus,Laalaouia,tetouan_bus_node_8196909139,Laalaouia
+tetouan,35.6203585,-5.4527649,bus,Seddina,tetouan_bus_node_8196909140,Seddina
+tetouan,35.5971017,-5.4304686,bus,Lafarge,tetouan_bus_node_8196909141,Lafarge
+tetouan,35.5726,-5.4047536,bus,Orangina,tetouan_bus_node_8196909142,Orangina
+tetouan,35.5703889,-5.4041549,bus,Gorna Abattoirs,tetouan_bus_node_8196909143,Gorna Abattoirs
+tetouan,35.626427,-5.3413271,bus,Mallalienne ملأليين,tetouan_bus_node_8196996386,Mallalienne ملأليين
+tetouan,35.6260482,-5.3314639,bus,Mandi,tetouan_bus_node_8196996387,Mandi
+tetouan,35.5595242,-5.3500653,bus,Mosquée Boujdad,tetouan_bus_node_8197188235,Mosquée Boujdad
+tetouan,35.5569944,-5.3523958,bus,Ettoub,tetouan_bus_node_8197188236,Ettoub
+tetouan,35.5539498,-5.3549908,bus,Kharrouba,tetouan_bus_node_8197188237,Kharrouba
+tetouan,35.5530338,-5.3600198,bus,Jamaat Zitoune,tetouan_bus_node_8197188238,Jamaat Zitoune
+tetouan,35.5507054,-5.3607702,bus,Beni Salah,tetouan_bus_node_8197188239,Beni Salah
+tetouan,35.5507481,-5.363612,bus,Mgaz Lhjar 1,tetouan_bus_node_8197188240,Mgaz Lhjar 1
+tetouan,35.5523563,-5.3655636,bus,Mgaz Lhjar 2,tetouan_bus_node_8197188241,Mgaz Lhjar 2
+tetouan,35.5502998,-5.3690564,bus,Torreta,tetouan_bus_node_8197188242,Torreta
+tetouan,35.5484258,-5.3718992,bus,Bouanane,tetouan_bus_node_8197188243,Bouanane
+tetouan,35.5484411,-5.371806,bus,Bouanane,tetouan_bus_node_8197188244,Bouanane
+tetouan,35.5480412,-5.4230807,bus,Borojo,tetouan_bus_node_8197425134,Borojo
+tetouan,35.5320522,-5.4286143,bus,Dar El Khayat,tetouan_bus_node_8197425135,Dar El Khayat
+tetouan,35.503819,-5.4358275,bus,El Akba,tetouan_bus_node_8197425136,El Akba
+tetouan,35.497353,-5.434183,bus,Aboudi,tetouan_bus_node_8197425137,Aboudi
+tetouan,35.4950977,-5.4284377,bus,Ain Aicha,tetouan_bus_node_8197425138,Ain Aicha
+tetouan,35.4917178,-5.4236625,bus,Ben Dakoo,tetouan_bus_node_8197425139,Ben Dakoo
+tetouan,35.4870164,-5.4199174,bus,Barrage Martil,tetouan_bus_node_8197425140,Barrage Martil
+tetouan,35.4827609,-5.4112038,bus,El Ksab,tetouan_bus_node_8197425141,El Ksab
+tetouan,35.4704384,-5.4028155,bus,Zinat,tetouan_bus_node_8197425142,Zinat
+tetouan,35.4601839,-5.4045867,bus,Moulay Abdessalam,tetouan_bus_node_8197425143,Moulay Abdessalam
+tetouan,35.4511117,-5.3963258,bus,Barrage Nakhla,tetouan_bus_node_8197425144,Barrage Nakhla
+tetouan,35.4470778,-5.39368,bus,Café Sed,tetouan_bus_node_8197425145,Café Sed
+tetouan,35.4398589,-5.3909026,bus,Café Ayad,tetouan_bus_node_8197425146,Café Ayad
+tetouan,35.4346731,-5.3906973,bus,Enissar Joue,tetouan_bus_node_8197425147,Enissar Joue
+tetouan,35.4234671,-5.3922246,bus,Kchoue,tetouan_bus_node_8197425148,Kchoue
+tetouan,35.4142296,-5.3846125,bus,Café El Mrabet,tetouan_bus_node_8197425149,Café El Mrabet
+tetouan,35.4090207,-5.3793502,bus,Mrija,tetouan_bus_node_8197425150,Mrija
+tetouan,35.3884964,-5.3731816,bus,Beni Moussa,tetouan_bus_node_8197425151,Beni Moussa
+tetouan,35.3776405,-5.3744328,bus,Koades,tetouan_bus_node_8197425152,Koades
+tetouan,35.367732,-5.3734038,bus,Berraka,tetouan_bus_node_8197425153,Berraka
+tetouan,35.3560607,-5.370735,bus,El Kharrouba,tetouan_bus_node_8197425154,El Kharrouba
+tetouan,35.3467693,-5.367269,bus,Halhala,tetouan_bus_node_8197425155,Halhala
+tetouan,35.3387626,-5.3633284,bus,Krouche,tetouan_bus_node_8197425156,Krouche
+tetouan,35.3326913,-5.3602028,bus,Jamae,tetouan_bus_node_8197425157,Jamae
+tetouan,35.3189811,-5.3568108,bus,Beni Hassan,tetouan_bus_node_8197425158,Beni Hassan
+tetouan,35.6310059,-5.3259573,bus,Sdouki,tetouan_bus_node_8197477233,Sdouki
+tetouan,35.636839,-5.3243597,bus,Rayhana,tetouan_bus_node_8197477234,Rayhana
+tetouan,35.6404144,-5.3233932,bus,El Filaha,tetouan_bus_node_8197477235,El Filaha
+tetouan,35.6451071,-5.3221432,bus,Campo,tetouan_bus_node_8197477236,Campo
+tetouan,35.6499655,-5.3208414,bus,Ghniwat,tetouan_bus_node_8197477237,Ghniwat
+tetouan,35.6553762,-5.3193146,bus,Colinord,tetouan_bus_node_8197477238,Colinord
+tetouan,35.659783,-5.3189024,bus,Jamae,tetouan_bus_node_8197477239,Jamae
+tetouan,35.6668077,-5.318495,bus,Krouche,tetouan_bus_node_8197477240,Krouche
+tetouan,35.6767864,-5.3215493,bus,Gorna,tetouan_bus_node_8197477241,Gorna
+tetouan,35.6827643,-5.3209186,bus,El Marssa,tetouan_bus_node_8197477242,El Marssa
+tetouan,35.685441,-5.3229586,bus,M'Diq,tetouan_bus_node_8197477243,M'Diq
+tetouan,35.6988866,-5.3316203,bus,Holiday,tetouan_bus_node_8197552106,Holiday
+tetouan,35.7199289,-5.3381386,bus,Kabila,tetouan_bus_node_8197552107,Kabila
+tetouan,35.7264988,-5.3402357,bus,Kabila 2,tetouan_bus_node_8197552108,Kabila 2
+tetouan,35.7357985,-5.3421215,bus,Sania,tetouan_bus_node_8197552109,Sania
+tetouan,35.7421354,-5.3439903,bus,Studio,tetouan_bus_node_8197552110,Studio
+tetouan,35.7496749,-5.3465273,bus,Marina Smir,tetouan_bus_node_8197552111,Marina Smir
+tetouan,35.7610879,-5.3486594,bus,Marina 2,tetouan_bus_node_8197552112,Marina 2
+tetouan,35.7661931,-5.3488075,bus,Restinga,tetouan_bus_node_8197552113,Restinga
+tetouan,35.778058,-5.3485921,bus,Grand Hôtel,tetouan_bus_node_8197552114,Grand Hôtel
+tetouan,35.7874711,-5.3535859,bus,Al Mina,tetouan_bus_node_8197552115,Al Mina
+tetouan,35.7959022,-5.356402,bus,El Amin,tetouan_bus_node_8197552116,El Amin
+tetouan,35.807539,-5.3527764,bus,Fadesa,tetouan_bus_node_8197563717,Fadesa
+tetouan,35.8214495,-5.3539683,bus,Rifiyenne,tetouan_bus_node_8197563718,Rifiyenne
+tetouan,35.8372435,-5.3555419,bus,Kondisa,tetouan_bus_node_8197563719,Kondisa
+tetouan,35.8414108,-5.3551071,bus,Fnideq,tetouan_bus_node_8197563720,Fnideq
+tetouan,35.5740006,-5.3488377,bus,Terrain Saniat Rmel,tetouan_bus_node_8197637225,Terrain Saniat Rmel
+tetouan,35.5748098,-5.3451141,bus,Cnss,tetouan_bus_node_8197637226,Cnss
+tetouan,35.5766803,-5.3408995,bus,Nada,tetouan_bus_node_8197637227,Nada
+tetouan,35.5805251,-5.3368392,bus,Faculté Ossoul-Eddine,tetouan_bus_node_8197637228,Faculté Ossoul-Eddine
+tetouan,35.5830041,-5.3330209,bus,9 Avril,tetouan_bus_node_8197637229,9 Avril
+tetouan,35.5884065,-5.3249562,bus,Palais Riad,tetouan_bus_node_8197637230,Palais Riad
+tetouan,35.6010274,-5.3047759,bus,Zone Industrielle,tetouan_bus_node_8197637231,Zone Industrielle
+tetouan,35.6079401,-5.2977402,bus,Oum Keltoum,tetouan_bus_node_8197637232,Oum Keltoum
+tetouan,35.6098476,-5.2940971,bus,Faculté De Lettres,tetouan_bus_node_8197637233,Faculté De Lettres
+tetouan,35.6123826,-5.2877216,bus,Chonbira,tetouan_bus_node_8197637234,Chonbira
+tetouan,35.6137637,-5.2837644,bus,Café Bohour,tetouan_bus_node_8197637235,Café Bohour
+tetouan,35.6151076,-5.2796249,bus,Chomouae,tetouan_bus_node_8197637236,Chomouae
+tetouan,35.617984,-5.275194,bus,Ens,tetouan_bus_node_8197637237,Ens
+tetouan,35.6191479,-5.2730485,bus,Miramar,tetouan_bus_node_8197637238,Miramar
+tetouan,35.6248179,-5.2748171,bus,Chbar,tetouan_bus_node_8197637239,Chbar
+tetouan,35.6273919,-5.2815011,bus,Dalia,tetouan_bus_node_8197637240,Dalia
+tetouan,35.6308786,-5.2846342,bus,Ahrik,tetouan_bus_node_8197637241,Ahrik
+tetouan,35.5522314,-5.3674923,bus,Mgaz Lhjar 3,tetouan_bus_node_8241076237,Mgaz Lhjar 3
+tetouan,35.5636889,-5.3494805,bus,Coelma,tetouan_bus_node_8241076238,Coelma
+tetouan,35.5635596,-5.3496247,bus,Coelma,tetouan_bus_node_8241076239,Coelma
+tetouan,35.5662599,-5.3601515,bus,Casablanca 1,tetouan_bus_node_8241076240,Casablanca 1
+tetouan,35.5663358,-5.3601239,bus,Casablanca 1,tetouan_bus_node_8241076241,Casablanca 1
+tetouan,35.5690481,-5.3627821,bus,Ksar El Kebir - Bab El Okla,tetouan_bus_node_8241076243,Ksar El Kebir - Bab El Okla
+tetouan,35.5553125,-5.4012687,bus,Lotissement Wikaya,tetouan_bus_node_8241120138,Lotissement Wikaya
+tetouan,35.4482851,-5.0934987,bus,Brigade-Gendarmerie,tetouan_bus_node_8242995661,Brigade-Gendarmerie
+tetouan,35.4483626,-5.0936531,bus,Brigade-Gendarmerie,tetouan_bus_node_8242995662,Brigade-Gendarmerie
+tetouan,35.5065092,-5.4389793,bus,Ben Karrich,tetouan_bus_node_8243333383,Ben Karrich
+tetouan,35.5062447,-5.439104,bus,Ben Karrich,tetouan_bus_node_8243333384,Ben Karrich
+tetouan,35.5694525,-5.363589,bus,Bab El Okla,tetouan_bus_node_8244881546,Bab El Okla
+tetouan,35.8925456,-5.4792243,bus,Port Tanger Med-Dalia,tetouan_bus_node_8795056035,Port Tanger Med-Dalia
+tetouan,35.8786212,-5.5085714,bus,Terminal 1 Tanger Med,tetouan_bus_node_8795056036,Terminal 1 Tanger Med
+tetouan,35.808025,-5.7303461,bus,Dchar M'nar,tetouan_bus_node_10054106582,Dchar M'nar
+tetouan,35.8097989,-5.7371727,bus,Entree M'nar,tetouan_bus_node_10054106608,Entree M'nar
+tetouan,35.8278297,-5.5645912,bus,LI12 Ksar Sghir,tetouan_bus_node_10066634327,LI12 Ksar Sghir
+tetouan,35.8321219,-5.5639918,bus,LI12,tetouan_bus_node_10066634328,LI12
+tetouan,35.6825729,-5.7170359,bus,LI24 Petrofib,tetouan_bus_node_10068896370,LI24 Petrofib
+tetouan,35.6827421,-5.7168079,bus,LI24 Petrofib,tetouan_bus_node_10068896371,LI24 Petrofib
+tetouan,35.6957123,-5.7270889,bus,Centre Archivage,tetouan_bus_node_10068896380,Centre Archivage
+tetouan,35.6955346,-5.727364,bus,Centre Archivage,tetouan_bus_node_10068896381,Centre Archivage
+tetouan,35.584148,-5.3417982,bus,Arrêt node_10138642904,tetouan_bus_node_10138642904,Arrêt node_10138642904
+tetouan,35.5840566,-5.3417047,bus,Arrêt node_10138642905,tetouan_bus_node_10138642905,Arrêt node_10138642905
+tetouan,35.8192434,-5.6221022,bus,Arrêt node_10781949175,tetouan_bus_node_10781949175,Arrêt node_10781949175
+tetouan,35.809955,-5.7370979,bus,Entree M'nar,tetouan_bus_node_12266024625,Entree M'nar
+tetouan,35.808618,-5.7354607,bus,Centre M'nar,tetouan_bus_node_12266024626,Centre M'nar
+tetouan,35.8087115,-5.7354312,bus,Centre M'nar,tetouan_bus_node_12266024627,Centre M'nar
+tetouan,35.8079027,-5.7303833,bus,Dchar M'nar,tetouan_bus_node_12266024628,Dchar M'nar
+tetouan,35.8083233,-5.7323444,bus,Dchar M'nar1,tetouan_bus_node_12266024629,Dchar M'nar1
+tetouan,35.8084777,-5.7324205,bus,Dchar M'nar1,tetouan_bus_node_12266024630,Dchar M'nar1
+tetouan,35.7221165,-5.7298313,bus,Machlaoua Terminus,tetouan_bus_node_12270933022,Machlaoua Terminus
+tetouan,35.7238932,-5.7363535,bus,Ain Mechlawa,tetouan_bus_node_12270933023,Ain Mechlawa
+tetouan,35.723704,-5.736463,bus,Ain Mechlawa,tetouan_bus_node_12270933024,Ain Mechlawa
+tetouan,35.8127189,-5.7332531,bus,Bab Andalus,tetouan_bus_node_12280357122,Bab Andalus
+tetouan,35.8128697,-5.7333944,bus,Bab Andalus,tetouan_bus_node_12280357123,Bab Andalus
+tetouan,35.8161205,-5.7224625,bus,Playa Blanca,tetouan_bus_node_12280357124,Playa Blanca
+tetouan,35.8159022,-5.7225354,bus,Playa Blanca,tetouan_bus_node_12280357125,Playa Blanca
+tetouan,35.8173237,-5.7102389,bus,Talaa Lakrah,tetouan_bus_node_12280357170,Talaa Lakrah
+tetouan,35.8172373,-5.7104808,bus,Talaa Lakrah,tetouan_bus_node_12280357171,Talaa Lakrah
+tetouan,35.8266556,-5.7076278,bus,La Marée,tetouan_bus_node_12280357172,La Marée
+tetouan,35.8267866,-5.7078539,bus,La Marée,tetouan_bus_node_12280357173,La Marée
+tetouan,35.8285013,-5.7048056,bus,Sidi Kankouch,tetouan_bus_node_12280357174,Sidi Kankouch
+tetouan,35.8287487,-5.7048577,bus,Sidi Kankouch,tetouan_bus_node_12280357175,Sidi Kankouch
+tetouan,35.8289181,-5.6994917,bus,Sidi Kankouch 1,tetouan_bus_node_12280357176,Sidi Kankouch 1
+tetouan,35.8291693,-5.699479,bus,Sidi Kankouch 1,tetouan_bus_node_12280357177,Sidi Kankouch 1
+tetouan,35.8272085,-5.6820478,bus,Zrarae,tetouan_bus_node_12280357178,Zrarae
+tetouan,35.8270267,-5.6819917,bus,Zrarae,tetouan_bus_node_12280357179,Zrarae
+tetouan,35.827481,-5.6754502,bus,Arrêt node_12280396801,tetouan_bus_node_12280396801,Arrêt node_12280396801
+tetouan,35.8245813,-5.6733884,bus,Zrarae 2,tetouan_bus_node_12280396802,Zrarae 2
+tetouan,35.8244547,-5.673634,bus,Zrarae 2,tetouan_bus_node_12280396803,Zrarae 2
+tetouan,35.8260603,-5.6680183,bus,Tlat Sebtaoui,tetouan_bus_node_12280396804,Tlat Sebtaoui
+tetouan,35.8262955,-5.6679737,bus,Tlat Sebtaoui,tetouan_bus_node_12280396805,Tlat Sebtaoui
+tetouan,35.8257434,-5.6606598,bus,Hotel Tarifa,tetouan_bus_node_12280396806,Hotel Tarifa
+tetouan,35.825846,-5.6607864,bus,Hotel Tarifa,tetouan_bus_node_12280396807,Hotel Tarifa
+tetouan,35.8228847,-5.6535217,bus,Oued Aliane,tetouan_bus_node_12280396808,Oued Aliane
+tetouan,35.8230657,-5.653425,bus,Oued Aliane,tetouan_bus_node_12280396809,Oued Aliane
+tetouan,35.8197562,-5.6471357,bus,Mosquee Oued Aliane,tetouan_bus_node_12280396810,Mosquee Oued Aliane
+tetouan,35.8199154,-5.6471862,bus,Mosquee Oued Aliane,tetouan_bus_node_12280396811,Mosquee Oued Aliane
+tetouan,35.8199224,-5.6412737,bus,Entree Mezquita,tetouan_bus_node_12280396812,Entree Mezquita
+tetouan,35.8197548,-5.6412479,bus,Entree Mezquita,tetouan_bus_node_12280396813,Entree Mezquita
+tetouan,35.8171265,-5.6373483,bus,Pharmacie Oued Alyene,tetouan_bus_node_12280396814,Pharmacie Oued Alyene
+tetouan,35.8171047,-5.6370438,bus,Pharmacie Oued Alyene,tetouan_bus_node_12280396815,Pharmacie Oued Alyene
+tetouan,35.8228749,-5.6322004,bus,Dhadeh,tetouan_bus_node_12280396833,Dhadeh
+tetouan,35.8233181,-5.6342592,bus,Dhadeh,tetouan_bus_node_12280396834,Dhadeh
+tetouan,35.8191655,-5.621827,bus,Fardioua,tetouan_bus_node_12280396835,Fardioua
+tetouan,35.8191162,-5.6219542,bus,Fardioua,tetouan_bus_node_12280396836,Fardioua
+tetouan,35.8120781,-5.6164531,bus,Hassana 1,tetouan_bus_node_12280396837,Hassana 1
+tetouan,35.8122418,-5.6163241,bus,Hassana 1,tetouan_bus_node_12280396838,Hassana 1
+tetouan,35.8108894,-5.6147864,bus,Hassana 2,tetouan_bus_node_12280396839,Hassana 2
+tetouan,35.8111066,-5.6147045,bus,Hassana 2,tetouan_bus_node_12280396840,Hassana 2
+tetouan,35.8188031,-5.6124009,bus,Ghaoujine 1,tetouan_bus_node_12280396841,Ghaoujine 1
+tetouan,35.8188209,-5.6126064,bus,Ghaoujine 1,tetouan_bus_node_12280396842,Ghaoujine 1
+tetouan,35.8270785,-5.610985,bus,poste Elect Ferdioua,tetouan_bus_node_12280396843,poste Elect Ferdioua
+tetouan,35.8271471,-5.6111076,bus,poste Elect Ferdioua,tetouan_bus_node_12280396844,poste Elect Ferdioua
+tetouan,35.8265448,-5.6019289,bus,Ghaoujine 2,tetouan_bus_node_12280396845,Ghaoujine 2
+tetouan,35.8267585,-5.6019513,bus,Ghaoujine 2,tetouan_bus_node_12280396846,Ghaoujine 2
+tetouan,35.8289167,-5.5987468,bus,Mliech,tetouan_bus_node_12280396847,Mliech
+tetouan,35.8293259,-5.5983486,bus,Mliech,tetouan_bus_node_12280396848,Mliech
+tetouan,35.8310963,-5.5932663,bus,Diki,tetouan_bus_node_12280396849,Diki
+tetouan,35.8312748,-5.5933691,bus,Diki,tetouan_bus_node_12280396850,Diki
+tetouan,35.8303255,-5.584411,bus,Hatba,tetouan_bus_node_12280396883,Hatba
+tetouan,35.8315076,-5.5841811,bus,Hatba,tetouan_bus_node_12280396884,Hatba
+tetouan,35.8354407,-5.572907,bus,Ezzahara,tetouan_bus_node_12280396885,Ezzahara
+tetouan,35.8352838,-5.5725936,bus,Ezzahara,tetouan_bus_node_12280396886,Ezzahara
+tetouan,35.8392349,-5.5663014,bus,Gendarmerie,tetouan_bus_node_12280396887,Gendarmerie
+tetouan,35.8393888,-5.5663647,bus,Gendarmerie,tetouan_bus_node_12280396888,Gendarmerie
+tetouan,35.8447765,-5.561531,bus,Ksar Sghir,tetouan_bus_node_12280396889,Ksar Sghir
+tetouan,35.8440405,-5.5615205,bus,Ksar Sghir,tetouan_bus_node_12280396890,Ksar Sghir
+tetouan,35.840886,-5.5579878,bus,Ksar El Majaz,tetouan_bus_node_12280396891,Ksar El Majaz
+tetouan,35.8409455,-5.5564101,bus,Ksar El Majaz,tetouan_bus_node_12280396892,Ksar El Majaz
+tetouan,35.8433217,-5.5524093,bus,Station Ziz,tetouan_bus_node_12280396893,Station Ziz
+tetouan,35.8434385,-5.5524645,bus,Station Ziz,tetouan_bus_node_12280396894,Station Ziz
+tetouan,35.8452149,-5.5510224,bus,le petit poisson,tetouan_bus_node_12280396895,le petit poisson
+tetouan,35.8464846,-5.5494559,bus,Gare Ksar Sghir,tetouan_bus_node_12280396896,Gare Ksar Sghir
+tetouan,35.8465899,-5.5495223,bus,Gare Ksar Sghir,tetouan_bus_node_12280396897,Gare Ksar Sghir
+tetouan,35.8507902,-5.543868,bus,Oued Ghlala 1,tetouan_bus_node_12280396902,Oued Ghlala 1
+tetouan,35.8509578,-5.5440359,bus,Oued Ghlala 1,tetouan_bus_node_12280396903,Oued Ghlala 1
+tetouan,35.8521184,-5.5412894,bus,Oued Ghlala 1,tetouan_bus_node_12280396904,Oued Ghlala 1
+tetouan,35.8522193,-5.5413641,bus,Oued Ghlala 1,tetouan_bus_node_12280396905,Oued Ghlala 1
+tetouan,35.8568911,-5.534163,bus,Tanger Med 2,tetouan_bus_node_12280396907,Tanger Med 2
+tetouan,35.8569834,-5.5345901,bus,Tanger Med 2,tetouan_bus_node_12280396908,Tanger Med 2
+tetouan,35.8595264,-5.5327719,bus,Ksar sghir en face Tanger Med 210817,tetouan_bus_node_12280396909,Ksar sghir en face Tanger Med 210817
+tetouan,35.8654066,-5.5275072,bus,Mosquee Mlied,tetouan_bus_node_12280396910,Mosquee Mlied
+tetouan,35.8655959,-5.5277039,bus,Mosquee Mlied,tetouan_bus_node_12280396911,Mosquee Mlied
+tetouan,35.8685198,-5.523268,bus,Sascat,tetouan_bus_node_12280396913,Sascat
+tetouan,35.8687176,-5.5233236,bus,Sascat,tetouan_bus_node_12280396914,Sascat
+tetouan,35.8750772,-5.513313,bus,Sakia Al Houta,tetouan_bus_node_12280396915,Sakia Al Houta
+tetouan,35.8823682,-5.4990732,bus,Gare Port Maritiem,tetouan_bus_node_12280396917,Gare Port Maritiem
+tetouan,35.8826017,-5.4990305,bus,Gare Port Maritiem,tetouan_bus_node_12280396918,Gare Port Maritiem
+tetouan,35.7944032,-5.737077,bus,Entree Nouinouich,tetouan_bus_node_12282189251,Entree Nouinouich
+tetouan,35.7953356,-5.7314607,bus,Ecole Nouinouich,tetouan_bus_node_12282189252,Ecole Nouinouich
+tetouan,35.7965334,-5.7281463,bus,Mosquee Nouinouich,tetouan_bus_node_12282189253,Mosquee Nouinouich
+tetouan,35.7940121,-5.7252047,bus,Nouinouich,tetouan_bus_node_12282189258,Nouinouich
+tetouan,35.7919333,-5.7213201,bus,Centre de Formation,tetouan_bus_node_12282189259,Centre de Formation
+tetouan,35.789151,-5.7181787,bus,Nouinouich Terminus,tetouan_bus_node_12282189260,Nouinouich Terminus
+tetouan,35.7892148,-5.7180661,bus,Nouinouich Terminus,tetouan_bus_node_12282189261,Nouinouich Terminus
+tetouan,35.7921514,-5.7212936,bus,Centre de Formation,tetouan_bus_node_12282189262,Centre de Formation
+tetouan,35.7942857,-5.7251807,bus,Nouinouich,tetouan_bus_node_12282189263,Nouinouich
+tetouan,35.7967179,-5.7283298,bus,Mosquee Nouinouich,tetouan_bus_node_12282189264,Mosquee Nouinouich
+tetouan,35.7953936,-5.731303,bus,Ecole Nouinouich,tetouan_bus_node_12282189265,Ecole Nouinouich
+tetouan,35.7944712,-5.7373573,bus,Entree Nouinouich,tetouan_bus_node_12282189266,Entree Nouinouich
+tetouan,35.7236131,-5.7381536,bus,Ain Mechlawa 2,tetouan_bus_node_12282873782,Ain Mechlawa 2
+tetouan,35.7234753,-5.7383598,bus,Ain Mechlawa 2,tetouan_bus_node_12282873783,Ain Mechlawa 2
+tetouan,35.6515676,-5.659882,bus,Cherafat Terminus,tetouan_bus_node_12282880963,Cherafat Terminus
+tetouan,35.6517076,-5.6600293,bus,Cherafat Terminus,tetouan_bus_node_12282880964,Cherafat Terminus
+tetouan,35.7146199,-5.7337113,bus,Bni Ouassine,tetouan_bus_node_12282884101,Bni Ouassine
+tetouan,35.7146653,-5.7333853,bus,Bni Ouassine,tetouan_bus_node_12282884102,Bni Ouassine
+tetouan,35.7070809,-5.7332654,bus,Nejme Chamal,tetouan_bus_node_12282884105,Nejme Chamal
+tetouan,35.7071403,-5.7330186,bus,Nejma Chamal,tetouan_bus_node_12282884106,Nejma Chamal
+tetouan,35.6915935,-5.7249082,bus,Entree Zinat,tetouan_bus_node_12282884107,Entree Zinat
+tetouan,35.6914422,-5.7252761,bus,Entree Zinat,tetouan_bus_node_12282884108,Entree Zinat
+tetouan,35.7003588,-5.729171,bus,Usine Millefueille,tetouan_bus_node_12282884109,Usine Millefueille
+tetouan,35.7002453,-5.7293992,bus,Usine Millefueille,tetouan_bus_node_12282884110,Usine Millefueille
+tetouan,35.6779335,-5.7031143,bus,Akchab,tetouan_bus_node_12282884111,Akchab
+tetouan,35.6781601,-5.7032801,bus,Akchab,tetouan_bus_node_12282884112,Akchab
+tetouan,35.677532,-5.7062843,bus,Pont Mellousa,tetouan_bus_node_12282884113,Pont Mellousa
+tetouan,35.6778642,-5.7060637,bus,Pont Mellousa,tetouan_bus_node_12282884114,Pont Mellousa
+tetouan,35.680752,-5.6946468,bus,Ain Mechlawa,tetouan_bus_node_12282884121,Ain Mechlawa
+tetouan,35.6805436,-5.694619,bus,Entree Cherafate,tetouan_bus_node_12282884122,Entree Cherafate
+tetouan,35.6764007,-5.6929201,bus,Cafe Asia,tetouan_bus_node_12282884123,Cafe Asia
+tetouan,35.6766011,-5.6927538,bus,Cafe Asia,tetouan_bus_node_12282884124,Cafe Asia
+tetouan,35.6759246,-5.6847569,bus,Cafe Cherafate,tetouan_bus_node_12282884125,Cafe Cherafate
+tetouan,35.6761348,-5.6846437,bus,Cafe Cherafate,tetouan_bus_node_12282884126,Cafe Cherafate
+tetouan,35.6748923,-5.6795445,bus,Entree Tac,tetouan_bus_node_12282884127,Entree Tac
+tetouan,35.6750776,-5.6793796,bus,Entree Tac,tetouan_bus_node_12282884128,Entree Tac
+tetouan,35.673797,-5.6662286,bus,Gendarmerie Tac,tetouan_bus_node_12282884326,Gendarmerie Tac
+tetouan,35.6743126,-5.6662327,bus,Gendarmerie Tac,tetouan_bus_node_12282884327,Gendarmerie Tac
+tetouan,35.6651132,-5.6661393,bus,Hakama,tetouan_bus_node_12282884446,Hakama
+tetouan,35.6651465,-5.6655645,bus,Hakama,tetouan_bus_node_12282884447,Hakama
+tetouan,35.661726,-5.6656329,bus,Brareq,tetouan_bus_node_12282884448,Brareq
+tetouan,35.6617564,-5.6660319,bus,Brareq,tetouan_bus_node_12282884449,Brareq
+tetouan,35.6570939,-5.6652819,bus,Douane Tac,tetouan_bus_node_12282884450,Douane Tac
+tetouan,35.6577647,-5.665204,bus,Douane Tac,tetouan_bus_node_12282884451,Douane Tac
+tetouan,35.6539872,-5.6644427,bus,Hands,tetouan_bus_node_12282884452,Hands
+tetouan,35.6528589,-5.6636431,bus,Hands,tetouan_bus_node_12282884453,Hands
+tetouan,35.651201,-5.6618708,bus,Jouamaa,tetouan_bus_node_12282884528,Jouamaa
+tetouan,35.6513982,-5.6617881,bus,Jouamaa,tetouan_bus_node_12282884529,Jouamaa
+tetouan,35.6740891,-5.7004591,bus,Tayfi,tetouan_bus_node_12285954736,Tayfi
+tetouan,35.6739884,-5.7006765,bus,Tayfi,tetouan_bus_node_12285954737,Tayfi
+tetouan,35.6618565,-5.6973811,bus,Sayoufa,tetouan_bus_node_12285954738,Sayoufa
+tetouan,35.6619652,-5.6971341,bus,Sayoufa,tetouan_bus_node_12285954739,Sayoufa
+tetouan,35.6562675,-5.6906388,bus,Hakama,tetouan_bus_node_12285954769,Hakama
+tetouan,35.6560569,-5.6908442,bus,Hakama,tetouan_bus_node_12285954770,Hakama
+tetouan,35.6488169,-5.6874178,bus,Daya,tetouan_bus_node_12285954771,Daya
+tetouan,35.6488044,-5.6876597,bus,Daya,tetouan_bus_node_12285954772,Daya
+tetouan,35.6376514,-5.6836567,bus,Dhar Soulla,tetouan_bus_node_12285954773,Dhar Soulla
+tetouan,35.6374937,-5.6839712,bus,Dhar Soulla,tetouan_bus_node_12285954774,Dhar Soulla
+tetouan,35.6210454,-5.6690329,bus,Bounyal,tetouan_bus_node_12286285299,Bounyal
+tetouan,35.6210013,-5.669316,bus,Bounyal,tetouan_bus_node_12286285300,Bounyal
+tetouan,35.6129024,-5.6640426,bus,Weljat Bahri,tetouan_bus_node_12286288119,Weljat Bahri
+tetouan,35.6128731,-5.6643514,bus,Weljat Bahri,tetouan_bus_node_12286288120,Weljat Bahri
+tetouan,35.6048181,-5.6563724,bus,Gaada,tetouan_bus_node_12286288128,Gaada
+tetouan,35.6046781,-5.6568072,bus,Gaada,tetouan_bus_node_12286288129,Gaada
+tetouan,35.5848619,-5.6402632,bus,Cruce Blanco,tetouan_bus_node_12286288155,Cruce Blanco
+tetouan,35.5847731,-5.6406387,bus,Cruce Blanco,tetouan_bus_node_12286288156,Cruce Blanco
+tetouan,35.5785944,-5.6510456,bus,Usine Construction,tetouan_bus_node_12286288171,Usine Construction
+tetouan,35.5784209,-5.6507967,bus,Usine Construction,tetouan_bus_node_12286288172,Usine Construction
+tetouan,35.5750949,-5.6552452,bus,Khnaq El Had,tetouan_bus_node_12286288173,Khnaq El Had
+tetouan,35.5752444,-5.6553164,bus,Khnaq El Had,tetouan_bus_node_12286288174,Khnaq El Had
+tetouan,35.574121,-5.6610377,bus,Bel Abbas,tetouan_bus_node_12286288175,Bel Abbas
+tetouan,35.5743202,-5.6610056,bus,Bel Abbas,tetouan_bus_node_12286288176,Bel Abbas
+tetouan,35.5734649,-5.6685598,bus,Ras Laaqba,tetouan_bus_node_12286288177,Ras Laaqba
+tetouan,35.5733039,-5.6683891,bus,Ras Laaqba,tetouan_bus_node_12286288178,Ras Laaqba
+tetouan,35.5654286,-5.6780456,bus,Laazzaba,tetouan_bus_node_12286288179,Laazzaba
+tetouan,35.565337,-5.6778855,bus,Laazzaba,tetouan_bus_node_12286288180,Laazzaba
+tetouan,35.5627424,-5.6813454,bus,Dalia Dar Chaoui,tetouan_bus_node_12286288181,Dalia Dar Chaoui
+tetouan,35.5626757,-5.6811815,bus,Dalia Dar Chaoui,tetouan_bus_node_12286288182,Dalia Dar Chaoui
+tetouan,35.5589016,-5.6841048,bus,Soodi,tetouan_bus_node_12286288183,Soodi
+tetouan,35.5589351,-5.6842695,bus,Soodi,tetouan_bus_node_12286288184,Soodi
+tetouan,35.546132,-5.689816,bus,Bir Dar Chaoui,tetouan_bus_node_12286288185,Bir Dar Chaoui
+tetouan,35.5462414,-5.6900254,bus,Bir Dar Chaoui,tetouan_bus_node_12286288186,Bir Dar Chaoui
+tetouan,35.5401124,-5.6958096,bus,Hsiouess,tetouan_bus_node_12286288187,Hsiouess
+tetouan,35.5401598,-5.6960695,bus,Hsiouess,tetouan_bus_node_12286288188,Hsiouess
+tetouan,35.5383057,-5.6995602,bus,Road Mansouri,tetouan_bus_node_12286288189,Road Mansouri
+tetouan,35.5383784,-5.699654,bus,Road Mansouri,tetouan_bus_node_12286288190,Road Mansouri
+tetouan,35.5331149,-5.7064504,bus,Entree Dar Chaoui,tetouan_bus_node_12286288195,Entree Dar Chaoui
+tetouan,35.5332167,-5.7065398,bus,Entree Dar Chaoui,tetouan_bus_node_12286288196,Entree Dar Chaoui
+tetouan,35.5305173,-5.7098546,bus,R.P Dar Chaoui,tetouan_bus_node_12286288199,R.P Dar Chaoui
+tetouan,35.5304948,-5.7099933,bus,R.P Dar Chaoui,tetouan_bus_node_12286288200,R.P Dar Chaoui
+tetouan,35.5321163,-5.7118003,bus,Bekkour,tetouan_bus_node_12286288201,Bekkour
+tetouan,35.532229,-5.7118316,bus,Bekkour,tetouan_bus_node_12286288202,Bekkour
+tetouan,35.5322239,-5.7152904,bus,Pharmacie Dar Chaoui,tetouan_bus_node_12286288203,Pharmacie Dar Chaoui
+tetouan,35.5321292,-5.7152361,bus,Pharmacie Dar Chaoui,tetouan_bus_node_12286288204,Pharmacie Dar Chaoui
+tetouan,35.5309992,-5.7175025,bus,Baqal Abdelwahid,tetouan_bus_node_12286288206,Baqal Abdelwahid
+tetouan,35.531101,-5.7175918,bus,Baqal Abdelwahid,tetouan_bus_node_12286288207,Baqal Abdelwahid
+tetouan,35.5305557,-5.7186483,bus,Mosquee Dar Chaoui,tetouan_bus_node_12286288208,Mosquee Dar Chaoui
+tetouan,35.5304547,-5.7185553,bus,Mosquee Dar Chaoui,tetouan_bus_node_12286288209,Mosquee Dar Chaoui
+tetouan,35.682114,-5.6907462,bus,Hotel Tanger Med,tetouan_bus_node_12290766617,Hotel Tanger Med
+tetouan,35.6823038,-5.6908241,bus,Hotel Tanger Med,tetouan_bus_node_12290766618,Hotel Tanger Med
+tetouan,35.6836231,-5.687784,bus,Renault-Nissan Group,tetouan_bus_node_12290766619,Renault-Nissan Group
+tetouan,35.6837887,-5.6878767,bus,Renault-Nissan Group,tetouan_bus_node_12290766620,Renault-Nissan Group
+tetouan,35.6869182,-5.6805097,bus,Shell Mellousa,tetouan_bus_node_12290766621,Shell Mellousa
+tetouan,35.6870601,-5.6805002,bus,Shell Mellousa,tetouan_bus_node_12290766622,Shell Mellousa
+tetouan,35.6939978,-5.655928,bus,Entree Karian,tetouan_bus_node_12290766691,Entree Karian
+tetouan,35.6941392,-5.6560694,bus,Entree Karian,tetouan_bus_node_12290766692,Entree Karian
+tetouan,35.6992685,-5.6556123,bus,Cafe Erroummane,tetouan_bus_node_12290766700,Cafe Erroummane
+tetouan,35.6992685,-5.6558679,bus,Cafe Erroummane,tetouan_bus_node_12290771801,Cafe Erroummane
+tetouan,35.7027194,-5.6556136,bus,Dchar Erroummane,tetouan_bus_node_12290771802,Dchar Erroummane
+tetouan,35.7026193,-5.6557423,bus,Dchar Erroummane,tetouan_bus_node_12290771803,Dchar Erroummane
+tetouan,35.7141665,-5.6522661,bus,Entree Tafoughalt,tetouan_bus_node_12290771804,Entree Tafoughalt
+tetouan,35.7142242,-5.6523711,bus,Entree Tafoughalt,tetouan_bus_node_12290771805,Entree Tafoughalt
+tetouan,35.7170715,-5.6483539,bus,Mawadiss,tetouan_bus_node_12290771807,Mawadiss
+tetouan,35.7170582,-5.648485,bus,Mawadiss,tetouan_bus_node_12290771808,Mawadiss
+tetouan,35.7223963,-5.6440457,bus,Ain Dib,tetouan_bus_node_12290771809,Ain Dib
+tetouan,35.7225161,-5.6440744,bus,Ain Dib,tetouan_bus_node_12290771810,Ain Dib
+tetouan,35.7209382,-5.6367294,bus,Sidi Mekhfi,tetouan_bus_node_12290771811,Sidi Mekhfi
+tetouan,35.7211812,-5.6366795,bus,Sidi Mekhfi,tetouan_bus_node_12290771812,Sidi Mekhfi
+tetouan,35.7242358,-5.6325964,bus,Al Mrina,tetouan_bus_node_12290771813,Al Mrina
+tetouan,35.7242561,-5.6328292,bus,Al Mrina,tetouan_bus_node_12290771814,Al Mrina
+tetouan,35.730832,-5.6326381,bus,Al Mrina 2,tetouan_bus_node_12290771815,Al Mrina 2
+tetouan,35.7308371,-5.632895,bus,Al Mrina 2,tetouan_bus_node_12290771816,Al Mrina 2
+tetouan,35.732485,-5.6334338,bus,Dar Soussi,tetouan_bus_node_12290771817,Dar Soussi
+tetouan,35.7324392,-5.6336531,bus,Dar Soussi,tetouan_bus_node_12290771818,Dar Soussi
+tetouan,35.7258292,-5.6324769,bus,Commune Melloussa,tetouan_bus_node_12290771819,Commune Melloussa
+tetouan,35.725855,-5.6327107,bus,Commune Melloussa,tetouan_bus_node_12290771820,Commune Melloussa
+tetouan,35.7382576,-5.6311369,bus,Melloussa,tetouan_bus_node_12290771835,Melloussa
+tetouan,35.7382806,-5.6313211,bus,Melloussa,tetouan_bus_node_12290771836,Melloussa
+tetouan,35.6870268,-5.7245426,bus,Cherarba,tetouan_bus_node_12290798421,Cherarba
+tetouan,35.6871019,-5.7246895,bus,Cherarba,tetouan_bus_node_12290798422,Cherarba
+tetouan,35.6807645,-5.7247318,bus,Cherarba 2,tetouan_bus_node_12290798423,Cherarba 2
+tetouan,35.6808087,-5.7249004,bus,Cherarba 2,tetouan_bus_node_12290798424,Cherarba 2
+tetouan,35.6784417,-5.7306443,bus,Cherarba 3,tetouan_bus_node_12290798425,Cherarba 3
+tetouan,35.6786117,-5.730868,bus,Cherarba 3,tetouan_bus_node_12290798426,Cherarba 3
+tetouan,35.6787111,-5.7344066,bus,Cherarba 4,tetouan_bus_node_12290798438,Cherarba 4
+tetouan,35.6788791,-5.7344692,bus,Cherarba 4,tetouan_bus_node_12290798439,Cherarba 4
+tetouan,35.6782519,-5.7361959,bus,Laqueleya,tetouan_bus_node_12290798440,Laqueleya
+tetouan,35.6783152,-5.736286,bus,Laqueleya,tetouan_bus_node_12290798441,Laqueleya
+tetouan,35.6773964,-5.7387028,bus,Laqueleya 2,tetouan_bus_node_12290798442,Laqueleya 2
+tetouan,35.6773229,-5.7386179,bus,Laqueleya 2,tetouan_bus_node_12290798443,Laqueleya 2
+tetouan,35.6500502,-5.7387908,bus,Azzinate 4,tetouan_bus_node_12290835014,Azzinate 4
+tetouan,35.6501538,-5.7388711,bus,Azzinate 4,tetouan_bus_node_12290835015,Azzinate 4
+tetouan,35.6511291,-5.7333158,bus,Azzinate Terminus,tetouan_bus_node_12290835046,Azzinate Terminus
+tetouan,35.6509968,-5.7332406,bus,Azzinate Terminus,tetouan_bus_node_12290835047,Azzinate Terminus
+tetouan,35.5273678,-5.7272134,bus,Riad Safah,tetouan_bus_node_12293778037,Riad Safah
+tetouan,35.5274836,-5.7271417,bus,Riad Safah,tetouan_bus_node_12293778038,Riad Safah
+tetouan,35.5291717,-5.7278767,bus,Dar Mbakhat,tetouan_bus_node_12293778039,Dar Mbakhat
+tetouan,35.5293276,-5.7279323,bus,Dar Mbakhat,tetouan_bus_node_12293778040,Dar Mbakhat
+tetouan,35.8875184,-5.3069574,bus,Calle Real - La Campana,tetouan_bus_node_12645863573,Calle Real - La Campana
+tetouan,35.8889999,-5.3040023,bus,Calle Real - Lope de Vega,tetouan_bus_node_12645863574,Calle Real - Lope de Vega
+tetouan,35.8907693,-5.3019588,bus,Calle Real - Electrónica Valero,tetouan_bus_node_12645863575,Calle Real - Electrónica Valero
+tetouan,35.8922019,-5.3005602,bus,Juan I de Portugal,tetouan_bus_node_12645863576,Juan I de Portugal
+tetouan,35.8924737,-5.2998488,bus,Cruz Roja,tetouan_bus_node_12645863578,Cruz Roja
+tetouan,35.8928119,-5.2996516,bus,Asamblea Cruz Roja - Maresco,tetouan_bus_node_12645863579,Asamblea Cruz Roja - Maresco
+tetouan,35.8912431,-5.2979809,bus,Pozo Rayo (Campus Universitario),tetouan_bus_node_12645863581,Pozo Rayo (Campus Universitario)
+tetouan,35.8907736,-5.2978062,bus,Escuelas Prácticas,tetouan_bus_node_12645863582,Escuelas Prácticas
+tetouan,35.8910537,-5.2973342,bus,Escuelas Prácticas,tetouan_bus_node_12645863583,Escuelas Prácticas
+tetouan,35.8894548,-5.2993429,bus,Recinto Sur - Depósito,tetouan_bus_node_12645863584,Recinto Sur - Depósito
+tetouan,35.8884886,-5.3003017,bus,Recinto Sur - Hostal Cateto,tetouan_bus_node_12645863585,Recinto Sur - Hostal Cateto
+tetouan,35.88662,-5.3032479,bus,Recinto Sur - Local Social,tetouan_bus_node_12645863586,Recinto Sur - Local Social
+tetouan,35.8865956,-5.3029683,bus,Recinto Sur - Local Social,tetouan_bus_node_12645863587,Recinto Sur - Local Social
+tetouan,35.8868425,-5.3021692,bus,C/ Sevilla,tetouan_bus_node_12645863590,C/ Sevilla
+tetouan,35.8922996,-5.296892,bus,Sarchal - Urbanización Monte Hacho,tetouan_bus_node_12645863595,Sarchal - Urbanización Monte Hacho
+tetouan,35.8908969,-5.2918322,bus,Sarchal - Rotonda de la Virgen,tetouan_bus_node_12645863599,Sarchal - Rotonda de la Virgen
+tetouan,35.8907113,-5.2962247,bus,Sarchal - Caminito de Ronda,tetouan_bus_node_12646032423,Sarchal - Caminito de Ronda
+tetouan,35.895582,-5.2995832,bus,San Amaro - Tanatorio,tetouan_bus_node_12646032424,San Amaro - Tanatorio
+tetouan,35.8978824,-5.298683,bus,Parque de San Amaro,tetouan_bus_node_12647449359,Parque de San Amaro
+tetouan,35.9004585,-5.2982887,bus,San Amaro - Bolera,tetouan_bus_node_12647449362,San Amaro - Bolera
+tetouan,35.9039619,-5.2892317,bus,Cementerio,tetouan_bus_node_12647449363,Cementerio
+tetouan,35.900279,-5.2982108,bus,San Amaro - Acceso Escalera,tetouan_bus_node_12647449388,San Amaro - Acceso Escalera
+tetouan,35.8930973,-5.3008965,bus,Antiguo Hospital - Cruz Roja,tetouan_bus_node_12647449389,Antiguo Hospital - Cruz Roja
+tetouan,35.8914476,-5.303597,bus,Marina Española - Patio Páramo,tetouan_bus_node_12647449390,Marina Española - Patio Páramo
+tetouan,35.8912832,-5.3036006,bus,Patio Páramo,tetouan_bus_node_12647449391,Patio Páramo
+tetouan,35.8887915,-5.309978,bus,Marina Española - Gobierno Militar,tetouan_bus_node_12647449392,Marina Española - Gobierno Militar
+tetouan,35.8888347,-5.3092466,bus,Marina Española - Millán Astray,tetouan_bus_node_12647449393,Marina Española - Millán Astray
+tetouan,35.8899675,-5.3066392,bus,Baños Árabes,tetouan_bus_node_12647449394,Baños Árabes
+tetouan,35.889755,-5.3217025,bus,Avenida de España - Parque Argentina,tetouan_bus_node_12648449349,Avenida de España - Parque Argentina
+tetouan,35.8905083,-5.3294877,bus,Avenida Ejército Español,tetouan_bus_node_12648449352,Avenida Ejército Español
+tetouan,35.8902425,-5.3295386,bus,Avenida Ejército Español,tetouan_bus_node_12648449353,Avenida Ejército Español
+tetouan,35.8891302,-5.3208686,bus,Avenida de España - Bar Noray,tetouan_bus_node_12648449357,Avenida de España - Bar Noray
+tetouan,35.8874734,-5.3170395,bus,Avenida Martínez Catena - Club Natación Caballa,tetouan_bus_node_12648449358,Avenida Martínez Catena - Club Natación Caballa
+tetouan,35.8928219,-5.3281591,bus,Avenida General Muslera (Frente a Centro Comercial),tetouan_bus_node_12648449359,Avenida General Muslera (Frente a Centro Comercial)
+tetouan,35.8933452,-5.32936,bus,Centro Comercial Carrefour,tetouan_bus_node_12648449360,Centro Comercial Carrefour
+tetouan,35.8902506,-5.3243982,bus,Avenida de Otero - Pisos Militares,tetouan_bus_node_12648449361,Avenida de Otero - Pisos Militares
+tetouan,35.8887963,-5.3268499,bus,Manzanera - Mutua de Ceuta,tetouan_bus_node_12648449362,Manzanera - Mutua de Ceuta
+tetouan,35.8871556,-5.3268661,bus,Hogar del Jubilado,tetouan_bus_node_12648449370,Hogar del Jubilado
+tetouan,35.8881196,-5.3247074,bus,Avenida de Barcelona,tetouan_bus_node_12648449371,Avenida de Barcelona
+tetouan,35.8850318,-5.3319262,bus,Teniente Coronel Gautier - Mercado de San José,tetouan_bus_node_12650160273,Teniente Coronel Gautier - Mercado de San José
+tetouan,35.8885845,-5.3335438,bus,Avenida Lisboa - frente a Persianas Rodríguez,tetouan_bus_node_12650160274,Avenida Lisboa - frente a Persianas Rodríguez
+tetouan,35.8898383,-5.3336561,bus,Avenida Lisboa - frente a pisos San Daniel,tetouan_bus_node_12650160276,Avenida Lisboa - frente a pisos San Daniel
+tetouan,35.8936131,-5.3307305,bus,Barriada Villajovita - frente a Bar Lusitano,tetouan_bus_node_12650160278,Barriada Villajovita - frente a Bar Lusitano
+tetouan,35.8936321,-5.332289,bus,Barriada Villajovita,tetouan_bus_node_12650160279,Barriada Villajovita
+tetouan,35.8898337,-5.3337814,bus,Avenida Lisboa - San Daniel,tetouan_bus_node_12650160280,Avenida Lisboa - San Daniel
+tetouan,35.8915891,-5.3339109,bus,Avenida Lisboa - Barriada Loma del Pez,tetouan_bus_node_12650160282,Avenida Lisboa - Barriada Loma del Pez
+tetouan,35.8885541,-5.3336662,bus,Avenida Lisboa - Persianas Rodríguez,tetouan_bus_node_12650160283,Avenida Lisboa - Persianas Rodríguez
+tetouan,35.8849412,-5.3307757,bus,Teniente Coronel Gautier - Antiguo Banco Santander,tetouan_bus_node_12650160284,Teniente Coronel Gautier - Antiguo Banco Santander
+tetouan,35.8840997,-5.3271843,bus,Cruce del Morro,tetouan_bus_node_12650160285,Cruce del Morro
+tetouan,35.8854687,-5.3251876,bus,Avenida de África - Mezquita,tetouan_bus_node_12650160287,Avenida de África - Mezquita
+tetouan,35.8867952,-5.3231705,bus,Instituto Siete Colinas,tetouan_bus_node_12650160289,Instituto Siete Colinas
+tetouan,35.8886597,-5.3220404,bus,Puertas del Campo,tetouan_bus_node_12650825146,Puertas del Campo
+tetouan,35.8873816,-5.3230016,bus,Avenida de África - CEIP Ciudad de Ceuta,tetouan_bus_node_12650825147,Avenida de África - CEIP Ciudad de Ceuta
+tetouan,35.8856286,-5.3252387,bus,Avenida de África - Colegio Juan Morejón,tetouan_bus_node_12650825148,Avenida de África - Colegio Juan Morejón
+tetouan,35.8835099,-5.3280824,bus,Avenida Reyes Católicos - Nueva Galería,tetouan_bus_node_12650825149,Avenida Reyes Católicos - Nueva Galería
+tetouan,35.8816927,-5.3288022,bus,Barriada O'Donnell - Hospital Militar,tetouan_bus_node_12650825154,Barriada O'Donnell - Hospital Militar
+tetouan,35.8807191,-5.3281074,bus,Barriada O'Donnell - General Carvajal,tetouan_bus_node_12650825155,Barriada O'Donnell - General Carvajal
+tetouan,35.8795737,-5.3281831,bus,Barriada Juan XXIII,tetouan_bus_node_12650825156,Barriada Juan XXIII
+tetouan,35.8795034,-5.3313779,bus,Polideportivo Díaz Flor,tetouan_bus_node_12650825157,Polideportivo Díaz Flor
+tetouan,35.8807249,-5.3348293,bus,Rotonda Mercadona,tetouan_bus_node_12650825158,Rotonda Mercadona
+tetouan,35.8824778,-5.3395301,bus,Cementerio Musulmán,tetouan_bus_node_12650825159,Cementerio Musulmán
+tetouan,35.8823551,-5.3419573,bus,Avenida Cadi Iyad - Pisos Verdes,tetouan_bus_node_12650825160,Avenida Cadi Iyad - Pisos Verdes
+tetouan,35.8798636,-5.3396304,bus,Loma Colmenar - Pisos de colores,tetouan_bus_node_12650825164,Loma Colmenar - Pisos de colores
+tetouan,35.881146,-5.3410255,bus,Hospital Universitario,tetouan_bus_node_12652599270,Hospital Universitario
+tetouan,35.8812562,-5.3433964,bus,Doctora Soraya,tetouan_bus_node_12652599271,Doctora Soraya
+tetouan,35.8817657,-5.3471357,bus,Rotonda acceso Príncipe Alfonso,tetouan_bus_node_12652599283,Rotonda acceso Príncipe Alfonso
+tetouan,35.8799517,-5.3475236,bus,Príncipe Alfonso - Farmacia,tetouan_bus_node_12652599284,Príncipe Alfonso - Farmacia
+tetouan,35.8786945,-5.3463858,bus,Príncipe Alfonso - C/ San Daniel,tetouan_bus_node_12652599286,Príncipe Alfonso - C/ San Daniel
+tetouan,35.8774352,-5.3455113,bus,Príncipe Alfonso - Mojito,tetouan_bus_node_12652599288,Príncipe Alfonso - Mojito
+tetouan,35.8754041,-5.3457024,bus,Príncipe Alfonso - Lavadero Ismael,tetouan_bus_node_12652615131,Príncipe Alfonso - Lavadero Ismael
+tetouan,35.8741157,-5.3449296,bus,Príncipe Felipe,tetouan_bus_node_12652615132,Príncipe Felipe
+tetouan,35.8772683,-5.3410606,bus,Avenida Cadi Iyad - Arcos Quebrados,tetouan_bus_node_12652615133,Avenida Cadi Iyad - Arcos Quebrados
+tetouan,35.8816578,-5.3402212,bus,Avenida Cadi Iyad - frente a Pisos Verdes,tetouan_bus_node_12652615135,Avenida Cadi Iyad - frente a Pisos Verdes
+tetouan,35.8823747,-5.3395946,bus,Avenida Doctor Abdelkrim - Cementerio Musulmán,tetouan_bus_node_12652615136,Avenida Doctor Abdelkrim - Cementerio Musulmán
+tetouan,35.8803388,-5.3355088,bus,Frente a Supermercado Mercadona,tetouan_bus_node_12652615137,Frente a Supermercado Mercadona
+tetouan,35.8805521,-5.3330633,bus,Avenida Reyes Católicos - Miramar Bajo,tetouan_bus_node_12652615138,Avenida Reyes Católicos - Miramar Bajo
+tetouan,35.8812277,-5.3324051,bus,Avenida Reyes Católicos - Miramar Alto,tetouan_bus_node_12652615141,Avenida Reyes Católicos - Miramar Alto
+tetouan,35.8817405,-5.3305206,bus,Avenida Reyes Católicos - Pinturas Dris,tetouan_bus_node_12652615142,Avenida Reyes Católicos - Pinturas Dris
+tetouan,35.8827701,-5.3285447,bus,Avenida Reyes Católicos - El Gallo,tetouan_bus_node_12652615147,Avenida Reyes Católicos - El Gallo
+tetouan,35.8813792,-5.3446438,bus,Rotonda Colegio Reina Sofía - Polideportivo,tetouan_bus_node_12652615148,Rotonda Colegio Reina Sofía - Polideportivo
+tetouan,35.8804705,-5.3434145,bus,Avenida Cadi Iyad - Pisos Blancos,tetouan_bus_node_12652615149,Avenida Cadi Iyad - Pisos Blancos
+tetouan,35.8800012,-5.3400993,bus,Calle Doctora Soraya - Embolsamiento,tetouan_bus_node_12652615150,Calle Doctora Soraya - Embolsamiento
+tetouan,35.8772401,-5.34119,bus,Arcos Quebrados,tetouan_bus_node_12652615151,Arcos Quebrados
+tetouan,35.873687,-5.3443358,bus,Príncipe Felipe - Antiguo Ambulatorio,tetouan_bus_node_12652615152,Príncipe Felipe - Antiguo Ambulatorio
+tetouan,35.8820534,-5.3302971,bus,Avenida Reyes Católicos - Pinturas Dris,tetouan_bus_node_12652615153,Avenida Reyes Católicos - Pinturas Dris
+tetouan,35.8809022,-5.3327282,bus,Avenida Reyes Católicos - Miramar Alto,tetouan_bus_node_12652615154,Avenida Reyes Católicos - Miramar Alto
+tetouan,35.880719,-5.3339377,bus,Avenida Reyes Católicos - Miramar Bajo,tetouan_bus_node_12652615155,Avenida Reyes Católicos - Miramar Bajo
+tetouan,35.8942206,-5.3364658,bus,Playa Benítez,tetouan_bus_node_12654094150,Playa Benítez
+tetouan,35.8959333,-5.3392006,bus,Playa Benítez - Casa Canca,tetouan_bus_node_12654094151,Playa Benítez - Casa Canca
+tetouan,35.8995046,-5.343691,bus,Calamocarro - CETI,tetouan_bus_node_12654094152,Calamocarro - CETI
+tetouan,35.9103347,-5.354954,bus,Calamocarro - Merenderos,tetouan_bus_node_12654094153,Calamocarro - Merenderos
+tetouan,35.9160509,-5.3721167,bus,Benzú I,tetouan_bus_node_12654094154,Benzú I
+tetouan,35.9160662,-5.3738454,bus,Benzú II - Cafetín,tetouan_bus_node_12654094155,Benzú II - Cafetín
+tetouan,35.9156807,-5.3776512,bus,Benzú III - Grúas Hacho,tetouan_bus_node_12654094156,Benzú III - Grúas Hacho
+tetouan,35.9159522,-5.3744322,bus,Benzú II - Cafetín,tetouan_bus_node_12654094164,Benzú II - Cafetín
+tetouan,35.9159673,-5.372298,bus,Benzú III - Salida,tetouan_bus_node_12654094166,Benzú III - Salida
+tetouan,35.8962274,-5.3404439,bus,Playa Benítez - Casa Canca,tetouan_bus_node_12654094167,Playa Benítez - Casa Canca
+tetouan,35.8943526,-5.3368331,bus,Playa Benítez,tetouan_bus_node_12654094168,Playa Benítez
+tetouan,35.8857818,-5.3273036,bus,General Bada Requena,tetouan_bus_node_12655756128,General Bada Requena
+tetouan,35.8853419,-5.3365892,bus,Claudio Vázquez - Área Menores,tetouan_bus_node_12655756129,Claudio Vázquez - Área Menores
+tetouan,35.8853094,-5.3443748,bus,Claudio Vázquez - Escalera Erquicia,tetouan_bus_node_12655756131,Claudio Vázquez - Escalera Erquicia
+tetouan,35.885982,-5.3451625,bus,Tejar de Ingenieros,tetouan_bus_node_12655756133,Tejar de Ingenieros
+tetouan,35.8861818,-5.343528,bus,Interior Barriada Erquicia,tetouan_bus_node_12655756134,Interior Barriada Erquicia
+tetouan,35.8861881,-5.3422709,bus,Juan Carlos I - Estatua,tetouan_bus_node_12655756135,Juan Carlos I - Estatua
+tetouan,35.8867371,-5.3416395,bus,Juan Carlos I - cambio de sentido,tetouan_bus_node_12655756136,Juan Carlos I - cambio de sentido
+tetouan,35.8848901,-5.3394871,bus,Claudio Vázquez - Edificio La Reina,tetouan_bus_node_12655756137,Claudio Vázquez - Edificio La Reina
+tetouan,35.8853836,-5.3350694,bus,Claudio Vázquez - Depósitos ACEMSA,tetouan_bus_node_12655756138,Claudio Vázquez - Depósitos ACEMSA
+tetouan,35.8851998,-5.3332245,bus,Teniente Coronel Gautier - frente Iglesia de San José,tetouan_bus_node_12655756139,Teniente Coronel Gautier - frente Iglesia de San José
+tetouan,35.8850955,-5.3428579,bus,Claudio Vázquez - Mezquita Sidi Embarek,tetouan_bus_node_12657593209,Claudio Vázquez - Mezquita Sidi Embarek
+tetouan,35.8847539,-5.3440513,bus,Cruce Claudio Vázquez - Príncipe Alfonso,tetouan_bus_node_12658386771,Cruce Claudio Vázquez - Príncipe Alfonso
+tetouan,35.8891755,-5.3416016,bus,Pista de Atletismo,tetouan_bus_node_12660930475,Pista de Atletismo
+tetouan,35.8892195,-5.3413822,bus,Pista de Atletismo,tetouan_bus_node_12660930476,Pista de Atletismo
+tetouan,35.8911195,-5.3430732,bus,Cortijo Moreno,tetouan_bus_node_12660930482,Cortijo Moreno
+tetouan,35.8846042,-5.3608465,bus,Carretera Loma Mendizábal - Acceso Centro Penitenciario,tetouan_bus_node_12660930485,Carretera Loma Mendizábal - Acceso Centro Penitenciario
+tetouan,35.8845989,-5.3606065,bus,Carretera Loma Mendizábal - Acceso Centro Penitenciario,tetouan_bus_node_12660930486,Carretera Loma Mendizábal - Acceso Centro Penitenciario
+tetouan,35.8795858,-5.3577615,bus,Centro Penitenciario - cambio de sentido,tetouan_bus_node_12660930487,Centro Penitenciario - cambio de sentido
+tetouan,35.8848324,-5.3547861,bus,Cuartel Serrallo,tetouan_bus_node_12660930488,Cuartel Serrallo
+tetouan,35.8849413,-5.3546919,bus,Subida Serrallo - Cuartel Serrallo,tetouan_bus_node_12662806131,Subida Serrallo - Cuartel Serrallo
+tetouan,35.8844478,-5.3573938,bus,Parada Contreras,tetouan_bus_node_12662806132,Parada Contreras
+tetouan,35.886109,-5.3505081,bus,Cuartel de la Legión,tetouan_bus_node_12662806133,Cuartel de la Legión
+tetouan,35.8946131,-5.3272384,bus,Avenida España - Colegio J.O.P,tetouan_bus_node_12697009413,Avenida España - Colegio J.O.P
+tetouan,35.8946726,-5.3244539,bus,Muelle Cañonero Dato - Puntilla,tetouan_bus_node_12697009414,Muelle Cañonero Dato - Puntilla
+tetouan,35.8931703,-5.3223893,bus,Muelle Cañonero Dato - Dia,tetouan_bus_node_12697009417,Muelle Cañonero Dato - Dia
+tetouan,35.8911782,-5.3190128,bus,Muelle Cañonero Dato - Lidl,tetouan_bus_node_12697009419,Muelle Cañonero Dato - Lidl
+tetouan,35.8870884,-5.3141326,bus,Calle Independencia,tetouan_bus_node_12697009420,Calle Independencia
+tetouan,35.6184081,-5.272942,bus,Grand-Taxi Tétouan,tetouan_bus_node_13694076436,Grand-Taxi Tétouan
+tetouan,35.243705,-5.1822886,bus,Grands taxis Chefchouen,tetouan_bus_node_13699060100,Grands taxis Chefchouen
+tetouan,35.4240392,-5.1214644,bus,محطة حافلة تطوان,tetouan_bus_node_14071087722,محطة حافلة تطوان
+tetouan,35.569404,-5.3877269,bus,Supratour Tetouan oncf,tetouan_bus_node_14127663702,Supratour Tetouan oncf
+tetouan,35.7666818,-5.8140501,bus,Arrêt node_10050072485,tetouan_bus_node_10050072485,Arrêt node_10050072485
+tetouan,35.7677471,-5.81394,bus,Arrêt node_12256297119,tetouan_bus_node_12256297119,Arrêt node_12256297119
+tetouan,35.7701976,-5.8021782,bus,Arrêt node_10049966395,tetouan_bus_node_10049966395,Arrêt node_10049966395
+tetouan,35.771692,-5.7960241,bus,Arrêt node_10049902986,tetouan_bus_node_10049902986,Arrêt node_10049902986
+tetouan,35.7718355,-5.7932623,bus,Arrêt node_10049902984,tetouan_bus_node_10049902984,Arrêt node_10049902984
+tetouan,35.7713093,-5.7825077,bus,Arrêt node_12256297116,tetouan_bus_node_12256297116,Arrêt node_12256297116
+tetouan,35.7725531,-5.775371,bus,Arrêt node_12256297115,tetouan_bus_node_12256297115,Arrêt node_12256297115
+tetouan,35.7715386,-5.7684749,bus,Arrêt node_4999706714,tetouan_bus_node_4999706714,Arrêt node_4999706714
+tetouan,35.7689145,-5.7621773,bus,Arrêt node_10123537243,tetouan_bus_node_10123537243,Arrêt node_10123537243
+tetouan,35.7707561,-5.7592145,bus,Arrêt node_12256297107,tetouan_bus_node_12256297107,Arrêt node_12256297107
+tetouan,35.778528,-5.7617554,bus,Arrêt node_12264449626,tetouan_bus_node_12264449626,Arrêt node_12264449626
+tetouan,35.7825551,-5.7594397,bus,Arrêt node_10123537242,tetouan_bus_node_10123537242,Arrêt node_10123537242
+tetouan,35.7879868,-5.7547153,bus,Arrêt node_12266024594,tetouan_bus_node_12266024594,Arrêt node_12266024594
+tetouan,35.7924778,-5.751182,bus,Arrêt node_10067757913,tetouan_bus_node_10067757913,Arrêt node_10067757913
+tetouan,35.7966064,-5.7464013,bus,Arrêt node_12266024595,tetouan_bus_node_12266024595,Arrêt node_12266024595
+tetouan,35.8026992,-5.7437837,bus,Arrêt node_10054106648,tetouan_bus_node_10054106648,Arrêt node_10054106648
+tetouan,35.8090333,-5.7396872,bus,Arrêt node_10054106610,tetouan_bus_node_10054106610,Arrêt node_10054106610
+tetouan,35.8028109,-5.7440522,bus,Arrêt node_10054106647,tetouan_bus_node_10054106647,Arrêt node_10054106647
+tetouan,35.7966084,-5.7466698,bus,Arrêt node_10054106659,tetouan_bus_node_10054106659,Arrêt node_10054106659
+tetouan,35.7925286,-5.7513776,bus,Arrêt node_10054106660,tetouan_bus_node_10054106660,Arrêt node_10054106660
+tetouan,35.7786248,-5.761966,bus,Arrêt node_12264449627,tetouan_bus_node_12264449627,Arrêt node_12264449627
+tetouan,35.7703782,-5.7594414,bus,Arrêt node_6828024149,tetouan_bus_node_6828024149,Arrêt node_6828024149
+tetouan,35.7716563,-5.7684779,bus,Arrêt node_12256297113,tetouan_bus_node_12256297113,Arrêt node_12256297113
+tetouan,35.7714601,-5.7823991,bus,Arrêt node_10054004012,tetouan_bus_node_10054004012,Arrêt node_10054004012
+tetouan,35.7719807,-5.7934327,bus,Arrêt node_10049902983,tetouan_bus_node_10049902983,Arrêt node_10049902983
+tetouan,35.7704008,-5.8022084,bus,Arrêt node_10049966394,tetouan_bus_node_10049966394,Arrêt node_10049966394
+tetouan,35.7705223,-5.808646,bus,Arrêt node_4999152826,tetouan_bus_node_4999152826,Arrêt node_4999152826
+tetouan,35.7665391,-5.8142583,bus,Arrêt node_10050072484,tetouan_bus_node_10050072484,Arrêt node_10050072484
+tetouan,35.7669846,-5.8128529,bus,Arrêt node_10053310241,tetouan_bus_node_10053310241,Arrêt node_10053310241
+tetouan,35.7678595,-5.8068674,bus,Arrêt node_12256176686,tetouan_bus_node_12256176686,Arrêt node_12256176686
+tetouan,35.7694095,-5.8022691,bus,Arrêt node_10052530998,tetouan_bus_node_10052530998,Arrêt node_10052530998
+tetouan,35.7649425,-5.79774,bus,Arrêt node_5353087321,tetouan_bus_node_5353087321,Arrêt node_5353087321
+tetouan,35.7614642,-5.7948015,bus,Arrêt node_12261011009,tetouan_bus_node_12261011009,Arrêt node_12261011009
+tetouan,35.7582203,-5.7925534,bus,Arrêt node_4993668721,tetouan_bus_node_4993668721,Arrêt node_4993668721
+tetouan,35.7532955,-5.7897343,bus,Arrêt node_4993749225,tetouan_bus_node_4993749225,Arrêt node_4993749225
+tetouan,35.748875,-5.7867836,bus,Arrêt node_10052574127,tetouan_bus_node_10052574127,Arrêt node_10052574127
+tetouan,35.7457503,-5.7831604,bus,Arrêt node_4993785822,tetouan_bus_node_4993785822,Arrêt node_4993785822
+tetouan,35.7439265,-5.7793582,bus,Arrêt node_10052574128,tetouan_bus_node_10052574128,Arrêt node_10052574128
+tetouan,35.7408632,-5.7741712,bus,Arrêt node_10052574131,tetouan_bus_node_10052574131,Arrêt node_10052574131
+tetouan,35.7326648,-5.7651322,bus,Arrêt node_10053705095,tetouan_bus_node_10053705095,Arrêt node_10053705095
+tetouan,35.7288291,-5.7572241,bus,Arrêt node_10053705094,tetouan_bus_node_10053705094,Arrêt node_10053705094
+tetouan,35.7260925,-5.7416777,bus,Arrêt node_10064245635,tetouan_bus_node_10064245635,Arrêt node_10064245635
+tetouan,35.7676659,-5.8067186,bus,Arrêt node_12256176687,tetouan_bus_node_12256176687,Arrêt node_12256176687
+tetouan,35.7692316,-5.802491,bus,Arrêt node_10052530997,tetouan_bus_node_10052530997,Arrêt node_10052530997
+tetouan,35.7638689,-5.7970556,bus,Arrêt node_12261011006,tetouan_bus_node_12261011006,Arrêt node_12261011006
+tetouan,35.7611777,-5.7949504,bus,Arrêt node_12261011010,tetouan_bus_node_12261011010,Arrêt node_12261011010
+tetouan,35.7582345,-5.792846,bus,Arrêt node_4993640988,tetouan_bus_node_4993640988,Arrêt node_4993640988
+tetouan,35.7531499,-5.789996,bus,Arrêt node_4993706521,tetouan_bus_node_4993706521,Arrêt node_4993706521
+tetouan,35.7487183,-5.7870513,bus,Arrêt node_12261011014,tetouan_bus_node_12261011014,Arrêt node_12261011014
+tetouan,35.7456578,-5.7834287,bus,Arrêt node_10053723830,tetouan_bus_node_10053723830,Arrêt node_10053723830
+tetouan,35.7438013,-5.7795729,bus,Arrêt node_10052574129,tetouan_bus_node_10052574129,Arrêt node_10052574129
+tetouan,35.7361776,-5.7666962,bus,Arrêt node_4993750466,tetouan_bus_node_4993750466,Arrêt node_4993750466
+tetouan,35.7324871,-5.7652672,bus,Arrêt node_10053705096,tetouan_bus_node_10053705096,Arrêt node_10053705096
+tetouan,35.7286079,-5.7573427,bus,Arrêt node_10053705093,tetouan_bus_node_10053705093,Arrêt node_10053705093
+tetouan,35.7266262,-5.7476457,bus,Arrêt node_5000305167,tetouan_bus_node_5000305167,Arrêt node_5000305167
+tetouan,35.7840334,-5.8229072,bus,Arrêt node_4993101338,tetouan_bus_node_4993101338,Arrêt node_4993101338
+tetouan,35.7808809,-5.8206808,bus,Arrêt node_6799834083,tetouan_bus_node_6799834083,Arrêt node_6799834083
+tetouan,35.7754545,-5.8183341,bus,Arrêt node_4992838304,tetouan_bus_node_4992838304,Arrêt node_4992838304
+tetouan,35.7749557,-5.800418,bus,Arrêt node_4999834708,tetouan_bus_node_4999834708,Arrêt node_4999834708
+tetouan,35.772617,-5.7926297,bus,Arrêt node_5478134423,tetouan_bus_node_5478134423,Arrêt node_5478134423
+tetouan,35.7926997,-5.746622,bus,Arrêt node_12282189249,tetouan_bus_node_12282189249,Arrêt node_12282189249
+tetouan,35.7933124,-5.7425895,bus,Arrêt node_12282189250,tetouan_bus_node_12282189250,Arrêt node_12282189250
+tetouan,35.7934973,-5.7426493,bus,Arrêt node_12282189267,tetouan_bus_node_12282189267,Arrêt node_12282189267
+tetouan,35.7928529,-5.7466765,bus,Arrêt node_12282189268,tetouan_bus_node_12282189268,Arrêt node_12282189268
+tetouan,35.7727647,-5.7924221,bus,Arrêt node_7482850577,tetouan_bus_node_7482850577,Arrêt node_7482850577
+tetouan,35.7750256,-5.8006219,bus,Arrêt node_4999834709,tetouan_bus_node_4999834709,Arrêt node_4999834709
+tetouan,35.7709501,-5.81201,bus,Arrêt node_4999834707,tetouan_bus_node_4999834707,Arrêt node_4999834707
+tetouan,35.7756244,-5.818242,bus,Arrêt node_4992838303,tetouan_bus_node_4992838303,Arrêt node_4992838303
+tetouan,35.7809058,-5.8205467,bus,Arrêt node_6799834079,tetouan_bus_node_6799834079,Arrêt node_6799834079
+tetouan,35.7841165,-5.8227421,bus,Arrêt node_10049998694,tetouan_bus_node_10049998694,Arrêt node_10049998694
+tetouan,35.5658816,-5.3930077,bus,Arrêt node_6566787687,tetouan_bus_node_6566787687,Arrêt node_6566787687
+tetouan,35.5685063,-5.3889482,bus,Arrêt node_6808181971,tetouan_bus_node_6808181971,Arrêt node_6808181971
+tetouan,35.566797,-5.3666337,bus,Arrêt node_6627585457,tetouan_bus_node_6627585457,Arrêt node_6627585457
+tetouan,35.568683,-5.3612839,bus,Arrêt node_6812355389,tetouan_bus_node_6812355389,Arrêt node_6812355389
+tetouan,35.5723364,-5.3598023,bus,Arrêt node_6811582328,tetouan_bus_node_6811582328,Arrêt node_6811582328
+tetouan,35.5781474,-5.3562681,bus,Arrêt node_6811582346,tetouan_bus_node_6811582346,Arrêt node_6811582346
+tetouan,35.5810376,-5.3530183,bus,Arrêt node_6852307487,tetouan_bus_node_6852307487,Arrêt node_6852307487
+tetouan,35.5863789,-5.3473934,bus,Arrêt node_6852307504,tetouan_bus_node_6852307504,Arrêt node_6852307504
+tetouan,35.5896303,-5.3451296,bus,Arrêt node_6852270017,tetouan_bus_node_6852270017,Arrêt node_6852270017
+tetouan,35.6027025,-5.3361838,bus,Arrêt node_6840501923,tetouan_bus_node_6840501923,Arrêt node_6840501923
+tetouan,35.6081451,-5.3344557,bus,Arrêt node_6840551488,tetouan_bus_node_6840551488,Arrêt node_6840551488
+tetouan,35.613178,-5.332767,bus,Arrêt node_6840512576,tetouan_bus_node_6840512576,Arrêt node_6840512576
+tetouan,35.6207498,-5.329166,bus,Arrêt node_8241167926,tetouan_bus_node_8241167926,Arrêt node_8241167926
+tetouan,35.624903,-5.3273445,bus,Arrêt node_6823508208,tetouan_bus_node_6823508208,Arrêt node_6823508208
+tetouan,35.6402291,-5.3232555,bus,Arrêt node_6807806018,tetouan_bus_node_6807806018,Arrêt node_6807806018
+tetouan,35.6451066,-5.3219665,bus,Arrêt node_8243421315,tetouan_bus_node_8243421315,Arrêt node_8243421315
+tetouan,35.6500451,-5.3206221,bus,Arrêt node_8243421313,tetouan_bus_node_8243421313,Arrêt node_8243421313
+tetouan,35.6767934,-5.321419,bus,Arrêt node_8243421311,tetouan_bus_node_8243421311,Arrêt node_8243421311
+tetouan,35.5705582,-5.3830259,bus,Arrêt node_5582969073,tetouan_bus_node_5582969073,Arrêt node_5582969073
+tetouan,35.570112,-5.3872725,bus,Arrêt node_6808224775,tetouan_bus_node_6808224775,Arrêt node_6808224775
+tetouan,35.5654843,-5.3924123,bus,Arrêt node_6879936842,tetouan_bus_node_6879936842,Arrêt node_6879936842
+tetouan,35.5666266,-5.4016418,bus,Arrêt node_5530960737,tetouan_bus_node_5530960737,Arrêt node_5530960737
+tetouan,35.5725626,-5.4047142,bus,Arrêt node_6851140420,tetouan_bus_node_6851140420,Arrêt node_6851140420
+tetouan,35.5755301,-5.4085779,bus,Arrêt node_6827361468,tetouan_bus_node_6827361468,Arrêt node_6827361468
+tetouan,35.5766715,-5.4108199,bus,Arrêt node_5530960340,tetouan_bus_node_5530960340,Arrêt node_5530960340
+tetouan,35.5971776,-5.4305533,bus,Arrêt node_6898456149,tetouan_bus_node_6898456149,Arrêt node_6898456149
+tetouan,35.6203969,-5.4527432,bus,Arrêt node_6870081120,tetouan_bus_node_6870081120,Arrêt node_6870081120
+tetouan,35.5663126,-5.3664976,bus,Arrêt node_6894216898,tetouan_bus_node_6894216898,Arrêt node_6894216898
+tetouan,35.5672834,-5.4062685,bus,Arrêt node_5425761620,tetouan_bus_node_5425761620,Arrêt node_5425761620
+tetouan,35.5581688,-5.4126522,bus,Arrêt node_5425762047,tetouan_bus_node_5425762047,Arrêt node_5425762047
+tetouan,35.5481129,-5.4232677,bus,Arrêt node_6800068592,tetouan_bus_node_6800068592,Arrêt node_6800068592
+tetouan,35.5320161,-5.4288583,bus,Arrêt node_8243333385,tetouan_bus_node_8243333385,Arrêt node_8243333385
+tetouan,35.5077444,-5.4253971,bus,Arrêt node_5555287546,tetouan_bus_node_5555287546,Arrêt node_5555287546
+tetouan,35.5650383,-5.3685825,bus,Arrêt node_6812608615,tetouan_bus_node_6812608615,Arrêt node_6812608615
+tetouan,35.5604886,-5.3709668,bus,Arrêt node_8241120140,tetouan_bus_node_8241120140,Arrêt node_8241120140
+tetouan,35.5577102,-5.3860769,bus,Arrêt node_6805818459,tetouan_bus_node_6805818459,Arrêt node_6805818459
+tetouan,35.5567098,-5.3888818,bus,Arrêt node_6819539383,tetouan_bus_node_6819539383,Arrêt node_6819539383
+tetouan,35.556833,-5.4043642,bus,Arrêt node_5591128496,tetouan_bus_node_5591128496,Arrêt node_5591128496
+tetouan,35.5562056,-5.4161002,bus,Arrêt node_5541298018,tetouan_bus_node_5541298018,Arrêt node_5541298018
+tetouan,35.5550867,-5.4014131,bus,Arrêt node_6819574853,tetouan_bus_node_6819574853,Arrêt node_6819574853
+tetouan,35.5531921,-5.3990762,bus,Arrêt node_6819574842,tetouan_bus_node_6819574842,Arrêt node_6819574842
+tetouan,35.5498549,-5.3972059,bus,Arrêt node_6819651430,tetouan_bus_node_6819651430,Arrêt node_6819651430
+tetouan,35.5675517,-5.3657497,bus,Arrêt node_6812592584,tetouan_bus_node_6812592584,Arrêt node_6812592584
+tetouan,35.5652507,-5.3565088,bus,Arrêt node_8241076242,tetouan_bus_node_8241076242,Arrêt node_8241076242
+tetouan,35.5636528,-5.3495318,bus,Arrêt node_6805735840,tetouan_bus_node_6805735840,Arrêt node_6805735840
+tetouan,35.5596173,-5.3500441,bus,Arrêt node_6805735830,tetouan_bus_node_6805735830,Arrêt node_6805735830
+tetouan,35.5539973,-5.3549545,bus,Arrêt node_6805735821,tetouan_bus_node_6805735821,Arrêt node_6805735821
+tetouan,35.5530966,-5.360044,bus,Arrêt node_6806109512,tetouan_bus_node_6806109512,Arrêt node_6806109512
+tetouan,35.5507633,-5.3635557,bus,Arrêt node_6807979154,tetouan_bus_node_6807979154,Arrêt node_6807979154
+tetouan,35.552412,-5.3655687,bus,Arrêt node_6806109540,tetouan_bus_node_6806109540,Arrêt node_6806109540
+tetouan,35.5822655,-5.4011911,bus,Arrêt node_6802959641,tetouan_bus_node_6802959641,Arrêt node_6802959641
+tetouan,35.5785717,-5.3993779,bus,Arrêt node_6850973461,tetouan_bus_node_6850973461,Arrêt node_6850973461
+tetouan,35.5752782,-5.393815,bus,Arrêt node_6851118700,tetouan_bus_node_6851118700,Arrêt node_6851118700
+tetouan,35.5746675,-5.3898153,bus,Arrêt node_8241000986,tetouan_bus_node_8241000986,Arrêt node_8241000986
+tetouan,35.5743584,-5.3865627,bus,Arrêt node_8241000987,tetouan_bus_node_8241000987,Arrêt node_8241000987
+tetouan,35.5744411,-5.3833574,bus,Arrêt node_8241000988,tetouan_bus_node_8241000988,Arrêt node_8241000988
+tetouan,35.5746292,-5.3813609,bus,Arrêt node_5582798344,tetouan_bus_node_5582798344,Arrêt node_5582798344
+tetouan,35.5734266,-5.3795829,bus,Arrêt node_8558401062,tetouan_bus_node_8558401062,Arrêt node_8558401062
+tetouan,35.5740456,-5.3961901,bus,Arrêt node_6851582189,tetouan_bus_node_6851582189,Arrêt node_6851582189
+tetouan,35.5652174,-5.4149653,bus,Arrêt node_6576619770,tetouan_bus_node_6576619770,Arrêt node_6576619770
+tetouan,35.5616704,-5.481516,bus,Arrêt node_8243085499,tetouan_bus_node_8243085499,Arrêt node_8243085499
+tetouan,35.5481289,-5.5547147,bus,Arrêt node_8243085497,tetouan_bus_node_8243085497,Arrêt node_8243085497
+tetouan,35.5946946,-5.347787,bus,Arrêt node_5531220373,tetouan_bus_node_5531220373,Arrêt node_5531220373
+tetouan,35.591453,-5.3535799,bus,Arrêt node_6848109158,tetouan_bus_node_6848109158,Arrêt node_6848109158
+tetouan,35.5970905,-5.3434049,bus,Arrêt node_6848109119,tetouan_bus_node_6848109119,Arrêt node_6848109119
+tetouan,35.5670783,-5.3688242,bus,Arrêt node_6812608589,tetouan_bus_node_6812608589,Arrêt node_6812608589
+tetouan,35.5704404,-5.3634363,bus,Arrêt node_5565643549,tetouan_bus_node_5565643549,Arrêt node_5565643549
+tetouan,35.5754462,-5.3633183,bus,Arrêt node_6808809095,tetouan_bus_node_6808809095,Arrêt node_6808809095
+tetouan,35.5838164,-5.3523883,bus,Arrêt node_6848109149,tetouan_bus_node_6848109149,Arrêt node_6848109149
+tetouan,35.5859134,-5.3508905,bus,Arrêt node_5593439067,tetouan_bus_node_5593439067,Arrêt node_5593439067
+tetouan,35.5931831,-5.3322525,bus,Arrêt node_9302473254,tetouan_bus_node_9302473254,Arrêt node_9302473254
+tetouan,35.5961493,-5.3284919,bus,Arrêt node_6840143652,tetouan_bus_node_6840143652,Arrêt node_6840143652
+tetouan,35.6004301,-5.3264971,bus,Arrêt node_6838315583,tetouan_bus_node_6838315583,Arrêt node_6838315583
+tetouan,35.5877417,-5.3557411,bus,Arrêt node_6789431562,tetouan_bus_node_6789431562,Arrêt node_6789431562
+tetouan,35.594605,-5.3478094,bus,Arrêt node_5531220359,tetouan_bus_node_5531220359,Arrêt node_5531220359
+tetouan,35.5922414,-5.3430757,bus,Arrêt node_5597161175,tetouan_bus_node_5597161175,Arrêt node_5597161175
+tetouan,35.5896388,-5.3452248,bus,Arrêt node_6852307506,tetouan_bus_node_6852307506,Arrêt node_6852307506
+tetouan,35.5810357,-5.3531434,bus,Arrêt node_6852307488,tetouan_bus_node_6852307488,Arrêt node_6852307488
+tetouan,35.5782293,-5.3563037,bus,Arrêt node_6811582351,tetouan_bus_node_6811582351,Arrêt node_6811582351
+tetouan,35.5932169,-5.3321757,bus,Arrêt node_5712544656,tetouan_bus_node_5712544656,Arrêt node_5712544656
+tetouan,35.5924628,-5.3399489,bus,Arrêt node_5607565575,tetouan_bus_node_5607565575,Arrêt node_5607565575
+tetouan,35.5836629,-5.3587425,bus,Arrêt node_5531156225,tetouan_bus_node_5531156225,Arrêt node_5531156225
+tetouan,35.5791711,-5.3621435,bus,Arrêt node_5591097715,tetouan_bus_node_5591097715,Arrêt node_5591097715
+tetouan,35.5651888,-5.401234,bus,Arrêt node_5425761910,tetouan_bus_node_5425761910,Arrêt node_5425761910
+tetouan,35.5652144,-5.3976788,bus,Arrêt node_6929732877,tetouan_bus_node_6929732877,Arrêt node_6929732877
+tetouan,35.5649657,-5.4207665,bus,Arrêt node_6828198980,tetouan_bus_node_6828198980,Arrêt node_6828198980
+tetouan,35.565126,-5.4148882,bus,Arrêt node_6576619754,tetouan_bus_node_6576619754,Arrêt node_6576619754
+tetouan,35.5747235,-5.4051527,bus,Arrêt node_6851141972,tetouan_bus_node_6851141972,Arrêt node_6851141972
+tetouan,35.5737306,-5.4024913,bus,Arrêt node_6851141962,tetouan_bus_node_6851141962,Arrêt node_6851141962
+tetouan,35.5728484,-5.4011717,bus,Arrêt node_6851141955,tetouan_bus_node_6851141955,Arrêt node_6851141955
+tetouan,35.5898255,-5.3382921,bus,Arrêt node_8240902396,tetouan_bus_node_8240902396,Arrêt node_8240902396
+tetouan,35.5874282,-5.3377519,bus,Arrêt node_8240902398,tetouan_bus_node_8240902398,Arrêt node_8240902398
+tetouan,35.5798354,-5.3464566,bus,Arrêt node_6809569084,tetouan_bus_node_6809569084,Arrêt node_6809569084
+tetouan,35.5789391,-5.34922,bus,Arrêt node_5595334591,tetouan_bus_node_5595334591,Arrêt node_5595334591
+tetouan,35.5779676,-5.3507271,bus,Arrêt node_6812328669,tetouan_bus_node_6812328669,Arrêt node_6812328669
+tetouan,35.5765191,-5.350234,bus,Arrêt node_6935869979,tetouan_bus_node_6935869979,Arrêt node_6935869979
+tetouan,35.5740069,-5.3487627,bus,Arrêt node_5592820160,tetouan_bus_node_5592820160,Arrêt node_5592820160
+tetouan,35.5694341,-5.3635537,bus,Arrêt node_6812299766,tetouan_bus_node_6812299766,Arrêt node_6812299766
+tetouan,35.5717627,-5.3589352,bus,Arrêt node_6900283974,tetouan_bus_node_6900283974,Arrêt node_6900283974
+tetouan,35.5829474,-5.34381,bus,Arrêt node_6852270030,tetouan_bus_node_6852270030,Arrêt node_6852270030
+tetouan,35.5837212,-5.3424267,bus,Arrêt node_8240902400,tetouan_bus_node_8240902400,Arrêt node_8240902400
+tetouan,35.5874365,-5.3376656,bus,Arrêt node_8240902399,tetouan_bus_node_8240902399,Arrêt node_8240902399
+tetouan,35.5898232,-5.338199,bus,Arrêt node_8240902397,tetouan_bus_node_8240902397,Arrêt node_8240902397
+tetouan,35.5865746,-5.3680455,bus,Arrêt node_8240917858,tetouan_bus_node_8240917858,Arrêt node_8240917858
+tetouan,35.5823516,-5.3641706,bus,Arrêt node_5592784180,tetouan_bus_node_5592784180,Arrêt node_5592784180
+tetouan,35.5807538,-5.3639835,bus,Arrêt node_5531156228,tetouan_bus_node_5531156228,Arrêt node_5531156228
+tetouan,35.5789491,-5.3637797,bus,Arrêt node_6808392599,tetouan_bus_node_6808392599,Arrêt node_6808392599
+tetouan,35.5725152,-5.387658,bus,Arrêt node_6808229688,tetouan_bus_node_6808229688,Arrêt node_6808229688
+tetouan,35.5604617,-5.3709116,bus,Arrêt node_8241120139,tetouan_bus_node_8241120139,Arrêt node_8241120139
+tetouan,35.6248523,-5.3274887,bus,Arrêt node_6823508205,tetouan_bus_node_6823508205,Arrêt node_6823508205
+tetouan,35.6207483,-5.3292834,bus,Arrêt node_8241167927,tetouan_bus_node_8241167927,Arrêt node_8241167927
+tetouan,35.6134794,-5.3327794,bus,Arrêt node_6840203050,tetouan_bus_node_6840203050,Arrêt node_6840203050
+tetouan,35.6078627,-5.3345798,bus,Arrêt node_6840203033,tetouan_bus_node_6840203033,Arrêt node_6840203033
+tetouan,35.5696705,-5.3306494,bus,Arrêt node_8242974095,tetouan_bus_node_8242974095,Arrêt node_8242974095
+tetouan,35.5648499,-5.3473674,bus,Arrêt node_5531072262,tetouan_bus_node_5531072262,Arrêt node_5531072262
+tetouan,35.5646957,-5.3523749,bus,Arrêt node_6812098971,tetouan_bus_node_6812098971,Arrêt node_6812098971
+tetouan,35.5646303,-5.3524004,bus,Arrêt node_6812098969,tetouan_bus_node_6812098969,Arrêt node_6812098969
+tetouan,35.4294083,-5.1175577,bus,Arrêt node_6879159270,tetouan_bus_node_6879159270,Arrêt node_6879159270
+tetouan,35.4362763,-5.1082376,bus,Arrêt node_6209778548,tetouan_bus_node_6209778548,Arrêt node_6209778548
+tetouan,35.4483655,-5.0934521,bus,Arrêt node_5548777750,tetouan_bus_node_5548777750,Arrêt node_5548777750
+tetouan,35.4521482,-5.0930588,bus,Arrêt node_6886041724,tetouan_bus_node_6886041724,Arrêt node_6886041724
+tetouan,35.4566811,-5.0956345,bus,Arrêt node_5718870269,tetouan_bus_node_5718870269,Arrêt node_5718870269
+tetouan,35.4634385,-5.1000511,bus,Arrêt node_5718869151,tetouan_bus_node_5718869151,Arrêt node_5718869151
+tetouan,35.4827072,-5.1244394,bus,Arrêt node_5548777776,tetouan_bus_node_5548777776,Arrêt node_5548777776
+tetouan,35.4878441,-5.1355653,bus,Arrêt node_5548778884,tetouan_bus_node_5548778884,Arrêt node_5548778884
+tetouan,35.5197465,-5.1766621,bus,Arrêt node_5548778930,tetouan_bus_node_5548778930,Arrêt node_5548778930
+tetouan,35.5297826,-5.1969979,bus,Arrêt node_6856705155,tetouan_bus_node_6856705155,Arrêt node_6856705155
+tetouan,35.5615884,-5.4815956,bus,Arrêt node_8243085498,tetouan_bus_node_8243085498,Arrêt node_8243085498
+tetouan,35.5612298,-5.433043,bus,Arrêt node_6800041113,tetouan_bus_node_6800041113,Arrêt node_6800041113
+tetouan,35.5627691,-5.429249,bus,Arrêt node_6800041105,tetouan_bus_node_6800041105,Arrêt node_6800041105
+tetouan,35.6644632,-5.5107493,bus,Arrêt node_6857215455,tetouan_bus_node_6857215455,Arrêt node_6857215455
+tetouan,35.593825,-5.4775377,bus,Arrêt node_8243164523,tetouan_bus_node_8243164523,Arrêt node_8243164523
+tetouan,35.3678353,-5.3734295,bus,Arrêt node_6907888532,tetouan_bus_node_6907888532,Arrêt node_6907888532
+tetouan,35.3776443,-5.3742771,bus,Arrêt node_6907910991,tetouan_bus_node_6907910991,Arrêt node_6907910991
+tetouan,35.4142941,-5.3845272,bus,Arrêt node_6907911111,tetouan_bus_node_6907911111,Arrêt node_6907911111
+tetouan,35.4870306,-5.4199873,bus,Arrêt node_6899183605,tetouan_bus_node_6899183605,Arrêt node_6899183605
+tetouan,35.4916625,-5.4236534,bus,Arrêt node_6899183639,tetouan_bus_node_6899183639,Arrêt node_6899183639
+tetouan,35.4950599,-5.4284666,bus,Arrêt node_6899170955,tetouan_bus_node_6899170955,Arrêt node_6899170955
+tetouan,35.4973157,-5.4342738,bus,Arrêt node_5591097687,tetouan_bus_node_5591097687,Arrêt node_5591097687
+tetouan,35.5037686,-5.4358714,bus,Arrêt node_6869309030,tetouan_bus_node_6869309030,Arrêt node_6869309030
+tetouan,35.5064915,-5.4390263,bus,Arrêt node_6869309022,tetouan_bus_node_6869309022,Arrêt node_6869309022
+tetouan,35.5320518,-5.4286881,bus,Arrêt node_6794969434,tetouan_bus_node_6794969434,Arrêt node_6794969434
+tetouan,35.5480813,-5.4231544,bus,Arrêt node_6805192052,tetouan_bus_node_6805192052,Arrêt node_6805192052
+tetouan,35.4948485,-5.4283429,bus,Arrêt node_6899183698,tetouan_bus_node_6899183698,Arrêt node_6899183698
+tetouan,35.491632,-5.4238229,bus,Arrêt node_6899183668,tetouan_bus_node_6899183668,Arrêt node_6899183668
+tetouan,35.4869462,-5.4200611,bus,Arrêt node_6899183632,tetouan_bus_node_6899183632,Arrêt node_6899183632
+tetouan,35.6827604,-5.3208919,bus,Arrêt node_8243421309,tetouan_bus_node_8243421309,Arrêt node_8243421309
+tetouan,35.67679,-5.3215307,bus,Arrêt node_8243421310,tetouan_bus_node_8243421310,Arrêt node_8243421310
+tetouan,35.6668069,-5.3184728,bus,Arrêt node_8243421312,tetouan_bus_node_8243421312,Arrêt node_8243421312
+tetouan,35.6500021,-5.320777,bus,Arrêt node_8243421314,tetouan_bus_node_8243421314,Arrêt node_8243421314
+tetouan,35.6450982,-5.3220842,bus,Arrêt node_8243421316,tetouan_bus_node_8243421316,Arrêt node_8243421316
+tetouan,35.64041,-5.3233413,bus,Arrêt node_6807806020,tetouan_bus_node_6807806020,Arrêt node_6807806020
+tetouan,35.6309903,-5.3258893,bus,Arrêt node_8243444417,tetouan_bus_node_8243444417,Arrêt node_8243444417
+tetouan,35.8372541,-5.3555147,bus,Arrêt node_8244827947,tetouan_bus_node_8244827947,Arrêt node_8244827947
+tetouan,35.8213932,-5.3539584,bus,Arrêt node_6795520856,tetouan_bus_node_6795520856,Arrêt node_6795520856
+tetouan,35.7959175,-5.3563138,bus,Arrêt node_8244827948,tetouan_bus_node_8244827948,Arrêt node_8244827948
+tetouan,35.7611271,-5.348614,bus,Arrêt node_8244827950,tetouan_bus_node_8244827950,Arrêt node_8244827950
+tetouan,35.7535359,-5.3463329,bus,Arrêt node_8244827952,tetouan_bus_node_8244827952,Arrêt node_8244827952
+tetouan,35.7421144,-5.3439355,bus,Arrêt node_8244827954,tetouan_bus_node_8244827954,Arrêt node_8244827954
+tetouan,35.7265452,-5.3401979,bus,Arrêt node_8244827956,tetouan_bus_node_8244827956,Arrêt node_8244827956
+tetouan,35.7199023,-5.3380524,bus,Arrêt node_8244827958,tetouan_bus_node_8244827958,Arrêt node_8244827958
+tetouan,35.6989129,-5.3315414,bus,Arrêt node_8244827959,tetouan_bus_node_8244827959,Arrêt node_8244827959
+tetouan,35.6989518,-5.3314399,bus,Arrêt node_8244827960,tetouan_bus_node_8244827960,Arrêt node_8244827960
+tetouan,35.7201973,-5.3380873,bus,Arrêt node_8244827957,tetouan_bus_node_8244827957,Arrêt node_8244827957
+tetouan,35.7265672,-5.3401045,bus,Arrêt node_8244827955,tetouan_bus_node_8244827955,Arrêt node_8244827955
+tetouan,35.7421301,-5.3438409,bus,Arrêt node_8244827953,tetouan_bus_node_8244827953,Arrêt node_8244827953
+tetouan,35.754725,-5.3472633,bus,Arrêt node_8244827951,tetouan_bus_node_8244827951,Arrêt node_8244827951
+tetouan,35.7612144,-5.3485464,bus,Arrêt node_8244827949,tetouan_bus_node_8244827949,Arrêt node_8244827949
+tetouan,35.8215701,-5.3538189,bus,Arrêt node_6795520847,tetouan_bus_node_6795520847,Arrêt node_6795520847
+tetouan,35.8413182,-5.3550102,bus,Arrêt node_6840573580,tetouan_bus_node_6840573580,Arrêt node_6840573580
+tetouan,35.630911,-5.2845983,bus,Arrêt node_8244881547,tetouan_bus_node_8244881547,Arrêt node_8244881547
+tetouan,35.6274199,-5.2813768,bus,Arrêt node_6847017871,tetouan_bus_node_6847017871,Arrêt node_6847017871
+tetouan,35.6248653,-5.2747396,bus,Arrêt node_6847017864,tetouan_bus_node_6847017864,Arrêt node_6847017864
+tetouan,35.6178796,-5.275197,bus,Arrêt node_6847017858,tetouan_bus_node_6847017858,Arrêt node_6847017858
+tetouan,35.6151219,-5.2793566,bus,Arrêt node_6847017850,tetouan_bus_node_6847017850,Arrêt node_6847017850
+tetouan,35.6136341,-5.2839397,bus,Arrêt node_5608133606,tetouan_bus_node_5608133606,Arrêt node_5608133606
+tetouan,35.6123345,-5.2876636,bus,Arrêt node_8244881549,tetouan_bus_node_8244881549,Arrêt node_8244881549
+tetouan,35.6098097,-5.2940886,bus,Arrêt node_8244881551,tetouan_bus_node_8244881551,Arrêt node_8244881551
+tetouan,35.6078229,-5.297741,bus,Arrêt node_5607807301,tetouan_bus_node_5607807301,Arrêt node_5607807301
+tetouan,35.5883715,-5.3248863,bus,Arrêt node_6838366285,tetouan_bus_node_6838366285,Arrêt node_6838366285
+tetouan,35.5804357,-5.3367402,bus,Arrêt node_8244881552,tetouan_bus_node_8244881552,Arrêt node_8244881552
+tetouan,35.576621,-5.3407981,bus,Arrêt node_8244881553,tetouan_bus_node_8244881553,Arrêt node_8244881553
+tetouan,35.6077815,-5.2976994,bus,Arrêt node_5607807298,tetouan_bus_node_5607807298,Arrêt node_5607807298
+tetouan,35.6097908,-5.293928,bus,Arrêt node_8244881550,tetouan_bus_node_8244881550,Arrêt node_8244881550
+tetouan,35.6123035,-5.2875522,bus,Arrêt node_8244881548,tetouan_bus_node_8244881548,Arrêt node_8244881548
+tetouan,35.7675122,-5.815476,bus,Arrêt node_12256297121,tetouan_bus_node_12256297121,Arrêt node_12256297121
+tetouan,35.7672392,-5.8192486,bus,Arrêt node_12254020320,tetouan_bus_node_12254020320,Arrêt node_12254020320
+tetouan,35.7665676,-5.8241794,bus,Arrêt node_6817292749,tetouan_bus_node_6817292749,Arrêt node_6817292749
+tetouan,35.7648627,-5.8266028,bus,Arrêt node_10059866173,tetouan_bus_node_10059866173,Arrêt node_10059866173
+tetouan,35.7618256,-5.8237495,bus,Arrêt node_12270931445,tetouan_bus_node_12270931445,Arrêt node_12270931445
+tetouan,35.7582105,-5.8217932,bus,Arrêt node_12270931467,tetouan_bus_node_12270931467,Arrêt node_12270931467
+tetouan,35.7552385,-5.8206691,bus,Arrêt node_12270931470,tetouan_bus_node_12270931470,Arrêt node_12270931470
+tetouan,35.7538971,-5.8179868,bus,Arrêt node_12270931475,tetouan_bus_node_12270931475,Arrêt node_12270931475
+tetouan,35.7534753,-5.809854,bus,Arrêt node_4888598404,tetouan_bus_node_4888598404,Arrêt node_4888598404
+tetouan,35.7521774,-5.8052978,bus,Arrêt node_4994921082,tetouan_bus_node_4994921082,Arrêt node_4994921082
+tetouan,35.7530705,-5.7985877,bus,Arrêt node_12270932918,tetouan_bus_node_12270932918,Arrêt node_12270932918
+tetouan,35.7550834,-5.7951161,bus,Arrêt node_12270932920,tetouan_bus_node_12270932920,Arrêt node_12270932920
+tetouan,35.7564804,-5.7925287,bus,Arrêt node_12270932922,tetouan_bus_node_12270932922,Arrêt node_12270932922
+tetouan,35.7566493,-5.7927043,bus,Arrêt node_12270932923,tetouan_bus_node_12270932923,Arrêt node_12270932923
+tetouan,35.7552268,-5.7952117,bus,Arrêt node_12270932921,tetouan_bus_node_12270932921,Arrêt node_12270932921
+tetouan,35.7532115,-5.7987697,bus,Arrêt node_12270932919,tetouan_bus_node_12270932919,Arrêt node_12270932919
+tetouan,35.75213,-5.8012194,bus,Arrêt node_4994922721,tetouan_bus_node_4994922721,Arrêt node_4994922721
+tetouan,35.7523664,-5.8052552,bus,Arrêt node_12261096576,tetouan_bus_node_12261096576,Arrêt node_12261096576
+tetouan,35.7540726,-5.817852,bus,Arrêt node_10064243500,tetouan_bus_node_10064243500,Arrêt node_10064243500
+tetouan,35.7552503,-5.8205693,bus,Arrêt node_12270931469,tetouan_bus_node_12270931469,Arrêt node_12270931469
+tetouan,35.7582729,-5.8216469,bus,Arrêt node_12270931468,tetouan_bus_node_12270931468,Arrêt node_12270931468
+tetouan,35.7620138,-5.8236225,bus,Arrêt node_12270931444,tetouan_bus_node_12270931444,Arrêt node_12270931444
+tetouan,35.7650084,-5.8264106,bus,Arrêt node_10061828545,tetouan_bus_node_10061828545,Arrêt node_10061828545
+tetouan,35.7664514,-5.8241228,bus,Arrêt node_12254020322,tetouan_bus_node_12254020322,Arrêt node_12254020322
+tetouan,35.7671026,-5.8193028,bus,Arrêt node_4992531221,tetouan_bus_node_4992531221,Arrêt node_4992531221
+tetouan,35.7674171,-5.81546,bus,Arrêt node_12256297120,tetouan_bus_node_12256297120,Arrêt node_12256297120
+tetouan,35.7717477,-5.7847076,bus,Arrêt node_6944385485,tetouan_bus_node_6944385485,Arrêt node_6944385485
+tetouan,35.7771012,-5.7625065,bus,Arrêt node_12269281146,tetouan_bus_node_12269281146,Arrêt node_12269281146
+tetouan,35.675297,-5.7409924,bus,Arrêt node_12290798445,tetouan_bus_node_12290798445,Arrêt node_12290798445
+tetouan,35.6725287,-5.7432899,bus,Arrêt node_12290798453,tetouan_bus_node_12290798453,Arrêt node_12290798453
+tetouan,35.6711346,-5.7460873,bus,Arrêt node_12290798455,tetouan_bus_node_12290798455,Arrêt node_12290798455
+tetouan,35.6651484,-5.7498718,bus,Arrêt node_12290798457,tetouan_bus_node_12290798457,Arrêt node_12290798457
+tetouan,35.6595291,-5.7517599,bus,Arrêt node_12290798459,tetouan_bus_node_12290798459,Arrêt node_12290798459
+tetouan,35.655382,-5.7541573,bus,Arrêt node_12290798461,tetouan_bus_node_12290798461,Arrêt node_12290798461
+tetouan,35.648175,-5.7531221,bus,Arrêt node_12290798465,tetouan_bus_node_12290798465,Arrêt node_12290798465
+tetouan,35.6443961,-5.7492033,bus,Arrêt node_12290835006,tetouan_bus_node_12290835006,Arrêt node_12290835006
+tetouan,35.6456254,-5.7471094,bus,Arrêt node_12290835007,tetouan_bus_node_12290835007,Arrêt node_12290835007
+tetouan,35.6495283,-5.7417705,bus,Arrêt node_12290835012,tetouan_bus_node_12290835012,Arrêt node_12290835012
+tetouan,35.6496434,-5.7418508,bus,Arrêt node_12290835013,tetouan_bus_node_12290835013,Arrêt node_12290835013
+tetouan,35.6456972,-5.7471567,bus,Arrêt node_12290835008,tetouan_bus_node_12290835008,Arrêt node_12290835008
+tetouan,35.6444784,-5.7491373,bus,Arrêt node_12290835005,tetouan_bus_node_12290835005,Arrêt node_12290835005
+tetouan,35.6482413,-5.7529698,bus,Arrêt node_12290798464,tetouan_bus_node_12290798464,Arrêt node_12290798464
+tetouan,35.6552782,-5.7540563,bus,Arrêt node_12290798460,tetouan_bus_node_12290798460,Arrêt node_12290798460
+tetouan,35.6594409,-5.7516183,bus,Arrêt node_12290798458,tetouan_bus_node_12290798458,Arrêt node_12290798458
+tetouan,35.6656118,-5.7495038,bus,Arrêt node_12290798456,tetouan_bus_node_12290798456,Arrêt node_12290798456
+tetouan,35.6710414,-5.745989,bus,Arrêt node_12290798454,tetouan_bus_node_12290798454,Arrêt node_12290798454
+tetouan,35.6724088,-5.743253,bus,Arrêt node_12290798452,tetouan_bus_node_12290798452,Arrêt node_12290798452
+tetouan,35.6752566,-5.7408892,bus,Arrêt node_12290798444,tetouan_bus_node_12290798444,Arrêt node_12290798444
+tetouan,35.7722493,-5.7853542,bus,Arrêt node_12273634850,tetouan_bus_node_12273634850,Arrêt node_12273634850
+tetouan,35.756716,-5.810665,bus,Arrêt node_10049371902,tetouan_bus_node_10049371902,Arrêt node_10049371902
+tetouan,35.75422,-5.8106051,bus,Arrêt node_10049371901,tetouan_bus_node_10049371901,Arrêt node_10049371901
+tetouan,35.750739,-5.8095007,bus,Arrêt node_4999164789,tetouan_bus_node_4999164789,Arrêt node_4999164789
+tetouan,35.748465,-5.8088894,bus,Arrêt node_5574996083,tetouan_bus_node_5574996083,Arrêt node_5574996083
+tetouan,35.7462382,-5.8079932,bus,Arrêt node_5574996076,tetouan_bus_node_5574996076,Arrêt node_5574996076
+tetouan,35.7395422,-5.8057793,bus,Arrêt node_12264613878,tetouan_bus_node_12264613878,Arrêt node_12264613878
+tetouan,35.7373429,-5.8054419,bus,Arrêt node_12264613868,tetouan_bus_node_12264613868,Arrêt node_12264613868
+tetouan,35.7358935,-5.8018119,bus,Arrêt node_12293784790,tetouan_bus_node_12293784790,Arrêt node_12293784790
+tetouan,35.7262585,-5.8041128,bus,Arrêt node_12261096588,tetouan_bus_node_12261096588,Arrêt node_12261096588
+tetouan,35.7239511,-5.805107,bus,Arrêt node_12261096590,tetouan_bus_node_12261096590,Arrêt node_12261096590
+tetouan,35.7194828,-5.8048606,bus,Arrêt node_12261096593,tetouan_bus_node_12261096593,Arrêt node_12261096593
+tetouan,35.7168495,-5.8045821,bus,Arrêt node_12261096597,tetouan_bus_node_12261096597,Arrêt node_12261096597
+tetouan,35.7143133,-5.8043855,bus,Arrêt node_12261096596,tetouan_bus_node_12261096596,Arrêt node_12261096596
+tetouan,35.7097779,-5.8051864,bus,Arrêt node_12261125053,tetouan_bus_node_12261125053,Arrêt node_12261125053
+tetouan,35.7087856,-5.8080194,bus,Arrêt node_12261125054,tetouan_bus_node_12261125054,Arrêt node_12261125054
+tetouan,35.7069719,-5.8133934,bus,Arrêt node_12261125057,tetouan_bus_node_12261125057,Arrêt node_12261125057
+tetouan,35.7020543,-5.8163558,bus,Arrêt node_12279135386,tetouan_bus_node_12279135386,Arrêt node_12279135386
+tetouan,35.6927021,-5.8238446,bus,Arrêt node_10069192526,tetouan_bus_node_10069192526,Arrêt node_10069192526
+tetouan,35.6908172,-5.8241604,bus,Arrêt node_12290693680,tetouan_bus_node_12290693680,Arrêt node_12290693680
+tetouan,35.6848788,-5.8211304,bus,Arrêt node_12290693697,tetouan_bus_node_12290693697,Arrêt node_12290693697
+tetouan,35.6773165,-5.8204632,bus,Arrêt node_12290693700,tetouan_bus_node_12290693700,Arrêt node_12290693700
+tetouan,35.6729634,-5.8207909,bus,Arrêt node_12290693709,tetouan_bus_node_12290693709,Arrêt node_12290693709
+tetouan,35.6627141,-5.8100768,bus,Arrêt node_12290693734,tetouan_bus_node_12290693734,Arrêt node_12290693734
+tetouan,35.6614284,-5.8080594,bus,Arrêt node_12290693747,tetouan_bus_node_12290693747,Arrêt node_12290693747
+tetouan,35.6610479,-5.8056381,bus,Arrêt node_12290693755,tetouan_bus_node_12290693755,Arrêt node_12290693755
+tetouan,35.6603729,-5.8014978,bus,Arrêt node_12290693758,tetouan_bus_node_12290693758,Arrêt node_12290693758
+tetouan,35.658447,-5.7936867,bus,Arrêt node_12290693760,tetouan_bus_node_12290693760,Arrêt node_12290693760
+tetouan,35.6597889,-5.7822474,bus,Arrêt node_12290693783,tetouan_bus_node_12290693783,Arrêt node_12290693783
+tetouan,35.6608641,-5.779549,bus,Arrêt node_12290693782,tetouan_bus_node_12290693782,Arrêt node_12290693782
+tetouan,35.6606643,-5.7776165,bus,Arrêt node_12290693786,tetouan_bus_node_12290693786,Arrêt node_12290693786
+tetouan,35.6607711,-5.7733867,bus,Arrêt node_12290693791,tetouan_bus_node_12290693791,Arrêt node_12290693791
+tetouan,35.6631234,-5.7680448,bus,Arrêt node_12290693794,tetouan_bus_node_12290693794,Arrêt node_12290693794
+tetouan,35.6630106,-5.7663223,bus,Arrêt node_12290693796,tetouan_bus_node_12290693796,Arrêt node_12290693796
+tetouan,35.6625188,-5.7636504,bus,Arrêt node_12290693803,tetouan_bus_node_12290693803,Arrêt node_12290693803
+tetouan,35.6635536,-5.7607038,bus,Arrêt node_12290693805,tetouan_bus_node_12290693805,Arrêt node_12290693805
+tetouan,35.6652813,-5.7501176,bus,Arrêt node_12290693808,tetouan_bus_node_12290693808,Arrêt node_12290693808
+tetouan,35.6357641,-5.7504889,bus,Arrêt node_12293782708,tetouan_bus_node_12293782708,Arrêt node_12293782708
+tetouan,35.6237158,-5.7627264,bus,Arrêt node_12293782706,tetouan_bus_node_12293782706,Arrêt node_12293782706
+tetouan,35.6151836,-5.7631301,bus,Arrêt node_12293778088,tetouan_bus_node_12293778088,Arrêt node_12293778088
+tetouan,35.6079462,-5.7559655,bus,Arrêt node_12293782704,tetouan_bus_node_12293782704,Arrêt node_12293782704
+tetouan,35.5884705,-5.7443766,bus,Arrêt node_12293778085,tetouan_bus_node_12293778085,Arrêt node_12293778085
+tetouan,35.577625,-5.7455004,bus,Arrêt node_12293778082,tetouan_bus_node_12293778082,Arrêt node_12293778082
+tetouan,35.5739675,-5.7469246,bus,Arrêt node_12293778080,tetouan_bus_node_12293778080,Arrêt node_12293778080
+tetouan,35.5688919,-5.749542,bus,Arrêt node_12293778077,tetouan_bus_node_12293778077,Arrêt node_12293778077
+tetouan,35.5665664,-5.7519862,bus,Arrêt node_12293778076,tetouan_bus_node_12293778076,Arrêt node_12293778076
+tetouan,35.5614512,-5.7508366,bus,Arrêt node_12293778074,tetouan_bus_node_12293778074,Arrêt node_12293778074
+tetouan,35.5579877,-5.7538953,bus,Arrêt node_12293778072,tetouan_bus_node_12293778072,Arrêt node_12293778072
+tetouan,35.5498657,-5.7503613,bus,Arrêt node_12293778069,tetouan_bus_node_12293778069,Arrêt node_12293778069
+tetouan,35.5368459,-5.7467271,bus,Arrêt node_12293778041,tetouan_bus_node_12293778041,Arrêt node_12293778041
+tetouan,35.536756,-5.7463921,bus,Arrêt node_12293778042,tetouan_bus_node_12293778042,Arrêt node_12293778042
+tetouan,35.5499002,-5.7502528,bus,Arrêt node_12293778068,tetouan_bus_node_12293778068,Arrêt node_12293778068
+tetouan,35.5578872,-5.7536358,bus,Arrêt node_12293778071,tetouan_bus_node_12293778071,Arrêt node_12293778071
+tetouan,35.5613959,-5.7506142,bus,Arrêt node_12293778073,tetouan_bus_node_12293778073,Arrêt node_12293778073
+tetouan,35.5666,-5.7517472,bus,Arrêt node_12293778075,tetouan_bus_node_12293778075,Arrêt node_12293778075
+tetouan,35.568782,-5.7494721,bus,Arrêt node_12293778078,tetouan_bus_node_12293778078,Arrêt node_12293778078
+tetouan,35.5738235,-5.7468119,bus,Arrêt node_12293778079,tetouan_bus_node_12293778079,Arrêt node_12293778079
+tetouan,35.5777317,-5.74532,bus,Arrêt node_12293778081,tetouan_bus_node_12293778081,Arrêt node_12293778081
+tetouan,35.5885168,-5.7440848,bus,Arrêt node_12293778084,tetouan_bus_node_12293778084,Arrêt node_12293778084
+tetouan,35.6080668,-5.7557863,bus,Arrêt node_12293782703,tetouan_bus_node_12293782703,Arrêt node_12293782703
+tetouan,35.6151941,-5.7627452,bus,Arrêt node_12293778087,tetouan_bus_node_12293778087,Arrêt node_12293778087
+tetouan,35.6237678,-5.7623919,bus,Arrêt node_12293782705,tetouan_bus_node_12293782705,Arrêt node_12293782705
+tetouan,35.6356373,-5.7502144,bus,Arrêt node_12293782707,tetouan_bus_node_12293782707,Arrêt node_12293782707
+tetouan,35.665455,-5.7500292,bus,Arrêt node_12290693807,tetouan_bus_node_12290693807,Arrêt node_12290693807
+tetouan,35.6636473,-5.7607762,bus,Arrêt node_12290693806,tetouan_bus_node_12290693806,Arrêt node_12290693806
+tetouan,35.6626766,-5.7637757,bus,Arrêt node_12290693804,tetouan_bus_node_12290693804,Arrêt node_12290693804
+tetouan,35.6630858,-5.7662191,bus,Arrêt node_12290693795,tetouan_bus_node_12290693795,Arrêt node_12290693795
+tetouan,35.663239,-5.7680732,bus,Arrêt node_12290693793,tetouan_bus_node_12290693793,Arrêt node_12290693793
+tetouan,35.6608491,-5.7734899,bus,Arrêt node_12290693792,tetouan_bus_node_12290693792,Arrêt node_12290693792
+tetouan,35.6608013,-5.7775295,bus,Arrêt node_12290693785,tetouan_bus_node_12290693785,Arrêt node_12290693785
+tetouan,35.661026,-5.7795632,bus,Arrêt node_12290693781,tetouan_bus_node_12290693781,Arrêt node_12290693781
+tetouan,35.6599451,-5.7823221,bus,Arrêt node_12290693784,tetouan_bus_node_12290693784,Arrêt node_12290693784
+tetouan,35.6585928,-5.7935545,bus,Arrêt node_12290693761,tetouan_bus_node_12290693761,Arrêt node_12290693761
+tetouan,35.6605004,-5.8015822,bus,Arrêt node_12290693759,tetouan_bus_node_12290693759,Arrêt node_12290693759
+tetouan,35.6611549,-5.8056381,bus,Arrêt node_12290693754,tetouan_bus_node_12290693754,Arrêt node_12290693754
+tetouan,35.6615003,-5.807964,bus,Arrêt node_12290693748,tetouan_bus_node_12290693748,Arrêt node_12290693748
+tetouan,35.6628069,-5.8099952,bus,Arrêt node_12290693733,tetouan_bus_node_12290693733,Arrêt node_12290693733
+tetouan,35.6724461,-5.820455,bus,Arrêt node_12290693710,tetouan_bus_node_12290693710,Arrêt node_12290693710
+tetouan,35.6773739,-5.820213,bus,Arrêt node_12290693699,tetouan_bus_node_12290693699,Arrêt node_12290693699
+tetouan,35.6849387,-5.8209377,bus,Arrêt node_12290693698,tetouan_bus_node_12290693698,Arrêt node_12290693698
+tetouan,35.6908681,-5.82394,bus,Arrêt node_12290693679,tetouan_bus_node_12290693679,Arrêt node_12290693679
+tetouan,35.692644,-5.8235648,bus,Arrêt node_10069192527,tetouan_bus_node_10069192527,Arrêt node_10069192527
+tetouan,35.7020253,-5.8161042,bus,Arrêt node_12279135385,tetouan_bus_node_12279135385,Arrêt node_12279135385
+tetouan,35.7068942,-5.8132886,bus,Arrêt node_12261125056,tetouan_bus_node_12261125056,Arrêt node_12261125056
+tetouan,35.7086328,-5.8080466,bus,Arrêt node_12261125055,tetouan_bus_node_12261125055,Arrêt node_12261125055
+tetouan,35.7096904,-5.8050907,bus,Arrêt node_12261125052,tetouan_bus_node_12261125052,Arrêt node_12261125052
+tetouan,35.7194711,-5.8046984,bus,Arrêt node_10053300200,tetouan_bus_node_10053300200,Arrêt node_10053300200
+tetouan,35.7240066,-5.8048532,bus,Arrêt node_12261096589,tetouan_bus_node_12261096589,Arrêt node_12261096589
+tetouan,35.7318884,-5.8026778,bus,Arrêt node_12261096586,tetouan_bus_node_12261096586,Arrêt node_12261096586
+tetouan,35.7364403,-5.8020422,bus,Arrêt node_12293784789,tetouan_bus_node_12293784789,Arrêt node_12293784789
+tetouan,35.7395837,-5.8056644,bus,Arrêt node_12264613877,tetouan_bus_node_12264613877,Arrêt node_12264613877
+tetouan,35.7485054,-5.8086639,bus,Arrêt node_5574996085,tetouan_bus_node_5574996085,Arrêt node_5574996085
+tetouan,35.7543062,-5.8104101,bus,Arrêt node_12254020317,tetouan_bus_node_12254020317,Arrêt node_12254020317
+tetouan,35.759606,-5.8128027,bus,Arrêt node_12254020315,tetouan_bus_node_12254020315,Arrêt node_12254020315
+tetouan,35.8881977,-5.3130758,bus,Arrêt node_12645104140,tetouan_bus_node_12645104140,Arrêt node_12645104140

@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version,feed_contact_email,feed_contact_url
+SpaghettDev,https://spaghettdev.me,fr,20260531,20260630,1.0,spaghettdev.gtfs@gmail.com,

@@ -1,0 +1,3 @@
+route_id,line_ref,route_name,origin,destination,zone,mode,color,city
+T1,T1,Sidi Moumen-Lissasfa,,,casa_tramway,tram,EF7C00,casablanca
+T2,T2,Bernoussi-Ain Diab,,,casa_tramway,tram,FCE100,casablanca

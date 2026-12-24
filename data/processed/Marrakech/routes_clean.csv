@@ -1,0 +1,74 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+4601329,L1,bus,Bab Doukkala - Jamaa El Fna,Bab Doukkala,Jamaa El Fna,ALSA Marrakech,18.33,15,#E63946,Marrakech
+4601331,L1,bus,Jamaa El Fna- Bab Doukkala,Jamaa El Fna,Bab Doukkala,ALSA Marrakech,13.96,18,#E63946,Marrakech
+4601332,L19,bus,Jamaa El Fna - Aéroport - Jamaa El Fna,Jamaa El Fna,Aéroport Marrakech,ALSA Marrakech,16.85,14,#E63946,Marrakech
+5832882,L12,bus,Bab Doukkala – Mhamid 9,Bab Doukkala,Mosque Mhamid 9,ALSA Marrakech,12.55,20,#E63946,Marrakech
+5832883,L12,bus,L12 Mhamid 9 - Bab Doukkala,Mosque Mhamid 9,Bab Doukkala,ALSA Marrakech,12.54,19,#E63946,Marrakech
+5849579,L6,bus,Bab Ghemat - Massira 3,Bab Ghemat,Massira 3,ALSA Marrakech,18.41,34,#E63946,Marrakech
+5857527,L6,bus,Massira 3 - Bab Ghemat,Massira 3,Bab Ghemat,ALSA Marrakech,17.88,31,#E63946,Marrakech
+6316811,L2,bus,Jamaa El Fna - Ain Itti,Jamaa El Fna,Ain Itti,ALSA Marrakech,5.03,15,#E63946,Marrakech
+6316890,L2,bus,Ain Itti - Jamaa El Fna,Ain Itti,Jamaa El Fna,ALSA Marrakech,4.45,12,#E63946,Marrakech
+6317120,L4,bus,Jamaa El Fna - Gennoun,Jamaa El Fna,Gennoun,ALSA Marrakech,13.67,17,#E63946,Marrakech
+6317274,L4,bus,Gennoun - Jamaa El Fna,Gennoun,Jamaa El Fna,ALSA Marrakech,14.35,16,#E63946,Marrakech
+6317356,L11,bus,Bab Doukkala - Berradi 2 Mhamed,Bab Doukkala,Berradi 2 Mhamed,ALSA Marrakech,12.04,19,#E63946,Marrakech
+6317359,L11,bus,L11 Berradi 2 Mhamed - Bab Doukkala,Berradi 2 Mhamed,Bab Doukkala,ALSA Marrakech,11.94,20,#E63946,Marrakech
+6317737,L7,bus,Syba- Marche de Gros,Syba,Marche de Gros,ALSA Marrakech,27.24,36,#E63946,Marrakech
+6317806,L7,bus,Marche de Gros - Syba,Marche de Gros,Syba,ALSA Marrakech,27.86,33,#E63946,Marrakech
+6319784,L9,bus,Massira 3 - Douar Dlam,Massira 3,Douar Dlam,ALSA Marrakech,31.42,39,#E63946,Marrakech
+6319875,L9,bus,Douar Dlam - Massira 3,Douar Dlam,Massira 3,ALSA Marrakech,30.88,31,#E63946,Marrakech
+6320356,L10,bus,Massira 3 - Jamaa El Fna,Massira 3,Jamaa El Fna,ALSA Marrakech,11.24,20,#E63946,Marrakech
+6320387,L10,bus,Jamaa El Fna - Massira 3,Jamaa El Fna,Massira 3,ALSA Marrakech,10.24,21,#E63946,Marrakech
+6322005,L20,bus,Terminus Maatllah - Bab Ghmat,Terminus Maatllah,Bab Ghmat,ALSA Marrakech,24.87,31,#E63946,Marrakech
+6322006,L20,bus,Bab Ghmat - Terminus Maatllah,Bab Ghmat,Terminus Maatllah,ALSA Marrakech,17.65,28,#E63946,Marrakech
+6326982,L13,bus,Massira 3 - Mosquée Sanaoubar,Massira 3,Mosquée Sanaoubar,ALSA Marrakech,33.93,45,#E63946,Marrakech
+6327096,L13,bus,Mosquée Sanaoubar - Massira 3,Mosquée Sanaoubar,Massira 3,ALSA Marrakech,33.62,42,#E63946,Marrakech
+6330758,L66,bus,Arset El Bilk - Socoma,Arset El Bilk,Socoma,ALSA Marrakech,10.4,22,#E63946,Marrakech
+6330774,L66,bus,Socoma - Arset El Bilk,Socoma,Arset El Bilk,ALSA Marrakech,10.63,21,#E63946,Marrakech
+6332278,L14,bus,Arset El Bilk(Jamaa El Fna) - Azli Sud,Jamaa El Fna,Azli Sud,ALSA Marrakech,12.3,28,#E63946,Marrakech
+6332291,L14,bus,Azli Sud - Arset El Bilk(Jamaa El Fna),Azli Sud,Jamaa El Fna,ALSA Marrakech,9.4,19,#E63946,Marrakech
+6334315,L17,bus,Koutoubia - École Américaine,Koutoubia,École Américaine,ALSA Marrakech,13.65,21,#E63946,Marrakech
+6334355,L17,bus,École Américaine - Koutoubia,École Américaine,Koutoubia,ALSA Marrakech,13.87,22,#E63946,Marrakech
+6338453,L18,bus,Gare Routière - Terminus Al Baraka,Gare Routière,Terminus El Baraka,ALSA Marrakech,11.89,22,#E63946,Marrakech
+6339480,L18,bus,Terminus El Baraka - Gare Routiere,Terminus El Baraka,Gare Routiere,ALSA Marrakech,12.0,24,#E63946,Marrakech
+6343855,L15,bus,Jamaa El Fna - Attijari Sidi Ghanem,Jamaa El Fna,Attijari Sidi Ghanem,ALSA Marrakech,18.12,12,#E63946,Marrakech
+6343914,L15,bus,Attijari Sidi Ghanem - Jamaa El Fna,Attijari Sidi Ghanem,Jamaa El Fna,ALSA Marrakech,19.64,12,#E63946,Marrakech
+6344044,L16,bus,Azzouzia - Arset El Bilk(Jamaa El Fna),Azzouzia,Arset El Bilk(Jamaa El Fna),ALSA Marrakech,19.54,25,#E63946,Marrakech
+6344117,L16,bus,Arset El Bilk(Jamaa El Fna) - Azzouzia,Arset El Bilk(Jamaa El Fna),Azzouzia,ALSA Marrakech,19.75,26,#E63946,Marrakech
+9963905,L45,bus,Sidi Mimoun-Amzmiz,Sidi Mimoun,Amzmiz,ALSA Marrakech,57.5,37,#E63946,Marrakech
+9963940,L24,bus,Sidi Mimoun-Tameslouhte,Sidi Mimoun,Tameslouhte,ALSA Marrakech,37.46,18,#E63946,Marrakech
+9964605,L25,bus,Sidi Mimoun-Ourika,Sidi Mimoun,Ourika,ALSA Marrakech,37.38,40,#E63946,Marrakech
+9964624,L35,bus,Sidi Mimoun-Tahanout,Sidi Mimoun,Tahanout,ALSA Marrakech,34.07,30,#E63946,Marrakech
+9964625,L251,bus,Sidi Mimoun-Ghmate,Sidi Mimoun,Ghmate,ALSA Marrakech,33.17,34,#E63946,Marrakech
+9964951,L39,bus,Bab Ghmate-Tamazoute,Bab Ghmate,Tamazoute,ALSA Marrakech,63.6,33,#E63946,Marrakech
+9964974,L29,bus,Bab Ghmate- Ait Ourir,Bab Ghmate,Ait Ourir,ALSA Marrakech,79.66,44,#E63946,Marrakech
+9964991,L26,bus,Bab Doukkala-Ouidane,Gare Routier,El Ouidane,ALSA Marrakech,22.71,27,#E63946,Marrakech
+9965377,L33,bus,Sidi Mimoun-Sebt Dar Jdida,Sidi Mimoun,Sebt Dar Jdida,ALSA Marrakech,40.9,49,#E63946,Marrakech
+9965602,L44,bus,Bab Doukkala-Centre Ouled Dlim,Bab Doukkala,Ouled Dlim,ALSA Marrakech,133.33,42,#E63946,Marrakech
+9987206,L43,bus,Bab Doukala-Chichaoua,Bab Doukala,Chichaoua,ALSA Marrakech,83.3,54,#E63946,Marrakech
+9997316,L27,bus,Bab Doukkala - Douar Jamaa,Bab Doukkala Cemetiere,Douar Jamaa,ALSA Marrakech,23.4,32,#E63946,Marrakech
+9997339,L23,bus,Bab Doukkala - Souihla,Bab Doukkala Cimetière,Terminus Souihla,ALSA Marrakech,24.72,27,#E63946,Marrakech
+9997362,L22,bus,L22 Bab Doukkala - Sidi Zouine,Bab Doukkala Cimetière,Terminus Sidi Zouine,ALSA Marrakech,44.32,38,#E63946,Marrakech
+18136359,L23,bus,Souihla - Bab Doukkala,Terminus Souihla,Bab Doukkala Cimetière,ALSA Marrakech,40.64,27,#E63946,Marrakech
+18136707,L22,bus,Sidi Zouine - Bab Doukkala Cemetiere,Terminus Sidi Zouine,Bab Doukkala Cemetiere,ALSA Marrakech,72.85,38,#E63946,Marrakech
+18138966,L24,bus,Tameslouhte - Sidi Mimoun,Tameslouhte,Sidi Mimoun,ALSA Marrakech,20.51,19,#E63946,Marrakech
+18138967,L45,bus,Amezmiz - Sidi Mimoun,Amezmiz,Sidi Mimoun,ALSA Marrakech,57.77,38,#E63946,Marrakech
+18138968,L35,bus,Tahanout - Sidi Mimoun,Tahanout,Sidi Mimoun,ALSA Marrakech,34.36,32,#E63946,Marrakech
+18139188,L25,bus,Ourika - Sidi Mimoun,Ourika,Sidi Mimoun,ALSA Marrakech,37.61,41,#E63946,Marrakech
+18140174,L251,bus,Ghmate - Sidi Mimoun,Ghmate,Sidi Mimoun,ALSA Marrakech,33.37,34,#E63946,Marrakech
+18140379,L26,bus,El Ouidane - Bab Doukkala,El Ouidane,Gare Routier,ALSA Marrakech,23.37,28,#E63946,Marrakech
+18140492,L27,bus,Douar Jamaa - Bab Doukkala,Douar Jamaa,Bab Doukkala Cemetiere,ALSA Marrakech,24.02,32,#E63946,Marrakech
+18140930,L29,bus,Ait Ourir - Bab Ghmate,Ait Ourir,Bab Ghmate,ALSA Marrakech,69.44,41,#E63946,Marrakech
+18141539,L44,bus,Centre Ouled Dlim -Bab Doukkala,Ouled Dlim,Bab Doukkala,ALSA Marrakech,138.42,42,#E63946,Marrakech
+18145058,L33,bus,Sebt Dar Jdida - Sidi Mimoun,Sebt Dar Jdida,Sidi Mimoun,ALSA Marrakech,41.21,49,#E63946,Marrakech
+18145293,L39,bus,Tamazoute - Bab Ghmate,Tamazoute,Bab Ghmate,ALSA Marrakech,63.15,32,#E63946,Marrakech
+18146940,L43,bus,L43 Chichaoua - Bab Doukala,Chichaoua,Bab Doukala,ALSA Marrakech,194.85,54,#E63946,Marrakech
+18156838,L262,bus,Bab Doukkala – Zaouiat ben sassi,Gare Routier,Zaouiat ben sassi,ALSA Marrakech,21.89,24,#E63946,Marrakech
+18156839,L262,bus,Zaouiat ben sassi - Bab Doukkala,Zaouiat ben sassi,Gare Routier,ALSA Marrakech,22.6,26,#E63946,Marrakech
+18156996,L261,bus,L261 Bab Doukkala – Sidi Rahal,Gare Routier,Sidi Rahal,ALSA Marrakech,51.96,52,#E63946,Marrakech
+18156997,L261,bus,Sidi Rahal - Bab Doukkala,Sidi Rahal,Gare Routier,ALSA Marrakech,52.75,53,#E63946,Marrakech
+18164058,L38,bus,Bab Doukkala - Benguerir,Bab Doukkala,Benguerir,ALSA Marrakech,76.01,52,#E63946,Marrakech
+18164060,L38,bus,Benguerir - Bab Doukkala,Benguerir,Bab Doukkala,ALSA Marrakech,77.68,53,#E63946,Marrakech
+18222529,L36,bus,Bab Doukkala – Douar Chaaouf,Gare Routier,Douar Chaaouf,ALSA Marrakech,21.24,23,#E63946,Marrakech
+18222530,L36,bus,Douar Chaaouf - Bab Doukkala,Douar Chaaouf,Gare Routier,ALSA Marrakech,21.84,21,#E63946,Marrakech
+18222672,L21,bus,Mhamid – Hay Hassani,Clinique Aeroport,Complex culturel Hassani,ALSA Marrakech,11.05,22,#E63946,Marrakech
+18222673,L21,bus,Hay Hassani - Mhamid,Complex culturel Hassani,Clinique Aeroport,ALSA Marrakech,11.35,22,#E63946,Marrakech

@@ -1,0 +1,65 @@
+route_id,line_ref,route_name,origin,destination,zone,mode,color
+10002_200_303,Al Boraq,Casa Voyageurs - Tanger Ville,,,oncf,bus,E82030
+1000_110_380,1000_110_380,Marrakech - Fes,,,oncf,bus,E9C900
+1000_110_740,1000_110_740,Marrakech - Essaouira,,,oncf,bus,E9C900
+1000_110_744,1000_110_744,Marrakech - Agadir Tassila (suprat.),,,oncf,bus,E9C900
+1000_110_745,1000_110_745,Marrakech - Agadir (suprat.),,,oncf,bus,E9C900
+1000_110_747,1000_110_747,Marrakech - Inezgane (suprat),,,oncf,bus,E9C900
+1000_110_750,1000_110_750,Marrakech - Tiznit,,,oncf,bus,E9C900
+1000_110_760,1000_110_760,Marrakech - Guelmime,,,oncf,bus,E9C900
+1000_110_762,1000_110_762,Marrakech - Zag,,,oncf,bus,E9C900
+1000_110_770,1000_110_770,Marrakech - Tan Tan,,,oncf,bus,E9C900
+1000_110_775,1000_110_775,Marrakech - Tan Tan Port,,,oncf,bus,E9C900
+1000_110_785,1000_110_785,Marrakech - Smara,,,oncf,bus,E9C900
+1000_110_790,1000_110_790,Marrakech - Laayoune,,,oncf,bus,E9C900
+1000_110_791,1000_110_791,Marrakech - Laayoune Port,,,oncf,bus,E9C900
+1000_110_794,1000_110_794,Marrakech - Boujdour,,,oncf,bus,E9C900
+1000_110_796,1000_110_796,Marrakech - Addakhla,,,oncf,bus,E9C900
+1000_110_800,1000_110_800,Marrakech - Beni-mellal,,,oncf,bus,E9C900
+1000_110_825,1000_110_825,Marrakech - Ouarzazate,,,oncf,bus,E9C900
+1000_110_830,1000_110_830,Marrakech - Tinerhir,,,oncf,bus,E9C900
+1000_110_834,1000_110_834,Marrakech - Zagora (suprat.),,,oncf,bus,E9C900
+1000_110_870,1000_110_870,Marrakech - Merzouga (suprat.),,,oncf,bus,E9C900
+1000_303_888,1000_303_888,Tanger Ville - Chefchaouen,,,oncf,bus,E9C900
+1000_303_892,1000_303_892,Tanger Ville - Fnideq (supra.),,,oncf,bus,E9C900
+1000_303_893,1000_303_893,Tanger Ville - Martil,,,oncf,bus,E9C900
+1000_363_380,1000_363_380,Meknes - Fes,,,oncf,bus,E9C900
+1000_380_800,1000_380_800,Fes - Beni-mellal,,,oncf,bus,E9C900
+1000_380_870,1000_380_870,Fes - Merzouga (suprat.),,,oncf,bus,E9C900
+1000_730_747,1000_730_747,Safi (suprat.) - Inezgane (suprat),,,oncf,bus,E9C900
+1000_745_747,1000_745_747,Agadir (suprat.) - Inezgane (suprat),,,oncf,bus,E9C900
+1000_745_757,1000_745_757,Agadir (suprat.) - Tata,,,oncf,bus,E9C900
+1000_745_775,1000_745_775,Agadir (suprat.) - Tan Tan Port,,,oncf,bus,E9C900
+1000_745_790,1000_745_790,Agadir (suprat.) - Laayoune,,,oncf,bus,E9C900
+1000_745_796,1000_745_796,Agadir (suprat.) - Addakhla,,,oncf,bus,E9C900
+1000_778_796,1000_778_796,Gargarate (supra) - Addakhla,,,oncf,bus,E9C900
+48_139_206,TNR,Casablanca - Settat,,,oncf,bus,4A20AA
+48_190_206,Al Bidaoui,Casa Port - Aéroport Mohammed V,,,oncf,bus,4A20AA
+48_206_250,TNR,Casablanca - Kénitra,,,oncf,bus,4A20AA
+48_206_610,TNR,Casablanca - El Jadida,,,oncf,bus,4A20AA
+58_110_120,Al Atlas,Marrakech - Benguerir,,,oncf,bus,F87820
+58_110_303,Al Atlas,Marrakech - Tanger Ville,,,oncf,bus,F87820
+58_110_317,Al Atlas,Marrakech - Asilah,,,oncf,bus,F87820
+58_110_380,Al Atlas,Marrakech - Fes,,,oncf,bus,F87820
+58_120_380,Al Atlas,Benguerir - Fes,,,oncf,bus,F87820
+58_120_57,Al Atlas,Benguerir - Safi,,,oncf,bus,F87820
+58_167_200,Al Atlas,Khouribga - Casa Voyageurs,,,oncf,bus,F87820
+58_173_200,Al Atlas,Oued Zem - Casa Voyageurs,,,oncf,bus,F87820
+58_200_217,Al Atlas,Casa Voyageurs - Mohammedia,,,oncf,bus,F87820
+58_200_380,Al Atlas,Casa Voyageurs - Fes,,,oncf,bus,F87820
+58_200_431,Al Atlas,Casa Voyageurs - Taza,,,oncf,bus,F87820
+58_200_441,Al Atlas,Casa Voyageurs - Guercif,,,oncf,bus,F87820
+58_200_490,Al Atlas,Casa Voyageurs - Oujda,,,oncf,bus,F87820
+58_200_57,Al Atlas,Casa Voyageurs - Safi,,,oncf,bus,F87820
+58_200_662,Al Atlas,Casa Voyageurs - Beni Nsar Ville,,,oncf,bus,F87820
+58_229_303,Al Atlas,Rabat Agdal - Tanger Ville,,,oncf,bus,F87820
+58_250_303,Al Atlas,Kenitra - Tanger Ville,,,oncf,bus,F87820
+58_264_662,Al Atlas,Sidi Slimane Medina - Beni Nsar Ville,,,oncf,bus,F87820
+58_303_380,Al Atlas,Tanger Ville - Fes,,,oncf,bus,F87820
+58_303_490,Al Atlas,Tanger Ville - Oujda,,,oncf,bus,F87820
+58_337_490,Al Atlas,Souk El Arbaa - Oujda,,,oncf,bus,F87820
+58_350_380,Al Atlas,Sidi Kacem - Fes,,,oncf,bus,F87820
+58_363_380,Al Atlas,Meknes - Fes,,,oncf,bus,F87820
+58_363_490,Al Atlas,Meknes - Oujda,,,oncf,bus,F87820
+58_380_431,Al Atlas,Fes - Taza,,,oncf,bus,F87820
+58_380_662,Al Atlas,Fes - Beni Nsar Ville,,,oncf,bus,F87820

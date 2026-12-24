@@ -1,0 +1,21 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+7064567,L1,bus,Ahfir-Douar Dar Kaid,,,Equinox Transport,20.07,36,#E63946,ElJadida
+14614334,L1,bus,Douar Dar Kaid-Ahfir,,,Equinox Transport,9.2,32,#E63946,ElJadida
+14614437,L5,bus,Ahfir-faculte polydisciplinaire,,,Equinox Transport,21.56,21,#E63946,ElJadida
+14614438,L5,bus,faculte polydisciplinaire-Ahfir,,,Equinox Transport,7.68,2,#E63946,ElJadida
+14614552,L6,bus,Ahfir-Douar Dar Kaid,,,Equinox Transport,12.29,33,#E63946,ElJadida
+14614553,L6,bus,Douar Dar Kaid-Ahfir,,,Equinox Transport,6.28,33,#E63946,ElJadida
+14614755,L10,bus,Ahfir-Douar Chahab,,,Equinox Transport,11.43,25,#E63946,ElJadida
+14614756,L10,bus,Douar Chahab-Ahfir,,,Equinox Transport,7.6,25,#E63946,ElJadida
+14615677,L19,bus,Ahfir-sebt douib,,,Equinox Transport,31.31,69,#E63946,ElJadida
+14615678,L19,bus,sebt douib-Ahfir,,,Equinox Transport,25.55,69,#E63946,ElJadida
+19382854,18,bus,Mellah - El Haouzia,Mellah,El Haouzia,Eljadida,15.94,28,#E63946,ElJadida
+19404311,17,bus,Ahfir - Moulay Abdellah,Ahfir,Moulay Abdellah,Eljadida,34.11,33,#E63946,ElJadida
+19404683,19,bus,Mellah - Sebt Douib,Mellah,Sebt Douib,Eljadida,23.21,38,#E63946,ElJadida
+19412239,12,bus,Mellah - Forêt Belabadia,Mellah,Forêt Belabadia,Eljadida,34.58,41,#E63946,ElJadida
+19414339,6,bus,Ahfir - Dawrat Moulay Abdellah,Ahfir,Dawrat Moulay Abdellah,Eljadida,9.67,24,#E63946,ElJadida
+19424797,1,bus,Mellah - Giratoire Moulay Abdellah,Mellah,Giratoire Moulay Abdellah,Eljadida,15.18,37,#E63946,ElJadida
+19425048,4,bus,Sidi Yahya - Place Zerktouni (Azemmour),Sidi Yahya,Place Zerktouni (Azemmour),Eljadida,33.47,24,#E63946,ElJadida
+19426947,2,bus,Mellah - Moulay Abdellah,Mellah,Moulay Abdellah,Eljadida,37.91,38,#E63946,ElJadida
+19436885,14,bus,El Ghorba - Sidi Bouzid,El Ghorba,Sidi Bouzid,Eljadida,10.92,26,#E63946,ElJadida
+19512493,10,bus,Ahfir - Ejewawela,Ahfir,Ejewawela,Eljadida,14.49,15,#E63946,ElJadida

@@ -1,0 +1,521 @@
+stop_id,stop_name,stop_name_ar,lat,lon,lines,modes,routes_count,has_shelter,has_bench,city
+2218663925,Arrêt 2218663925,,34.253037,-6.620529,L05;L14;L16,bus,3,False,False,kenitra
+3696236724,Arrêt 3696236724,,34.022351,-6.830989,3,bus,1,False,False,kenitra
+3696236925,Arrêt 3696236925,,34.024217,-6.827419,3,bus,1,False,False,kenitra
+4839252172,12-13 Kasbat Mehdia,,34.269789,-6.641137,L12;L13,bus,2,False,False,kenitra
+10023177590,02-07-12-30 Avenue des FAR,,34.253503,-6.580372,L02;L07;L12,bus,3,False,False,kenitra
+10025022675,01-11-31 Ecole Gauss,,34.25675,-6.594754,L01;L11,bus,2,True,False,kenitra
+10025040544,01-03-04-09-11-13 Place Moulay Youssef,,34.264834,-6.570188,L03;L04;L09;L11;L13,bus,5,False,False,kenitra
+10025099525,Place Mohamed V 01-05-07-08-10-30,,34.257016,-6.561972,L07;L08;L10,bus,3,False,False,kenitra
+10025322697,01-04-05,,34.25051,-6.556428,L04,bus,1,False,False,kenitra
+10025322698,01-04-05,,34.250269,-6.556451,L04,bus,1,False,False,kenitra
+10025389118,Arrêt 10025389118,,34.253162,-6.546957,L04;L16,bus,2,False,False,kenitra
+10025389120,08-09-13 Corniche Sebou,,34.265986,-6.588432,L04;L08;L09;L13,bus,4,False,False,kenitra
+10025389121,Terminus 13 Kasbat Mehdiya,,34.264381,-6.654907,L13,bus,1,False,False,kenitra
+10025389122,Terminus 03-11-12 Mehdia Mall,,34.247297,-6.655407,L11;L12,bus,2,False,False,kenitra
+10025389123,03-11-12  Stades de Proximite Alliance,,34.251528,-6.652563,L11;L12,bus,2,False,False,kenitra
+10025389166,09-12-13-30-32-34 Bir Anzaren,,34.261598,-6.563127,L09;L12;L13,bus,3,False,False,kenitra
+10026925734,06-14-17-32-33-34 Université Ibn Tofail,,34.246051,-6.583462,L06;L14;L17;L32;L33;L34,bus,6,False,False,kenitra
+10026962544,06-14-17-32-33-34,,34.249769,-6.577896,L06;L14;L17;L32;L33;L34,bus,6,False,False,kenitra
+10026962545,Terminus 01,,34.253277,-6.580954,L02;L07,bus,2,False,False,kenitra
+10032115738,30 Sidi Taibi,,34.19213,-6.683559,,bus,0,False,False,kenitra
+10032115739,30 Sidi Taibi,,34.192127,-6.683837,,bus,0,False,False,kenitra
+10032128512,L30 Oulad Sbita,,34.154199,-6.7142,3,bus,1,False,False,kenitra
+10032128513,L30 Oulad Sbita,,34.154367,-6.713762,3,bus,1,False,False,kenitra
+10032317001,L30 Taicha,,34.226465,-6.652493,,bus,0,False,False,kenitra
+10032317002,L30 Taicha,,34.226212,-6.652471,,bus,0,False,False,kenitra
+10032317003,01-12 Lycee Taha Housaine,,34.251359,-6.594662,L12,bus,1,True,True,kenitra
+10032317004,02-05-30 El Harrati,,34.25837,-6.587839,L02,bus,1,True,False,kenitra
+10032317006,03-05-15 Ittihad,,34.263282,-6.57248,L03;L15,bus,2,False,False,kenitra
+10032317007,03-05-15-31 Ecole Balzac,,34.262613,-6.577141,L03;L15,bus,2,False,False,kenitra
+10032317009,03-10 Marjane,,34.240492,-6.57233,L03;L10,bus,2,False,False,kenitra
+10032317010,03-10 Marjane,,34.240558,-6.57211,L03;L10,bus,2,False,False,kenitra
+10032688626,L02 El Hencha,,34.216795,-6.629869,L02,bus,1,False,False,kenitra
+10033763076,02-03 Ain Sebaa,,34.230864,-6.534003,L02;L03,bus,2,False,False,kenitra
+10033834769,L04-L05 Hay Ouled Arfaa,,34.24187,-6.540297,L04,bus,1,False,False,kenitra
+10033978836,01-04-05-11-15,,34.268671,-6.561427,L04;L11;L15,bus,3,False,False,kenitra
+10034260561,Terminus 05-14-16 Hay Ouled Oujih,,34.253159,-6.620772,L14;L16,bus,2,False,False,kenitra
+10034516746,01-05 Bab Fes,,34.268515,-6.56119,L04;L15,bus,2,False,False,kenitra
+10034516947,L01 Ain Sebaa,,34.236918,-6.527581,,bus,0,False,False,kenitra
+10035323153,02-06-16 Cité Saknina,,34.24901,-6.556334,L02;L04;L06;L16,bus,4,False,False,kenitra
+10035323154,02-06-16 Cité Saknina,,34.249122,-6.556683,L02;L06;L16,bus,3,False,False,kenitra
+10035361939,02-07-10 Hay Oulad Mbarek,,34.234193,-6.616139,L02;L07;L10,bus,3,False,False,kenitra
+10035361940,02-07-10 Hay Oulad Mbarek,,34.23447,-6.616238,L02;L07;L10,bus,3,False,False,kenitra
+10035364857,"L07,L08 Hay Lalla Meryem",,34.256989,-6.548033,L07,bus,1,False,False,kenitra
+10035401824,L08 Hay El Haouzia,,34.268362,-6.615048,L08,bus,1,False,False,kenitra
+10037386626,Arrêt 10037386626,,34.297471,-6.452724,L32,bus,1,False,False,kenitra
+10037467149,07-08-10-17-30-32-33-34 Arrondissement de Police,,34.252832,-6.560808,L07;L08;L10;L17;L32;L33;L34,bus,7,False,False,kenitra
+10037647632,Nkhakhsa,,34.301256,-6.517643,L17,bus,1,False,False,kenitra
+10037735036,Sidi Ayache,,34.329995,-6.468698,L33,bus,1,False,False,kenitra
+10038020824,Terminus 03-11-12 Mehdia Mall,,34.247178,-6.655145,L11;L12,bus,2,False,False,kenitra
+10038044945,11 Mosquee Assalam,,34.254862,-6.613891,L11,bus,1,False,False,kenitra
+10038044946,11 Mosquee Assalam,,34.254986,-6.613871,L11,bus,1,False,False,kenitra
+10038104975,Terminus L15 Salle Couverte Al Wahda,,34.263645,-6.581441,L15,bus,1,False,False,kenitra
+10038104978,L15-L16 Bassatine Haj Mansour,,34.254585,-6.52228,L15;L16,bus,2,False,False,kenitra
+10039051492,01-11 Municipalité de Kénitra,,34.262488,-6.583211,L11,bus,1,False,False,kenitra
+10039060861,11-17-33 Atlas,,34.264678,-6.559418,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra
+10039060865,07-08-10-17-30-32-33-34 I.s.t.a.,,34.250981,-6.566462,L02;L06;L07;L08;L10;L16;L17;L32;L33;L34,bus,10,False,False,kenitra
+10039176432,09-10 Mehdiya,,34.254423,-6.674459,L09;L10,bus,2,False,False,kenitra
+10039176453,09-10 Port de Mehdiya,,34.269902,-6.647721,L09;L10,bus,2,False,False,kenitra
+10039275687,02-03-11-12-14-30-31 Acima,,34.25523,-6.59767,L02;L11;L12;L14,bus,4,False,False,kenitra
+10083892648,Sidi Taibi,,34.190125,-6.684682,3,bus,1,False,False,kenitra
+10083892649,Sidi Taibi,,34.190341,-6.684903,3,bus,1,False,False,kenitra
+10083892686,Entree Sidi Taibi,,34.184628,-6.688255,3,bus,1,False,False,kenitra
+10083892687,Entree Sidi Taibi,,34.18468,-6.688495,3,bus,1,False,False,kenitra
+10083892688,Fakhara,,34.178922,-6.691915,3,bus,1,False,False,kenitra
+10083892689,Fakhara,,34.178918,-6.692144,3,bus,1,False,False,kenitra
+10083892690,Foret Ouled Sbayta,,34.164106,-6.704857,3,bus,1,False,False,kenitra
+10083892692,Ouled Sbayta,,34.159129,-6.709752,3,bus,1,False,False,kenitra
+10083892693,Ouled Sbayta,,34.159203,-6.710052,3,bus,1,False,False,kenitra
+10083892694,Golf 5,,34.145711,-6.721178,3,bus,1,False,False,kenitra
+10083892695,Golf 5,,34.145701,-6.721515,3,bus,1,False,False,kenitra
+10798185389,12 PH Addoha,,34.257838,-6.645722,L12,bus,1,False,False,kenitra
+10798188790,12 Mosquée al Anwar,,34.261797,-6.641895,L12,bus,1,False,False,kenitra
+10798201421,12,,34.266614,-6.641404,L12,bus,1,False,False,kenitra
+10827372216,09-12-13,,34.272872,-6.622483,L09;L12;L13,bus,3,False,False,kenitra
+10838138228,12,,34.257474,-6.567553,L12,bus,1,False,False,kenitra
+10838138229,12,,34.257444,-6.567388,L12,bus,1,False,False,kenitra
+10865875840,12-13 Kasbat Mehdia,,34.269639,-6.641101,L12;L13,bus,2,False,False,kenitra
+10866044774,12 PH Addoha,,34.258096,-6.645332,L12,bus,1,False,False,kenitra
+10866044776,12 Mosquée al Anwar,,34.261807,-6.642044,L12,bus,1,False,False,kenitra
+10874158659,12,,34.266422,-6.641267,L12,bus,1,False,False,kenitra
+11030475759,02-05-30,,34.256133,-6.593319,L02,bus,1,False,False,kenitra
+11030475760,02-05-30,,34.256379,-6.59302,L02,bus,1,False,False,kenitra
+11030483078,02-05-30 El Harrati,,34.257902,-6.58865,L02,bus,1,False,False,kenitra
+11067747281,03-10 ONEE Doha,,34.249741,-6.642055,L10,bus,1,False,False,kenitra
+11067747282,03-10 ONEE Doha,,34.249978,-6.642712,L10,bus,1,False,False,kenitra
+11076561171,11 Residences Addoha,,34.254635,-6.645952,L11,bus,1,False,False,kenitra
+11523023929,03-10 Mosquee Doha,,34.256209,-6.648675,L10,bus,1,False,False,kenitra
+11523287581,03-11-12 - Stades de Proximite Alliance,,34.251539,-6.652218,L11;L12,bus,2,True,False,kenitra
+11523349389,11 - Sidi El Boukhari,,34.253693,-6.601902,L02;L11;L14,bus,3,False,False,kenitra
+11523349390,11 Sidi El Boukhari,,34.254219,-6.602812,L11,bus,1,False,False,kenitra
+11524576387,11-12 PH La Sante,,34.257327,-6.615505,L11;L12,bus,2,False,False,kenitra
+11524576388,11-12 PH La Sante,,34.257056,-6.615932,L11;L12,bus,2,False,False,kenitra
+11524595763,12 Tiddas,,34.253255,-6.615134,L12,bus,1,False,False,kenitra
+11525108316,12 - Mosquee Arrayane,,34.265278,-6.622337,L04;L12,bus,2,False,False,kenitra
+11525108317,12 - Mosquee Arrayane,,34.265171,-6.622135,L04;L12,bus,2,False,False,kenitra
+11525108318,12-13,,34.269235,-6.619598,L12;L13,bus,2,False,False,kenitra
+11525108319,12-13,,34.269401,-6.619545,L12;L13,bus,2,False,False,kenitra
+11525109952,12 - Quartier Oulad Oujih,,34.262411,-6.624142,L12,bus,1,False,False,kenitra
+11525109953,12 - Quartier Oulad Oujih,,34.262416,-6.62435,L12,bus,1,False,False,kenitra
+11525133910,12 - Quartier Oulad Oujih,,34.258565,-6.626434,L12,bus,1,False,False,kenitra
+11525133911,12 - Quartier Oulad Oujih,,34.258698,-6.626539,L12,bus,1,False,False,kenitra
+11525166421,02-03-12-30-31 El Boukhari,,34.250916,-6.603415,L02;L12,bus,2,False,False,kenitra
+11525215419,02-03-12-30-31 El Boukhari,,34.250603,-6.60335,L02;L12,bus,2,False,False,kenitra
+11525216531,02-03-11-12-14-30-31 Acima,,34.254784,-6.598165,L02;L11;L12;L14,bus,4,True,False,kenitra
+11525222735,12 Tiddas,,34.253341,-6.614822,L12,bus,1,False,False,kenitra
+11525225966,03-10-12-30 Complexe Associatif,,34.24879,-6.613179,L10;L12,bus,2,False,False,kenitra
+11525225967,03-10-12-30 Complexe Associatif,,34.248577,-6.61374,L10;L12,bus,2,False,False,kenitra
+11525225968,03-10-12-30 - Mosquee Mohamed VI,,34.248883,-6.609798,L10;L12,bus,2,False,False,kenitra
+11525234269,03-10-12-30 Mosquee Mohamed VI,,34.249055,-6.60963,L07;L10;L12,bus,3,False,False,kenitra
+11525242698,11-12 BP Oulad Oujih,,34.255755,-6.620588,L11;L12,bus,2,False,False,kenitra
+11525242699,11-12 BP Oulad Oujih,,34.255628,-6.620567,L11;L12,bus,2,False,False,kenitra
+11525253362,11-12 Les Residences Damas,,34.25485,-6.623005,L11;L12;L14;L16,bus,4,False,False,kenitra
+11525253363,11-12 Les Residences Damas,,34.254779,-6.6229,L11;L12;L14;L16,bus,4,False,False,kenitra
+11525308857,09-12-13,,34.272064,-6.628138,L09;L12;L13,bus,3,False,False,kenitra
+11525308858,09-12-13,,34.271943,-6.628164,L09;L12;L13,bus,3,False,False,kenitra
+11525643447,10 Mosquee Doha,,34.256025,-6.648832,L10,bus,1,False,False,kenitra
+11525667833,03 Arret de Bus,,34.238892,-6.637061,,bus,0,False,False,kenitra
+11544760246,11 Assalam,,34.254533,-6.611284,L11,bus,1,False,False,kenitra
+11544760247,11 Assalam,,34.254712,-6.611635,L11,bus,1,False,False,kenitra
+11612173473,08-09 La Base Arienne,,34.275038,-6.611968,L08;L09,bus,2,False,False,kenitra
+11612173474,08-09 La Base Arienne,,34.274945,-6.611837,L08;L09,bus,2,False,False,kenitra
+11612192176,09-10 Bab El Mahmiya,,34.256543,-6.670824,L09;L10,bus,2,False,False,kenitra
+11612192177,09-10 Bab El Mahmiya,,34.256596,-6.671038,L09;L10,bus,2,False,False,kenitra
+11650379060,03 Arret de Bus,,34.238751,-6.637294,,bus,0,False,False,kenitra
+11781261887,Foret Ouled Sbayta,,34.163092,-6.706535,3,bus,1,False,False,kenitra
+11781528762,10-30 Arret de Bus,,34.24557,-6.621387,L10,bus,1,False,False,kenitra
+11781558588,30 Arret de Bus,,34.237758,-6.629063,,bus,0,False,False,kenitra
+11781609638,Blad Dandoune,,34.172511,-6.697739,3,bus,1,False,False,kenitra
+11785154451,Blad Dandoune,,34.172525,-6.697454,3,bus,1,False,False,kenitra
+11785253051,30 Arret de Bus,,34.237831,-6.628668,,bus,0,False,False,kenitra
+11785295090,Garajat,,34.176764,-6.69386,3,bus,1,False,False,kenitra
+11785295093,Garajat,,34.176852,-6.693397,3,bus,1,False,False,kenitra
+11785309204,30,,34.195191,-6.681587,,bus,0,False,False,kenitra
+11826435974,10-30 Arret de Bus,,34.245614,-6.620892,L10,bus,1,False,False,kenitra
+11833800349,09-12-13,,34.272996,-6.622395,L09;L12;L13,bus,3,False,False,kenitra
+11833973886,13 Kasbat Mehdia,,34.266614,-6.644862,L13,bus,1,False,False,kenitra
+11833973887,13 Kasbat Mehdia,,34.266912,-6.644614,L13,bus,1,False,False,kenitra
+11839221743,09-10 Camping Mehdia,,34.25954,-6.668828,L09;L10,bus,2,False,False,kenitra
+11839221744,09-10 Camping Mehdia,,34.259703,-6.668754,L09;L10,bus,2,False,False,kenitra
+11839372967,09-10 Poissonnière de Mehdiya,,34.266616,-6.65281,L09;L10,bus,2,False,False,kenitra
+11839372968,09-10 Poissonnière de Mehdiya,,34.266734,-6.652942,L09;L10,bus,2,False,False,kenitra
+11839395207,09-10 Mehdiya,,34.254461,-6.674722,L09;L10,bus,2,False,False,kenitra
+11839416209,09-10 Port de Mehdiya,,34.269505,-6.648575,L09;L10,bus,2,False,False,kenitra
+11841510873,09-10 Rond Point des Dauphins,,34.270062,-6.641412,L09;L10,bus,2,False,False,kenitra
+11841510874,09-10 Rond Point des Dauphins,,34.270193,-6.64112,L09;L10,bus,2,False,False,kenitra
+11850878517,06-17-32-33-34,,34.245726,-6.589179,L06;L14;L17;L32;L33;L34,bus,6,False,False,kenitra
+11850878518,06-17-32-33-34,,34.245402,-6.588803,L06;L17;L32;L33;L34,bus,5,False,False,kenitra
+11862444055,01-12 Lycee Taha Housaine,,34.251268,-6.594818,L12,bus,1,False,False,kenitra
+11862444521,02-07-12-30 Avenue des FAR,,34.254514,-6.578341,L02;L07;L12,bus,3,False,False,kenitra
+11863124389,01-07-12 Gare de train,,34.251653,-6.585731,L07;L12,bus,2,False,False,kenitra
+11863124390,07-14 PH Rif,,34.248108,-6.59519,L07;L14,bus,2,False,False,kenitra
+11863124391,07 Mosquee M'chich el Alami,,34.248646,-6.599902,L07;L14,bus,2,False,False,kenitra
+11863163536,02-03-07-08-12-16-30 Clinique Kenitra,,34.252448,-6.57391,L02;L03;L07;L08;L12;L16,bus,6,False,False,kenitra
+11863254364,05 Bank al Maghrib,,34.261323,-6.579958,L05,bus,1,False,False,kenitra
+11863254365,05 Bank al Maghrib,,34.260996,-6.58125,L05,bus,1,False,False,kenitra
+11863254366,03-05-15-31 Ecole Balzac,,34.262453,-6.577071,L03;L15,bus,2,False,False,kenitra
+11863254367,03-05-15 Ittihad,,34.263165,-6.572136,L03;L15,bus,2,False,False,kenitra
+11867421661,04-11-17-33  11 ème Arrondissement,,34.258191,-6.560306,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra
+11867475932,02-03-07-08-12-16-30 Clinique Kenitra,,34.252233,-6.574185,L02;L03;L06;L07;L08;L12;L14;L16;L17;L32;L34,bus,11,False,False,kenitra
+11867518381,02-30,,34.257348,-6.583171,L02,bus,1,False,False,kenitra
+11867522610,08-09-13-14-16 Cote de Urgence,,34.270069,-6.597782,L04;L08;L09;L13;L14;L16,bus,6,False,False,kenitra
+11867543778,08-09-13-14-16 Cote de Urgence,,34.269999,-6.596592,L04;L08;L09;L13;L14;L16,bus,6,False,False,kenitra
+11867549051,09-13 Antara,,34.271123,-6.601575,L04;L09;L13;L14;L16,bus,5,False,False,kenitra
+11867549052,09-13 Antara,,34.271138,-6.602219,L09;L13,bus,2,False,False,kenitra
+11867549054,09-13 Quatier el Ismailia,,34.2723,-6.605221,L09;L13,bus,2,False,False,kenitra
+11867549055,09-13 Quatier el Ismailia,,34.272284,-6.605435,L09;L13,bus,2,False,False,kenitra
+11867606674,08 El Haouzia,,34.270097,-6.614286,L08,bus,1,False,False,kenitra
+11867606676,05-14-16,,34.26373,-6.617198,L14;L16,bus,2,False,False,kenitra
+11867606986,01-04-05-09-11-13-15 El Khabbazat,,34.26596,-6.563788,L04;L09;L11;L13;L15,bus,5,False,False,kenitra
+11867606987,01-04-05-09-11-13-15 El Khabbazat,,34.265781,-6.564421,L04;L09;L11;L13;L15,bus,5,False,False,kenitra
+11867617821,01-05-09-13-32-34 Riad,,34.26638,-6.561266,L09;L13,bus,2,False,False,kenitra
+11867617822,01-05-09-13-32-34 Riad,,34.266044,-6.561546,L09;L13,bus,2,False,False,kenitra
+11867637671,01-05-07-08-10-30,,34.256498,-6.561815,L07;L08;L10,bus,3,False,False,kenitra
+11867638578,01-04-05-07-08-10-17-30-32-33-34 Dar Chabab,,34.254618,-6.560155,L04;L07;L08;L10;L17;L32;L33;L34,bus,8,False,False,kenitra
+11869502195,04 Terminus Haddada,,34.270523,-6.627754,L04,bus,1,False,False,kenitra
+11869502196,04 Terminus Haddada,,34.270439,-6.628052,L04,bus,1,False,False,kenitra
+11871945021,03-10,,34.247701,-6.573561,L03;L10,bus,2,False,False,kenitra
+11871945022,03-10,,34.24731,-6.573272,L03;L10,bus,2,False,False,kenitra
+11871957627,02-30,,34.257317,-6.583334,L02,bus,1,False,False,kenitra
+11871976795,08-09-13 Corniche Sebou,,34.266012,-6.589109,L04;L08;L09;L13,bus,4,False,False,kenitra
+11871980822,08 El Haouzia,,34.270041,-6.614591,L08,bus,1,False,False,kenitra
+11872045649,Terminus 09-10-11 Place Mohamed V,,34.256464,-6.563162,L09;L10;L11,bus,3,False,False,kenitra
+11872045650,09-10-11 Place Mohamed V,,34.25642,-6.563018,L09;L10;L11,bus,3,False,False,kenitra
+11872052944,12,,34.25488,-6.569736,L12,bus,1,False,False,kenitra
+11872082940,01-04-05-07-08-10-17-30-32-33-34 Dar Chabab,,34.254937,-6.560178,L04;L07;L08;L10;L17;L32;L33;L34,bus,8,False,False,kenitra
+11872182709,07-08-10-17-30-32-33-34 Arrondissement de Police,,34.252478,-6.561227,L07;L08;L10;L17;L32;L33;L34,bus,7,False,False,kenitra
+11872200434,04-16,,34.250215,-6.553446,L04;L16,bus,2,False,False,kenitra
+11872200435,04-16,,34.250231,-6.553725,L04;L16,bus,2,False,False,kenitra
+11872206841,04-16,,34.251991,-6.550177,L04;L16,bus,2,False,False,kenitra
+11872206842,04-16,,34.252321,-6.549463,L04;L16,bus,2,False,False,kenitra
+11872206843,04-16,,34.251841,-6.546613,L04;L16,bus,2,False,False,kenitra
+11872206844,04-16,,34.251389,-6.546533,L04;L16,bus,2,False,False,kenitra
+11872206845,04-16,,34.248883,-6.544782,L04;L16,bus,2,False,False,kenitra
+11872206846,04-16,,34.24854,-6.544898,L04;L16,bus,2,False,False,kenitra
+11872618675,10 Zone Industrielle Bir Rami,,34.235394,-6.603465,L10,bus,1,False,False,kenitra
+11872618676,10 Zone Industrielle Bir Rami,,34.235146,-6.603686,L10,bus,1,False,False,kenitra
+11872645386,02-07-10 Arrondissement de police,,34.234631,-6.614076,L02;L07;L10,bus,3,False,False,kenitra
+11872650180,02-07-10 Complexe Sportive Birami,,34.234755,-6.609156,L02;L07;L10,bus,3,False,False,kenitra
+11872671017,01 - 9ème Annexe Administrative,,34.233202,-6.539988,,bus,0,False,False,kenitra
+11872671018,01 - 9ème Annexe Administrative,,34.23303,-6.539675,,bus,0,False,False,kenitra
+11872682631,15-16 Quartier al Manzah,,34.252418,-6.525844,L15;L16,bus,2,False,False,kenitra
+11872682632,15-16,,34.25236,-6.522862,L15;L16,bus,2,False,False,kenitra
+11872725773,01-02-05 ISTA al Saknia,,34.247143,-6.553693,L02,bus,1,False,False,kenitra
+11872743398,10 Dina Palace,,34.244993,-6.612729,L10,bus,1,False,False,kenitra
+11872743399,10 Dina Palace,,34.244414,-6.613211,L07;L10,bus,2,False,False,kenitra
+11872776093,01-11,,34.259433,-6.588801,L01;L11,bus,2,False,False,kenitra
+11872776094,01-11,,34.25957,-6.588921,L01;L11,bus,2,False,False,kenitra
+11872815198,06-14-17-32-33-34,,34.248425,-6.581441,L06;L14;L17;L32;L33;L34,bus,6,False,False,kenitra
+11872831177,07-10-31-01,,34.242295,-6.614117,L07;L10,bus,2,False,False,kenitra
+11872831178,07-10-31-01,,34.242195,-6.614016,L07;L10,bus,2,False,False,kenitra
+11872831179,10,,34.239531,-6.616089,L10,bus,1,False,False,kenitra
+11872831180,10,,34.239053,-6.616279,L10,bus,1,False,False,kenitra
+11872834432,14,,34.246272,-6.590458,L06;L14;L17;L32;L33;L34,bus,6,False,False,kenitra
+11872840831,06-14-17-32-33-34 Université Ibn Tofail,,34.245862,-6.583312,L06;L14;L17;L32;L33;L34,bus,6,False,False,kenitra
+11876036652,01-11 Municipalité de Kénitra,,34.2623,-6.58325,L11,bus,1,False,False,kenitra
+11877276665,07 PH Al Azhar,,34.249145,-6.604417,L02;L07,bus,2,False,False,kenitra
+11877276666,07 PH Al Azhar,,34.248928,-6.604512,L02;L07,bus,2,False,False,kenitra
+11879208720,03-10 Cite des jardains,,34.252959,-6.645717,L10,bus,1,False,False,kenitra
+11879242404,30,,34.211167,-6.670071,,bus,0,False,False,kenitra
+11879242405,30,,34.211359,-6.670352,,bus,0,False,False,kenitra
+11879252530,30 Arret  de Bus,,34.21744,-6.665388,,bus,0,False,False,kenitra
+11879619791,09-12-13,,34.270785,-6.63657,L09;L12;L13,bus,3,False,False,kenitra
+11879619792,09-12-13,,34.270638,-6.636702,L09;L12;L13,bus,3,False,False,kenitra
+11880075940,01-07-12 Gare de train,,34.252108,-6.584007,L07;L12,bus,2,False,False,kenitra
+11882066047,03-11-12,,34.256177,-6.649173,L11;L12,bus,2,False,False,kenitra
+11882066048,03-11-12,,34.256055,-6.649555,L11;L12,bus,2,False,False,kenitra
+11883485211,01-09-11-13 Mosquee du Port,,34.26537,-6.578905,L04;L09;L11;L13,bus,4,False,False,kenitra
+11883485212,01-09-11-13 Mosquee du Port,,34.265031,-6.579363,L04;L09;L11;L13;L15;L16,bus,6,False,False,kenitra
+11883488702,04-11-15-32-34 El Mizane,,34.270598,-6.559792,L04;L11;L15,bus,3,False,False,kenitra
+11883488703,04-11-15-32-34 El Mizane,,34.270883,-6.559312,L04;L11;L15;L17;L32;L33;L34,bus,7,False,False,kenitra
+11883492321,08-09-13-16 Ecole Afghani,,34.264536,-6.582483,L04;L08;L09;L13;L16,bus,5,False,False,kenitra
+11883492322,08-09-13-16 Ecole Afghani,,34.264492,-6.582167,L04;L08;L09;L13;L16,bus,5,False,False,kenitra
+11885031546,01-09-11-13 Atakadom,,34.267038,-6.573398,L04;L09;L11;L13,bus,4,False,False,kenitra
+11885066628,01-09-11-13 Place Moulay Youssef,,34.264217,-6.570162,L03;L04;L09;L11;L13;L15,bus,6,False,False,kenitra
+11887296579,11 Cimetière Oulad Oujih,,34.251773,-6.629028,L11,bus,1,False,False,kenitra
+11887296580,11 Cimetière Oulad Oujih,,34.251325,-6.629603,L11,bus,1,False,False,kenitra
+11887296581,11 ISTA Oulad Oujih,,34.250416,-6.625906,L11,bus,1,False,False,kenitra
+11887296582,11 ISTA Oulad Oujih,,34.250698,-6.625877,L11,bus,1,False,False,kenitra
+11887296583,11 Residence Addoha,,34.250431,-6.639408,L11,bus,1,False,False,kenitra
+11887296584,11 Residence Addoha,,34.252351,-6.642093,L11,bus,1,False,False,kenitra
+11887296585,11 Residence Addoha,,34.252066,-6.64197,L11,bus,1,False,False,kenitra
+11887296586,11 Residence Addoha,,34.250701,-6.638874,L11,bus,1,False,False,kenitra
+11887297176,01-09-11-13 Atakadom,,34.266893,-6.574043,L04;L09;L11;L13,bus,4,False,False,kenitra
+11891507935,05-14-16 Damas,,34.255261,-6.623291,L14;L16,bus,2,False,False,kenitra
+11891507936,05-14-16 Damas,,34.25515,-6.623163,L14;L16,bus,2,False,False,kenitra
+11892335782,07 Mosquee M'chich el Alami,,34.248417,-6.600026,L07,bus,1,False,False,kenitra
+11892353912,07-14 PH Rif,,34.247881,-6.595556,L07;L14,bus,2,False,False,kenitra
+11892362244,02-07-12-30,,34.254951,-6.576748,L02;L07;L12,bus,3,False,False,kenitra
+11892362246,02-07-12-30,,34.255173,-6.576614,L02;L07;L12,bus,3,False,False,kenitra
+11892385792,02-06-16 Al Montazah,,34.248936,-6.568352,L02;L06;L16;L17;L32;L33;L34,bus,7,False,False,kenitra
+11892385794,02-06-16 Al Montazah,,34.249049,-6.56798,L02;L06;L16;L17;L32;L33;L34,bus,7,False,False,kenitra
+11892387784,02-06-16,,34.248807,-6.561538,L02;L06;L16,bus,3,False,False,kenitra
+11892387785,02-06-16,,34.248951,-6.563396,L02;L06;L16,bus,3,False,False,kenitra
+11899034160,04 Arret de Bus,,34.266218,-6.602776,L04,bus,1,False,False,kenitra
+11899034161,14-16,,34.268308,-6.602095,L04;L14;L16,bus,3,False,False,kenitra
+11902039833,04 Arret de Bus,,34.260045,-6.606286,,bus,0,False,False,kenitra
+11902039834,04 Arret de Bus,,34.260335,-6.605895,L04,bus,1,False,False,kenitra
+11902040093,16,,34.262249,-6.586726,L16,bus,1,False,False,kenitra
+11902040094,16,,34.262041,-6.586877,L16,bus,1,False,False,kenitra
+11902078099,04 Arret de Bus,,34.263391,-6.604218,L04,bus,1,False,False,kenitra
+11902078100,04 Arret de Bus,,34.263169,-6.604103,L04,bus,1,False,False,kenitra
+11907911916,Terminus 05-14-16 Hay Ouled Oujih,,34.253005,-6.620439,L14;L16,bus,2,False,False,kenitra
+11915825630,31,,34.208909,-6.639411,,bus,0,False,False,kenitra
+11915825631,31,,34.208773,-6.639363,,bus,0,False,False,kenitra
+11915864466,31 Arret de Bus,,34.215005,-6.634085,,bus,0,False,False,kenitra
+11915864467,31 Arret de Bus,,34.215061,-6.633837,,bus,0,False,False,kenitra
+11915864468,Arrêt 11915864468,,34.217087,-6.631982,L02,bus,1,False,False,kenitra
+11916133967,31,,34.183797,-6.675611,,bus,0,False,False,kenitra
+11917759257,02 OFPPT de Logistique,,34.227172,-6.614212,L02,bus,1,False,False,kenitra
+11917759258,02 OFPPT de Logistique,,34.22705,-6.613993,L02,bus,1,False,False,kenitra
+11917759259,02 PH Boustane,,34.223818,-6.616969,L02,bus,1,False,False,kenitra
+11917759260,02 PH Boustane,,34.223732,-6.616707,L02,bus,1,False,False,kenitra
+11918375926,02 Souk Sebt,,34.227661,-6.518883,L02,bus,1,False,False,kenitra
+11918375927,02 Souk Sebt,,34.227745,-6.518516,L02,bus,1,False,False,kenitra
+11918394771,02 Lamgadid,,34.224429,-6.51273,L02,bus,1,False,False,kenitra
+11918394772,02 Lamgadid,,34.22437,-6.5129,L02,bus,1,False,False,kenitra
+11918394773,02 Ain Ariss,,34.223127,-6.510486,L02,bus,1,False,False,kenitra
+11918394774,02 Ain Ariss,,34.223066,-6.510563,L02,bus,1,False,False,kenitra
+11918532425,02,,34.231385,-6.612685,L02,bus,1,False,False,kenitra
+11918532426,02,,34.231748,-6.613549,L02,bus,1,False,False,kenitra
+11918738027,Arrêt 11918738027,,34.232174,-6.621361,,bus,0,False,False,kenitra
+11918738028,Arrêt 11918738028,,34.2323,-6.621395,,bus,0,False,False,kenitra
+11918747559,Arrêt 11918747559,,34.188245,-6.682256,,bus,0,False,False,kenitra
+11918795566,Arrêt 11918795566,,34.18617,-6.679829,,bus,0,False,False,kenitra
+11920711107,14-16,,34.268526,-6.601857,L04;L14;L16,bus,3,False,False,kenitra
+11920810355,08,,34.275081,-6.607324,L08,bus,1,False,False,kenitra
+11920810356,08,,34.274832,-6.607252,L08,bus,1,False,False,kenitra
+11920828301,05-14-16 Groupe Scolaire al Qimma,,34.257982,-6.6215,L14;L16,bus,2,False,False,kenitra
+11920828571,08 Quartier Taibia,,34.272598,-6.599411,L08,bus,1,False,False,kenitra
+11920831438,08,,34.276066,-6.595873,L08,bus,1,False,False,kenitra
+11920831439,08,,34.276473,-6.595773,L08,bus,1,False,False,kenitra
+11920857321,12,,34.255537,-6.627243,L12,bus,1,False,False,kenitra
+11920868417,05-14-16,,34.26203,-6.619078,L14;L16,bus,2,False,False,kenitra
+11920868418,05-14-16,,34.261769,-6.619424,L14;L16,bus,2,False,False,kenitra
+11920884405,05 Mosqueé Badr,,34.255736,-6.603054,,bus,0,True,True,kenitra
+11920884406,05 Mosqueé Badr,,34.25601,-6.602925,,bus,0,False,False,kenitra
+11920890343,05,,34.258102,-6.599231,,bus,0,False,False,kenitra
+11920913148,05-13-14-16 PH la Capitale du Gharb,,34.265939,-6.615631,L04;L14;L16,bus,3,False,False,kenitra
+11920913149,05-13-14-16 PH la Capitale du Gharb,,34.266085,-6.615223,L04;L14;L16,bus,3,False,False,kenitra
+11920913150,05,,34.260233,-6.612026,,bus,0,False,False,kenitra
+11920913151,05,,34.259964,-6.612104,,bus,0,False,False,kenitra
+11920922451,05 Residence Manal,,34.256095,-6.609667,,bus,0,False,False,kenitra
+11920922452,05 Residence Manal,,34.256161,-6.609477,,bus,0,False,False,kenitra
+11922727144,04 Arret de Bus,,34.266148,-6.602669,L04,bus,1,False,False,kenitra
+11923564873,01-02-05,,34.245348,-6.551897,L02,bus,1,True,False,kenitra
+11923603377,04,,34.245413,-6.539721,L04,bus,1,False,False,kenitra
+11923603378,04,,34.244992,-6.539979,L04,bus,1,False,False,kenitra
+11923612436,05,,34.243586,-6.542986,L04,bus,1,False,False,kenitra
+11923612437,05,,34.243561,-6.542551,L04,bus,1,False,False,kenitra
+11923613687,05,,34.241723,-6.54636,,bus,0,False,False,kenitra
+11923613688,05,,34.241217,-6.546827,,bus,0,False,False,kenitra
+11923633978,02,,34.240591,-6.549207,L02,bus,1,False,False,kenitra
+11923633979,02,,34.238438,-6.553133,L02,bus,1,False,False,kenitra
+11923664526,01-02-05 ISTA al Saknia,,34.247009,-6.55337,L02,bus,1,True,False,kenitra
+11923683034,04-11-17-33 Lycee Ibn Khaldoun,,34.267366,-6.558778,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra
+11923683035,04-11-17-33,,34.261902,-6.5597,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra
+11923683036,04-11-17-32-33-34,,34.261881,-6.559854,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra
+11923689092,04-11-17-33  11 ème Arrondissement,,34.258017,-6.560461,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra
+11923697034,04-16 PAM 2,,34.249885,-6.540413,L04;L16,bus,2,False,False,kenitra
+11923716224,15-17-32-33-34,,34.274135,-6.556538,L15;L17;L32;L33;L34,bus,5,False,False,kenitra
+11923716225,15-17-32-33-34,,34.274226,-6.556686,L15;L17;L32;L33;L34,bus,5,False,False,kenitra
+11923736734,04-11-17-33 Lycee Ibn Khaldoun,,34.26838,-6.558854,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra
+11925443489,02-03,,34.233159,-6.550877,L02;L03,bus,2,False,False,kenitra
+11925443492,02-03,,34.232892,-6.550497,L02;L03,bus,2,False,False,kenitra
+11925514706,02-03 Salle Couverte al Wafaa,,34.231281,-6.544784,L02;L03,bus,2,False,False,kenitra
+11925514707,02-03 Salle Couverte al Wafaa,,34.231637,-6.54453,L02;L03,bus,2,False,False,kenitra
+11925677568,01,,34.240139,-6.547594,L02;L03,bus,2,False,False,kenitra
+11925702863,01-02-05,,34.24393,-6.550926,L02,bus,1,False,False,kenitra
+11925708373,02-03,,34.230512,-6.54855,L02;L03,bus,2,False,False,kenitra
+11925708374,02-03,,34.230347,-6.54826,L02;L03,bus,2,False,False,kenitra
+11925778369,01,,34.240167,-6.547398,L02;L03,bus,2,False,False,kenitra
+11925793416,01,,34.237493,-6.545008,,bus,0,False,False,kenitra
+11925793417,01,,34.237371,-6.545238,,bus,0,False,False,kenitra
+11925815648,01,,34.231542,-6.534404,L02;L03,bus,2,False,False,kenitra
+11925815649,01,,34.231426,-6.53413,L02;L03,bus,2,False,False,kenitra
+11925815651,02-03,,34.230478,-6.533011,L02;L03,bus,2,False,False,kenitra
+11925815652,02-03,,34.229411,-6.53008,L02;L03,bus,2,False,False,kenitra
+11925815653,02-03,,34.229243,-6.530056,L02;L03,bus,2,False,False,kenitra
+11927032818,15,,34.27909,-6.542596,L15;L17;L32;L33,bus,4,False,False,kenitra
+11927045630,17-32-33,,34.279862,-6.542271,L15;L17;L32;L33,bus,4,False,False,kenitra
+11927059624,15,,34.255224,-6.526485,L15,bus,1,False,False,kenitra
+11927059625,15,,34.260045,-6.527599,L15,bus,1,False,False,kenitra
+11927076381,17-32-33,,34.280221,-6.541678,L17;L32;L33,bus,3,False,False,kenitra
+11927079852,17-32-33,,34.282767,-6.534435,L17;L32;L33,bus,3,False,False,kenitra
+11927088936,17-32-33,,34.281557,-6.537412,L17;L32;L33,bus,3,False,False,kenitra
+11927101847,15,,34.274979,-6.539187,L15,bus,1,False,False,kenitra
+11927103591,15,,34.267512,-6.533215,L15,bus,1,False,False,kenitra
+11927103592,15,,34.268007,-6.533402,L15,bus,1,False,False,kenitra
+11929630605,09-12-13-30-32-34 Bir Anzaren,,34.261176,-6.563217,L07;L09;L12;L13,bus,4,False,False,kenitra
+11935936027,07-08 Quartier Ourida,,34.260016,-6.553935,L07,bus,1,False,False,kenitra
+11935961025,07-08 Quartier Ourida,,34.259902,-6.553769,L07,bus,1,False,False,kenitra
+11935961026,07-08,,34.259873,-6.557834,L07,bus,1,False,False,kenitra
+11935961027,07-08,,34.260418,-6.563042,L07,bus,1,False,False,kenitra
+11935961028,07-08,,34.26054,-6.563105,L07,bus,1,False,False,kenitra
+11939912553,02,,34.238404,-6.551949,L02,bus,1,False,False,kenitra
+11948608659,17-32-33,,34.282617,-6.534301,L17;L32;L33,bus,3,False,False,kenitra
+11948871080,30,,34.202683,-6.67695,,bus,0,False,False,kenitra
+11948876298,Plage des Nation 2,,34.152275,-6.715512,3,bus,1,False,False,kenitra
+11948921173,Plage des Nation 2,,34.152397,-6.715783,3,bus,1,False,False,kenitra
+11961043988,02-07 Zone Industrielle Bir Rami,,34.23837,-6.606595,L02;L07,bus,2,False,False,kenitra
+11961043989,02-07 Zone Industrielle Bir Rami,,34.238216,-6.606395,L02;L07,bus,2,False,False,kenitra
+11962809427,14,,34.258867,-6.594371,L14;L16,bus,2,False,False,kenitra
+11962809428,14,,34.258713,-6.594401,L14;L16,bus,2,False,False,kenitra
+11962809429,16,,34.259199,-6.593031,L14;L16,bus,2,False,False,kenitra
+11963604361,05 Mosquee Al Taqwa,,34.263888,-6.613155,,bus,0,False,False,kenitra
+11963604362,05 Mosquee Al Taqwa,,34.263869,-6.613009,,bus,0,False,False,kenitra
+11969062013,08,,34.276871,-6.599048,L08,bus,1,False,False,kenitra
+11969062014,08,,34.276779,-6.599223,L08,bus,1,False,False,kenitra
+11970792717,03-08-16,,34.260537,-6.577782,L03;L08;L16,bus,3,False,False,kenitra
+11970792718,03-08-16,,34.260457,-6.577892,L03;L08;L16,bus,3,False,False,kenitra
+11970811153,03-08-16,,34.257351,-6.575978,L03;L08;L16,bus,3,False,False,kenitra
+11979050511,02-07-10 Complexe Sportive Birami,,34.235005,-6.608708,L02;L07;L10,bus,3,False,False,kenitra
+11986142791,09,,34.26167,-6.562798,,bus,0,False,False,kenitra
+12032057694,06-14-17-32-33-34,,34.248243,-6.581589,L06;L14;L17;L32;L33;L34,bus,6,False,False,kenitra
+12156277543,Arrêt 12156277543,,34.022771,-6.836098,3,bus,1,False,False,kenitra
+10076848820,Arrêt 10076848820,,34.021216,-6.833106,3,bus,1,False,False,kenitra
+8974356444,Arrêt 8974356444,,34.025084,-6.829509,3,bus,1,False,False,kenitra
+8960247614,Arrêt 8960247614,,34.041527,-6.816497,3,bus,1,False,False,kenitra
+8960247615,Arrêt 8960247615,,34.041495,-6.816685,3,bus,1,False,False,kenitra
+10076042730,Arrêt 10076042730,,34.036405,-6.817469,3,bus,1,False,False,kenitra
+10076042731,Arrêt 10076042731,,34.036431,-6.817582,3,bus,1,False,False,kenitra
+10077787860,Arrêt 10077787860,,34.043999,-6.817636,3,bus,1,False,False,kenitra
+10077787861,Arrêt 10077787861,,34.043945,-6.817791,3,bus,1,False,False,kenitra
+10077787862,Arrêt 10077787862,,34.048395,-6.81542,3,bus,1,False,False,kenitra
+10077787863,Arrêt 10077787863,,34.048454,-6.81567,3,bus,1,False,False,kenitra
+8960300422,Arrêt 8960300422,,34.054366,-6.809622,3,bus,1,False,False,kenitra
+8960300423,Arrêt 8960300423,,34.054322,-6.80939,3,bus,1,False,False,kenitra
+10077787864,Arrêt 10077787864,,34.051144,-6.812811,3,bus,1,False,False,kenitra
+10077787865,Arrêt 10077787865,,34.051221,-6.813036,3,bus,1,False,False,kenitra
+8960300424,Arrêt 8960300424,,34.058871,-6.803997,3,bus,1,False,False,kenitra
+8960300425,Arrêt 8960300425,,34.058698,-6.803942,3,bus,1,False,False,kenitra
+10077787866,Arrêt 10077787866,,34.056215,-6.807359,3,bus,1,False,False,kenitra
+10077787867,Arrêt 10077787867,,34.056066,-6.807248,3,bus,1,False,False,kenitra
+10076042739,Arrêt 10076042739,,34.062285,-6.799719,3,bus,1,False,False,kenitra
+10076042740,Arrêt 10076042740,,34.062264,-6.799515,3,bus,1,False,False,kenitra
+10099056231,Arrêt 10099056231,,34.06465,-6.796503,3,bus,1,False,False,kenitra
+10099056232,Arrêt 10099056232,,34.064659,-6.796769,3,bus,1,False,False,kenitra
+10077787877,Arrêt 10077787877,,34.068283,-6.79188,3,bus,1,False,False,kenitra
+10077787878,Arrêt 10077787878,,34.068547,-6.791903,3,bus,1,False,False,kenitra
+10082304749,Arrêt 10082304749,,34.072301,-6.787179,3,bus,1,False,False,kenitra
+10099078000,Arrêt 10099078000,,34.072275,-6.786954,3,bus,1,False,False,kenitra
+8960300432,Arrêt 8960300432,,34.075816,-6.782736,3,bus,1,False,False,kenitra
+8960300433,Arrêt 8960300433,,34.07576,-6.782635,3,bus,1,False,False,kenitra
+10082304741,Arrêt 10082304741,,34.079951,-6.777908,3,bus,1,False,False,kenitra
+10082766663,Arrêt 10082766663,,34.079947,-6.778078,3,bus,1,False,False,kenitra
+8969479532,Arrêt 8969479532,,34.082639,-6.775354,3,bus,1,False,False,kenitra
+10082304739,Arrêt 10082304739,,34.085649,-6.772437,3,bus,1,False,False,kenitra
+10082304740,Arrêt 10082304740,,34.085706,-6.772236,3,bus,1,False,False,kenitra
+12146587996,Arrêt 12146587996,,34.082721,-6.77504,3,bus,1,False,False,kenitra
+12146587999,Arrêt 12146587999,,34.091074,-6.767331,3,bus,1,False,False,kenitra
+12146588000,Arrêt 12146588000,,34.09122,-6.766916,3,bus,1,False,False,kenitra
+10082304737,Arrêt 10082304737,,34.095238,-6.763423,3,bus,1,False,False,kenitra
+10082304738,Arrêt 10082304738,,34.095529,-6.762849,3,bus,1,False,False,kenitra
+8969479531,Arrêt 8969479531,,34.103246,-6.75727,3,bus,1,False,False,kenitra
+10082304674,Arrêt 10082304674,,34.103299,-6.757006,3,bus,1,False,False,kenitra
+10082304672,Arrêt 10082304672,,34.108984,-6.752083,3,bus,1,False,False,kenitra
+10082304673,Arrêt 10082304673,,34.108621,-6.752122,3,bus,1,False,False,kenitra
+8969479529,Arrêt 8969479529,,34.115704,-6.745296,3,bus,1,False,False,kenitra
+8969479530,Arrêt 8969479530,,34.115663,-6.745095,3,bus,1,False,False,kenitra
+10082304556,Arrêt 10082304556,,34.121116,-6.74081,3,bus,1,False,False,kenitra
+10082304557,Arrêt 10082304557,,34.121029,-6.740676,3,bus,1,False,False,kenitra
+10082260593,Arrêt 10082260593,,34.124364,-6.737905,3,bus,1,False,False,kenitra
+10082260594,Arrêt 10082260594,,34.124467,-6.738053,3,bus,1,False,False,kenitra
+10082260591,Arrêt 10082260591,,34.12615,-6.736421,3,bus,1,False,False,kenitra
+10082260592,Arrêt 10082260592,,34.126168,-6.736653,3,bus,1,False,False,kenitra
+8969479527,Arrêt 8969479527,,34.129501,-6.733934,3,bus,1,False,False,kenitra
+8969479528,Arrêt 8969479528,,34.129465,-6.733702,3,bus,1,False,False,kenitra
+11948939723,Arrêt 11948939723,,34.137957,-6.727201,3,bus,1,False,False,kenitra
+11948939724,Arrêt 11948939724,,34.137899,-6.726973,3,bus,1,False,False,kenitra
+11877412346,Arrêt 11877412346,,34.247291,-6.655355,L11;L12,bus,2,False,False,kenitra
+11908063491,Arrêt 11908063491,,34.247217,-6.655196,L11;L12,bus,2,False,False,kenitra
+12300254573,Arrêt 12300254573,,34.251524,-6.652518,L11;L12,bus,2,False,False,kenitra
+12300254574,Arrêt 12300254574,,34.251579,-6.652284,L11;L12,bus,2,False,False,kenitra
+12300303643,Arrêt 12300303643,,34.250429,-6.63938,L11,bus,1,False,False,kenitra
+12300303644,Arrêt 12300303644,,34.250755,-6.638931,L11,bus,1,False,False,kenitra
+12305699745,Arrêt 12305699745,,34.252316,-6.642152,L11,bus,1,False,False,kenitra
+12305699746,Arrêt 12305699746,,34.252095,-6.641929,L11,bus,1,False,False,kenitra
+12300303645,Arrêt 12300303645,,34.251394,-6.629565,L11,bus,1,False,False,kenitra
+12300303646,Arrêt 12300303646,,34.251768,-6.628964,L11,bus,1,False,False,kenitra
+12300303647,Arrêt 12300303647,,34.250698,-6.62581,L11,bus,1,False,False,kenitra
+12300303648,Arrêt 12300303648,,34.250458,-6.625945,L11,bus,1,False,False,kenitra
+12300297536,Arrêt 12300297536,,34.24867,-6.613755,L10;L12;L30,bus,3,False,False,kenitra
+12300297537,Arrêt 12300297537,,34.248708,-6.613166,L10;L12;L30,bus,3,False,False,kenitra
+12300297538,Arrêt 12300297538,,34.24897,-6.609719,L07;L10;L12;L30,bus,4,False,False,kenitra
+5784914057,Arrêt 5784914057,,34.254648,-6.645901,L11,bus,1,False,False,kenitra
+12300254571,Arrêt 12300254571,,34.256048,-6.649522,L11;L12,bus,2,False,False,kenitra
+12300254572,Arrêt 12300254572,,34.256228,-6.649196,L11;L12,bus,2,False,False,kenitra
+12300317334,Arrêt 12300317334,,34.257879,-6.645744,L12,bus,1,False,False,kenitra
+6847812679,Arrêt 6847812679,,34.264329,-6.654864,L13,bus,1,False,False,kenitra
+12300317333,Arrêt 12300317333,,34.258071,-6.645303,L12,bus,1,False,False,kenitra
+12300317332,Arrêt 12300317332,,34.261824,-6.641966,L12,bus,1,False,False,kenitra
+12300204091,Arrêt 12300204091,,34.269729,-6.641111,L12;L13,bus,2,False,False,kenitra
+12300245697,Arrêt 12300245697,,34.26685,-6.644568,L13,bus,1,False,False,kenitra
+12300245698,Arrêt 12300245698,,34.266699,-6.644908,L13,bus,1,False,False,kenitra
+12300317330,Arrêt 12300317330,,34.26664,-6.641351,L12,bus,1,False,False,kenitra
+12300317331,Arrêt 12300317331,,34.266432,-6.641331,L12,bus,1,False,False,kenitra
+12305699747,Arrêt 12305699747,,34.270147,-6.641113,L09;L10,bus,2,False,False,kenitra
+12305699748,Arrêt 12305699748,,34.270121,-6.641417,L09;L10,bus,2,False,False,kenitra
+6823510094,Arrêt 6823510094,,34.270722,-6.636623,L09;L12;L13,bus,3,False,False,kenitra
+12300272934,Arrêt 12300272934,,34.258642,-6.626497,L12,bus,1,False,False,kenitra
+12300272935,Arrêt 12300272935,,34.255512,-6.627281,L12,bus,1,False,False,kenitra
+11907911917,Arrêt 11907911917,,34.253081,-6.620629,L05;L14;L16,bus,3,False,False,kenitra
+12300272936,Arrêt 12300272936,,34.254826,-6.622947,L11;L12;L14;L16,bus,4,False,False,kenitra
+12300272937,Arrêt 12300272937,,34.255698,-6.620577,L11;L12,bus,2,False,False,kenitra
+12300272933,Arrêt 12300272933,,34.262434,-6.624241,L12,bus,1,False,False,kenitra
+12300287679,Arrêt 12300287679,,34.265239,-6.622244,L04;L12,bus,2,False,False,kenitra
+12300284466,Arrêt 12300284466,,34.257083,-6.615852,L11;L12,bus,2,False,False,kenitra
+12300284467,Arrêt 12300284467,,34.257321,-6.61558,L11;L12,bus,2,False,False,kenitra
+12300284468,Arrêt 12300284468,,34.254933,-6.613885,L11,bus,1,False,False,kenitra
+12300297534,Arrêt 12300297534,,34.253278,-6.615073,L12,bus,1,False,False,kenitra
+12300297535,Arrêt 12300297535,,34.253342,-6.614897,L12,bus,1,False,False,kenitra
+12300284469,Arrêt 12300284469,,34.254645,-6.611648,L11,bus,1,False,False,kenitra
+12300284470,Arrêt 12300284470,,34.254605,-6.611287,L11,bus,1,False,False,kenitra
+12300245699,Arrêt 12300245699,,34.272014,-6.628147,L09;L12;L13,bus,3,False,False,kenitra
+12300283829,Arrêt 12300283829,,34.26933,-6.619568,L12;L13,bus,2,False,False,kenitra
+12300204093,Arrêt 12300204093,,34.272941,-6.622382,L09;L12;L13,bus,3,False,False,kenitra
+12301348909,Arrêt 12301348909,,34.272923,-6.622497,L09;L12;L13,bus,3,False,False,kenitra
+4707342175,Arrêt 4707342175,,34.268335,-6.615103,L08,bus,1,False,False,kenitra
+6830953223,Arrêt 6830953223,,34.25087,-6.603329,L02;L12,bus,2,False,False,kenitra
+12305702627,Arrêt 12305702627,,34.250717,-6.603494,L02;L12,bus,2,False,False,kenitra
+12307135577,Arrêt 12307135577,,34.251336,-6.594753,L12,bus,1,False,False,kenitra
+12307135578,Arrêt 12307135578,,34.251561,-6.585684,L07;L12,bus,2,False,False,kenitra
+12307135579,Arrêt 12307135579,,34.252205,-6.584061,L07;L12,bus,2,False,False,kenitra
+12305702625,Arrêt 12305702625,,34.254301,-6.60272,L11,bus,1,False,False,kenitra
+12305702626,Arrêt 12305702626,,34.253639,-6.602015,L02;L11;L14,bus,3,False,False,kenitra
+6827381225,Arrêt 6827381225,,34.255167,-6.597611,L02;L11;L12;L14,bus,4,False,False,kenitra
+12305680305,Arrêt 12305680305,,34.254843,-6.59821,L02;L11;L12;L14,bus,4,False,False,kenitra
+12307154132,Arrêt 12307154132,,34.256695,-6.594708,L01;L11,bus,2,False,False,kenitra
+12307135580,Arrêt 12307135580,,34.253617,-6.580426,L02;L07;L12,bus,3,False,False,kenitra
+12307154133,Arrêt 12307154133,,34.259526,-6.5889,L01;L11,bus,2,False,False,kenitra
+13903019348,Arrêt 13903019348,,34.259471,-6.588833,L01;L11,bus,2,False,False,kenitra
+12307154135,Arrêt 12307154135,,34.262381,-6.583294,L11,bus,1,False,False,kenitra
+12307154136,Arrêt 12307154136,,34.262431,-6.583169,L11,bus,1,False,False,kenitra
+12307135581,Arrêt 12307135581,,34.254454,-6.578295,L02;L07;L12,bus,3,False,False,kenitra
+12307135582,Arrêt 12307135582,,34.255048,-6.576794,L02;L07;L12,bus,3,False,False,kenitra
+12307135583,Arrêt 12307135583,,34.255133,-6.576578,L02;L07;L12,bus,3,False,False,kenitra
+12307135586,Arrêt 12307135586,,34.254876,-6.569671,L12,bus,1,False,False,kenitra
+12307135587,Arrêt 12307135587,,34.257469,-6.567452,L12,bus,1,False,False,kenitra
+12307154137,Arrêt 12307154137,,34.265116,-6.579407,L04;L09;L11;L13;L15;L16,bus,6,False,False,kenitra
+12307154138,Arrêt 12307154138,,34.265324,-6.578871,L04;L09;L11;L13,bus,4,False,False,kenitra
+11871807582,Arrêt 11871807582,,34.264793,-6.570188,L03;L04,bus,2,False,False,kenitra
+12307171080,Arrêt 12307171080,,34.264793,-6.570178,L03;L04;L09;L11;L13,bus,5,False,False,kenitra
+12307171081,Arrêt 12307171081,,34.264269,-6.57017,L03;L04;L09;L11;L13;L15,bus,6,False,False,kenitra
+11899284714,Arrêt 11899284714,,34.256458,-6.563081,L09;L10;L11,bus,3,False,False,kenitra
+12307199917,Arrêt 12307199917,,34.258205,-6.560365,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra
+12307199918,Arrêt 12307199918,,34.258021,-6.560393,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra
+11871724900,Arrêt 11871724900,,34.261637,-6.563006,L13,bus,1,False,False,kenitra
+11929678607,Arrêt 11929678607,,34.261222,-6.563248,L07;L12,bus,2,False,False,kenitra
+12307135588,Arrêt 12307135588,,34.26157,-6.563062,L09;L12,bus,2,False,False,kenitra
+12307199915,Arrêt 12307199915,,34.264667,-6.559341,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra
+12307199916,Arrêt 12307199916,,34.261908,-6.559768,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra
+12307153613,Arrêt 12307153613,,34.266962,-6.574074,L04;L09;L11;L13,bus,4,False,False,kenitra
+12307153614,Arrêt 12307153614,,34.267005,-6.573391,L04;L09;L11;L13,bus,4,False,False,kenitra
+12307171082,Arrêt 12307171082,,34.265758,-6.564397,L04;L09;L11;L13;L15,bus,5,False,False,kenitra
+12307171083,Arrêt 12307171083,,34.266015,-6.563827,L04;L09;L11;L13;L15,bus,5,False,False,kenitra
+12307176980,Arrêt 12307176980,,34.268652,-6.561366,L04;L11;L15,bus,3,False,False,kenitra
+12307176981,Arrêt 12307176981,,34.270554,-6.559714,L04;L11;L15,bus,3,False,False,kenitra
+12307176982,Arrêt 12307176982,,34.270929,-6.5594,L04;L11;L15;L17;L32;L33;L34,bus,7,False,False,kenitra
+12307176983,Arrêt 12307176983,,34.268377,-6.558733,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra
+12307176984,Arrêt 12307176984,,34.267394,-6.55889,L04;L11;L17;L32;L33;L34,bus,6,False,False,kenitra

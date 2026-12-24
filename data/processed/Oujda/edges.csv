@@ -1,0 +1,1 @@
+from_stop_id,to_stop_id,route_id,line_ref,mode,distance_m,duration_s,city

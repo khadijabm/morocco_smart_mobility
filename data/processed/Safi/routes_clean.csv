@@ -1,0 +1,17 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+14588506,L07,bus,L07 Sidi Boudheb-Kawki,,,Vectalia Safi,9.96,40,#E63946,Safi
+14588507,L07,bus,L07 Kawki-Sidi Boudheb,,,Vectalia Safi,14.17,41,#E63946,Safi
+14588508,L01,bus,L01 Sidi Boudheb-Amouni,,,Vectalia Safi,14.63,42,#E63946,Safi
+14588509,L01,bus,L01 Amouni-Sidi Boudheb,,,Vectalia Safi,10.16,42,#E63946,Safi
+14588580,L09,bus,L09 Aviation-Sidi Boudheb,,,Vectalia Safi,11.97,31,#E63946,Safi
+14588581,L09,bus,L09 Sidi Boudheb-Aviation,,,Vectalia Safi,7.69,30,#E63946,Safi
+14588685,L16,bus,L16 Place Idriss II-Souiria,,,Safi,66.06,11,#E63946,Safi
+14588686,L16,bus,L16 Souiria-Place Idriss II,,,Safi,59.86,11,#E63946,Safi
+14588779,L14,bus,L14 Place Idriss II-Sebt Gzoula,,,Safi,27.76,10,#E63946,Safi
+14588780,L14,bus,L14 Sebt Gzoula-Place Idriss II,,,Safi,26.65,10,#E63946,Safi
+14588883,L02,bus,L02 Kariat Chems-Place Mly Youssef,,,Vectalia Safi,9.1,19,#E63946,Safi
+14588884,L02,bus,L02 Place Mly Youssef-Kariat Chems,,,Vectalia Safi,6.15,19,#E63946,Safi
+14590036,L17,bus,L17 Sidi Abderrahman-Course,,,Vectalia Safi,3.89,12,#E63946,Safi
+14590037,L17,bus,L17 Course-Sidi Abderrahman,,,Vectalia Safi,3.85,13,#E63946,Safi
+14590066,L04,bus,L04 Place Idriss II-Caserne(Sidi Bouzid),,,Vectalia Safi,5.0,3,#E63946,Safi
+14590067,L04,bus,L04 Caserne(Sidi Bouzid)-Place Idriss II,,,Vectalia Safi,5.04,3,#E63946,Safi

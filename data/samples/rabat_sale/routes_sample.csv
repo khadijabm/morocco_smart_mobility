@@ -1,0 +1,5 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+14659790,1,bus,L1:Bab Chellah-Doha,Bab Chellah,Doha Centre,Rabat Urban Core,11.39,24,#E63946,rabat_sale
+13010110,1,bus,L1:Doha-Bab Chellah,Doha Centre,Bab Chellah,Rabat Urban Core,11.91,26,#E63946,rabat_sale
+4486847,T1,tram,L1: Madinat Al Irfane → Hay Karima,Madinat Al Irfane,Hay Karima,Tramway,11.69,21,#1E40AF,rabat_sale
+5293754,T1,tram,L1: Hay Karima → Madinat Al Irfane,Hay Karima,Madinat Al Irfane,Tramway,11.68,21,#1E40AF,rabat_sale

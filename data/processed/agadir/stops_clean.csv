@@ -1,0 +1,567 @@
+city,lat,lon,mode,name,stop_id,stop_name
+agadir,30.4123655,-9.5900425,bus,Arrêt node_1910170506,agadir_bus_node_1910170506,Arrêt node_1910170506
+agadir,30.5444153,-9.7078093,bus,Arrêt node_2020436714,agadir_bus_node_2020436714,Arrêt node_2020436714
+agadir,30.3701576,-9.5393649,bus,Arrêt node_3845738430,agadir_bus_node_3845738430,Arrêt node_3845738430
+agadir,30.3702693,-9.5384751,bus,Arrêt node_3845746512,agadir_bus_node_3845746512,Arrêt node_3845746512
+agadir,30.370847,-9.5324535,bus,Arrêt node_3845746513,agadir_bus_node_3845746513,Arrêt node_3845746513
+agadir,30.3719516,-9.5315038,bus,Arrêt node_3845756586,agadir_bus_node_3845756586,Arrêt node_3845756586
+agadir,30.4061008,-9.5520018,bus,Jamal Dourra,agadir_bus_node_3850272246,Jamal Dourra
+agadir,30.4059458,-9.5523478,bus,Jamal Dourra,agadir_bus_node_3850272247,Jamal Dourra
+agadir,30.3716063,-9.5325107,bus,Arrêt node_3856488983,agadir_bus_node_3856488983,Arrêt node_3856488983
+agadir,30.4117093,-9.5893733,bus,32-33,agadir_bus_node_3861213735,32-33
+agadir,30.4098518,-9.5841841,bus,Onep,agadir_bus_node_3866905287,Onep
+agadir,30.3852917,-9.5221833,bus,Arrêt node_3960171036,agadir_bus_node_3960171036,Arrêt node_3960171036
+agadir,30.3909946,-9.5299436,bus,Arrêt node_3964517840,agadir_bus_node_3964517840,Arrêt node_3964517840
+agadir,30.3902455,-9.5286864,bus,Arrêt node_3964517841,agadir_bus_node_3964517841,Arrêt node_3964517841
+agadir,30.3898199,-9.528112,bus,Arrêt node_3964517842,agadir_bus_node_3964517842,Arrêt node_3964517842
+agadir,30.3895867,-9.5280917,bus,Arrêt node_3964517843,agadir_bus_node_3964517843,Arrêt node_3964517843
+agadir,30.3880592,-9.5258072,bus,Arrêt node_3964517844,agadir_bus_node_3964517844,Arrêt node_3964517844
+agadir,30.3871526,-9.5248914,bus,Arrêt node_3964517845,agadir_bus_node_3964517845,Arrêt node_3964517845
+agadir,30.3857021,-9.5230054,bus,Arrêt node_3964517846,agadir_bus_node_3964517846,Arrêt node_3964517846
+agadir,30.3839352,-9.5206726,bus,Arrêt node_3964517847,agadir_bus_node_3964517847,Arrêt node_3964517847
+agadir,30.3819775,-9.5215518,bus,Arrêt node_3964517848,agadir_bus_node_3964517848,Arrêt node_3964517848
+agadir,30.3817828,-9.5217242,bus,Arrêt node_3964517849,agadir_bus_node_3964517849,Arrêt node_3964517849
+agadir,30.3833844,-9.5693553,bus,Arrêt node_3994149268,agadir_bus_node_3994149268,Arrêt node_3994149268
+agadir,30.4311323,-9.585006,bus,Far - Al Manzah,agadir_bus_node_4205974410,Far - Al Manzah
+agadir,30.4372064,-9.5836904,bus,Taddart Istat,agadir_bus_node_4205974412,Taddart Istat
+agadir,30.4374897,-9.5835415,bus,Taddart Istat,agadir_bus_node_4205974413,Taddart Istat
+agadir,30.4380984,-9.5894866,bus,Hopital Hassan 2,agadir_bus_node_4205974414,Hopital Hassan 2
+agadir,30.4130022,-9.5882591,bus,Avenue Moukaouama La Cossa,agadir_bus_node_4205988589,Avenue Moukaouama La Cossa
+agadir,30.4105313,-9.5923058,bus,Rachad 2M,agadir_bus_node_4207992945,Rachad 2M
+agadir,30.4086913,-9.5891646,bus,Nantaiz,agadir_bus_node_4207992946,Nantaiz
+agadir,30.4093959,-9.589154,bus,Nantaiz,agadir_bus_node_4207992947,Nantaiz
+agadir,30.3670873,-9.5330164,bus,Arrêt node_4207996320,agadir_bus_node_4207996320,Arrêt node_4207996320
+agadir,30.3671035,-9.5328809,bus,Arrêt node_4207996321,agadir_bus_node_4207996321,Arrêt node_4207996321
+agadir,30.3631556,-9.5334233,bus,Arrêt node_4207996322,agadir_bus_node_4207996322,Arrêt node_4207996322
+agadir,30.3631776,-9.5336106,bus,Arrêt node_4207996323,agadir_bus_node_4207996323,Arrêt node_4207996323
+agadir,30.3708256,-9.5355005,bus,Arrêt node_4208005191,agadir_bus_node_4208005191,Arrêt node_4208005191
+agadir,30.3707167,-9.536329,bus,Arrêt node_4208005192,agadir_bus_node_4208005192,Arrêt node_4208005192
+agadir,30.3615596,-9.5294234,bus,Arrêt node_4208016903,agadir_bus_node_4208016903,Arrêt node_4208016903
+agadir,30.4146341,-9.5982202,bus,Theatre De Verdure,agadir_bus_node_4209643296,Theatre De Verdure
+agadir,30.4144848,-9.5984158,bus,Theatre De Verdure,agadir_bus_node_4209643297,Theatre De Verdure
+agadir,30.3948798,-9.5379715,bus,Houda Annexe Omrane,agadir_bus_node_4215685102,Houda Annexe Omrane
+agadir,30.3952453,-9.5382934,bus,Houda Annexe Omrane,agadir_bus_node_4215685103,Houda Annexe Omrane
+agadir,30.3780291,-9.5256199,bus,Arrêt node_4215685104,agadir_bus_node_4215685104,Arrêt node_4215685104
+agadir,30.3839545,-9.5204325,bus,Arrêt node_4215685105,agadir_bus_node_4215685105,Arrêt node_4215685105
+agadir,30.4203001,-9.6045426,bus,Wilaya-Jardin Belvedere,agadir_bus_node_4215789622,Wilaya-Jardin Belvedere
+agadir,30.4201682,-9.6037272,bus,Wilaya-Jardin Belvedere,agadir_bus_node_4215789623,Wilaya-Jardin Belvedere
+agadir,30.4264616,-9.6194073,bus,Arrêt node_4215789624,agadir_bus_node_4215789624,Arrêt node_4215789624
+agadir,30.3740345,-9.5298444,bus,Arrêt node_4226642699,agadir_bus_node_4226642699,Arrêt node_4226642699
+agadir,30.3741977,-9.5294487,bus,Arrêt node_4226642700,agadir_bus_node_4226642700,Arrêt node_4226642700
+agadir,30.3718392,-9.5477666,bus,Arrêt node_4230452127,agadir_bus_node_4230452127,Arrêt node_4230452127
+agadir,30.371646,-9.5435703,bus,Arrêt node_4230460566,agadir_bus_node_4230460566,Arrêt node_4230460566
+agadir,30.414403,-9.5846671,bus,Hay Hassani,agadir_bus_node_4795271921,Hay Hassani
+agadir,30.4174875,-9.6000283,bus,Anezi,agadir_bus_node_5321931874,Anezi
+agadir,30.4179437,-9.600041,bus,Anezi,agadir_bus_node_5555137121,Anezi
+agadir,30.4450505,-9.5575862,bus,Ait El Mouden Trminus,agadir_bus_node_5619383127,Ait El Mouden Trminus
+agadir,30.4076407,-9.5557464,bus,Hassan I - Ext. Dakhla,agadir_bus_node_6174742970,Hassan I - Ext. Dakhla
+agadir,30.4079337,-9.5557045,bus,Hassan I - Ext. Dakhla,agadir_bus_node_6174742971,Hassan I - Ext. Dakhla
+agadir,30.4090043,-9.5579672,bus,Alsa 12 - 22,agadir_bus_node_6174963072,Alsa 12 - 22
+agadir,30.4088979,-9.5581335,bus,Alsa 12 -22,agadir_bus_node_6174963073,Alsa 12 -22
+agadir,30.4138399,-9.5675632,bus,Hassan I - Massira,agadir_bus_node_6180504384,Hassan I - Massira
+agadir,30.4137865,-9.5680445,bus,Hassan I - Massira,agadir_bus_node_6180504585,Hassan I - Massira
+agadir,30.4019439,-9.5844072,bus,Entree Founty,agadir_bus_node_6254815833,Entree Founty
+agadir,30.4014904,-9.583801,bus,Entree Founty,agadir_bus_node_6254815834,Entree Founty
+agadir,30.3952886,-9.5795578,bus,Marjane,agadir_bus_node_6254815835,Marjane
+agadir,30.3947969,-9.5795457,bus,Marjane,agadir_bus_node_6254815836,Marjane
+agadir,30.4114763,-9.591499,bus,Moukaouama Sud Inbiaat,agadir_bus_node_6255334283,Moukaouama Sud Inbiaat
+agadir,30.4114002,-9.5914031,bus,Moukaouama Sud Inbiaat,agadir_bus_node_6255334284,Moukaouama Sud Inbiaat
+agadir,30.4035412,-9.5497812,bus,Salam Fac De Lettres - Assalam,agadir_bus_node_6255423132,Salam Fac De Lettres - Assalam
+agadir,30.4036361,-9.5469931,bus,Salam Fac De Sciences - Assalam,agadir_bus_node_6255423133,Salam Fac De Sciences - Assalam
+agadir,30.3945245,-9.534679,bus,El Houda Banques,agadir_bus_node_6255423136,El Houda Banques
+agadir,30.3948565,-9.5347112,bus,El Houda Banques,agadir_bus_node_6255423137,El Houda Banques
+agadir,30.3972557,-9.544622,bus,Salam Anas Bnou Malek,agadir_bus_node_6255423138,Salam Anas Bnou Malek
+agadir,30.397295,-9.5448205,bus,Salam Anas Bnou Malek,agadir_bus_node_6255423139,Salam Anas Bnou Malek
+agadir,30.401701,-9.5479748,bus,Place Hay Assalam,agadir_bus_node_6255423140,Place Hay Assalam
+agadir,30.4031734,-9.5502882,bus,Entree Hay Assalam,agadir_bus_node_6255423141,Entree Hay Assalam
+agadir,30.4063172,-9.5511425,bus,Complexe Jamal Dorra,agadir_bus_node_6255423142,Complexe Jamal Dorra
+agadir,30.4065509,-9.550665,bus,Complexe Jamal Dorra,agadir_bus_node_6255423143,Complexe Jamal Dorra
+agadir,30.4096691,-9.5487794,bus,11 Janvier Dakhla,agadir_bus_node_6255423144,11 Janvier Dakhla
+agadir,30.4095396,-9.548648,bus,11 Janvier Dakhla,agadir_bus_node_6255423145,11 Janvier Dakhla
+agadir,30.412674,-9.5481652,bus,Mansour Eddahbi Nakhli,agadir_bus_node_6255423146,Mansour Eddahbi Nakhli
+agadir,30.4126208,-9.5477092,bus,Mansour Eddahbi Nakhli,agadir_bus_node_6255423147,Mansour Eddahbi Nakhli
+agadir,30.4130764,-9.5534545,bus,Dakhla Mosquee Abou Baker,agadir_bus_node_6255423148,Dakhla Mosquee Abou Baker
+agadir,30.4129654,-9.553299,bus,Dakhla Mosquee Abou Baker,agadir_bus_node_6255423149,Dakhla Mosquee Abou Baker
+agadir,30.4134627,-9.5555225,bus,Dakhla L'Fath,agadir_bus_node_6255423150,Dakhla L'Fath
+agadir,30.4135853,-9.5554045,bus,Dakhla L'Fath,agadir_bus_node_6255423151,Dakhla L'Fath
+agadir,30.4153202,-9.5577648,bus,Rjaflah - Ghandi El Feddia,agadir_bus_node_6255423152,Rjaflah - Ghandi El Feddia
+agadir,30.4157735,-9.5576173,bus,Rjaflah - Ghandi El Feddia,agadir_bus_node_6255423153,Rjaflah - Ghandi El Feddia
+agadir,30.4186949,-9.5576656,bus,L'Wafa-L'Qods,agadir_bus_node_6255423154,L'Wafa-L'Qods
+agadir,30.4188314,-9.5575288,bus,L'Wafa-L'Qods,agadir_bus_node_6255423155,L'Wafa-L'Qods
+agadir,30.4234249,-9.5577729,bus,Erac - Lwafa,agadir_bus_node_6255423156,Erac - Lwafa
+agadir,30.423367,-9.5574993,bus,Erac - Lwafa,agadir_bus_node_6255423157,Erac - Lwafa
+agadir,30.4201197,-9.5610774,bus,Abderrahim Bouabid Afoulki,agadir_bus_node_6255423158,Abderrahim Bouabid Afoulki
+agadir,30.4202353,-9.5605516,bus,Abderrahim Bouabid Afoulki,agadir_bus_node_6255423159,Abderrahim Bouabid Afoulki
+agadir,30.4216902,-9.5597416,bus,Iman Boukhari - Erac,agadir_bus_node_6255423160,Iman Boukhari - Erac
+agadir,30.4218382,-9.5595941,bus,Iman Boukhari - Erac,agadir_bus_node_6255423161,Iman Boukhari - Erac
+agadir,30.4235937,-9.5634364,bus,Iman Boukhari - Tafoukt,agadir_bus_node_6255423162,Iman Boukhari - Tafoukt
+agadir,30.4242818,-9.5644368,bus,Iman Boukhari - Tafoukt,agadir_bus_node_6255423163,Iman Boukhari - Tafoukt
+agadir,30.4258002,-9.5677507,bus,Erac 20 Aout,agadir_bus_node_6255423164,Erac 20 Aout
+agadir,30.4259806,-9.56774,bus,Erac 20 Aout,agadir_bus_node_6255423165,Erac 20 Aout
+agadir,30.4238319,-9.5720623,bus,Lagouira 2,agadir_bus_node_6255423166,Lagouira 2
+agadir,30.4239106,-9.5720074,bus,Lagouira 2,agadir_bus_node_6255423167,Lagouira 2
+agadir,30.4252335,-9.5747754,bus,Lagouira,agadir_bus_node_6255423168,Lagouira
+agadir,30.4255943,-9.5750704,bus,Lagouira,agadir_bus_node_6255423169,Lagouira
+agadir,30.4262095,-9.576728,bus,Lagouira Farha,agadir_bus_node_6255423170,Lagouira Farha
+agadir,30.4265241,-9.576956,bus,Lagouira Farha,agadir_bus_node_6255423171,Lagouira Farha
+agadir,30.4286657,-9.5772618,bus,Lagouira Najah,agadir_bus_node_6255423172,Lagouira Najah
+agadir,30.4290681,-9.5761621,bus,Lagouira Najah,agadir_bus_node_6255423173,Lagouira Najah
+agadir,30.4299539,-9.5756498,bus,Marin Pecheur,agadir_bus_node_6255423174,Marin Pecheur
+agadir,30.4302893,-9.5760521,bus,Marin Pecheur,agadir_bus_node_6255423175,Marin Pecheur
+agadir,30.4310305,-9.5777741,bus,Les Amicales Mosquee,agadir_bus_node_6255423176,Les Amicales Mosquee
+agadir,30.4311184,-9.577703,bus,Les Amicales Mosquee,agadir_bus_node_6255423177,Les Amicales Mosquee
+agadir,30.4316827,-9.5799091,bus,Les Amicales,agadir_bus_node_6255423178,Les Amicales
+agadir,30.4306524,-9.5804456,bus,Les Amicales,agadir_bus_node_6255423179,Les Amicales
+agadir,30.4285882,-9.5830339,bus,Anouar Souss,agadir_bus_node_6255423180,Anouar Souss
+agadir,30.4282413,-9.5834349,bus,Anouar Souss,agadir_bus_node_6255423181,Anouar Souss
+agadir,30.425625,-9.5863525,bus,Ennahda Mosquee,agadir_bus_node_6255423182,Ennahda Mosquee
+agadir,30.4254503,-9.586388,bus,Ennahda Mosquee,agadir_bus_node_6255423183,Ennahda Mosquee
+agadir,30.4240551,-9.5909612,bus,Talborjt Artisanat,agadir_bus_node_6255423184,Talborjt Artisanat
+agadir,30.4241233,-9.5911127,bus,Talborjt Artisanat,agadir_bus_node_6255423585,Talborjt Artisanat
+agadir,30.4211328,-9.5943072,bus,Av. 29 Fev. Centre De Sante,agadir_bus_node_6255423586,Av. 29 Fev. Centre De Sante
+agadir,30.420521,-9.5947713,bus,Av. 29 Fev. Centre De Sante,agadir_bus_node_6255423587,Av. 29 Fev. Centre De Sante
+agadir,30.4188637,-9.601576,bus,Place Amal Oddissey,agadir_bus_node_6255423588,Place Amal Oddissey
+agadir,30.4190303,-9.6014164,bus,Place Amal Oddissey,agadir_bus_node_6255423589,Place Amal Oddissey
+agadir,30.4196848,-9.5992948,bus,Place Amal,agadir_bus_node_6255423590,Place Amal
+agadir,30.4198306,-9.5994651,bus,Place Amal,agadir_bus_node_6255423591,Place Amal
+agadir,30.4209252,-9.5973328,bus,La Poste Principale,agadir_bus_node_6255423592,La Poste Principale
+agadir,30.4207864,-9.5974012,bus,La Poste Principale,agadir_bus_node_6255423593,La Poste Principale
+agadir,30.4208286,-9.6016787,bus,Wilaya - Vallee Des Oiseaux,agadir_bus_node_6255423595,Wilaya - Vallee Des Oiseaux
+agadir,30.4312629,-9.5850885,bus,Far - Al Manzah,agadir_bus_node_6264756300,Far - Al Manzah
+agadir,30.4282749,-9.5911744,bus,Rentree Charaf,agadir_bus_node_6264756301,Rentree Charaf
+agadir,30.4284067,-9.5914909,bus,Rentree Charaf,agadir_bus_node_6264756302,Rentree Charaf
+agadir,30.4260939,-9.591668,bus,Aswak Salam,agadir_bus_node_6264756303,Aswak Salam
+agadir,30.4261725,-9.5914775,bus,Aswak Salam,agadir_bus_node_6264756304,Aswak Salam
+agadir,30.4232537,-9.5869687,bus,Annexe Municipal,agadir_bus_node_6264756305,Annexe Municipal
+agadir,30.4234202,-9.5867863,bus,Annexe Municipal,agadir_bus_node_6264756306,Annexe Municipal
+agadir,30.4219099,-9.5842329,bus,Avenue Saadi Consulat De France,agadir_bus_node_6264756307,Avenue Saadi Consulat De France
+agadir,30.4223817,-9.5846674,bus,Avenue Saadi Consulat De France,agadir_bus_node_6264756308,Avenue Saadi Consulat De France
+agadir,30.4203949,-9.5869768,bus,20 Novembre Istat - Centre De Diagnostic,agadir_bus_node_6264756309,20 Novembre Istat - Centre De Diagnostic
+agadir,30.4203949,-9.5864216,bus,20 Novembre Istat - Centre De Diagnostic,agadir_bus_node_6264756310,20 Novembre Istat - Centre De Diagnostic
+agadir,30.417676,-9.5901981,bus,Av Marrakech Hotel De Police,agadir_bus_node_6264756311,Av Marrakech Hotel De Police
+agadir,30.4167762,-9.5898467,bus,Avenue Marrakech Hôtel de Police,agadir_bus_node_6264756312,Avenue Marrakech Hôtel de Police
+agadir,30.4146725,-9.5883125,bus,Avenue Marrakech Église,agadir_bus_node_6264756313,Avenue Marrakech Église
+agadir,30.4137814,-9.5879531,bus,Avenue Marrakech Église,agadir_bus_node_6264756314,Avenue Marrakech Église
+agadir,30.4122721,-9.590418,bus,Moukaouama Cinéma Salam,agadir_bus_node_6264756315,Moukaouama Cinéma Salam
+agadir,30.4380909,-9.5491013,bus,Entree Ait El Mouden,agadir_bus_node_6265297734,Entree Ait El Mouden
+agadir,30.43322,-9.5525198,bus,Mondial Paramedical,agadir_bus_node_6265297735,Mondial Paramedical
+agadir,30.4300493,-9.5557854,bus,Lotissement Afoulki,agadir_bus_node_6265297736,Lotissement Afoulki
+agadir,30.4132291,-9.587937,bus,Avenue Moukaouama La Cossa,agadir_bus_node_6265297737,Avenue Moukaouama La Cossa
+agadir,30.414876,-9.5839942,bus,Hay Hassani,agadir_bus_node_6265297738,Hay Hassani
+agadir,30.4159262,-9.5813817,bus,Moukawama Qi,agadir_bus_node_6265297739,Moukawama Qi
+agadir,30.4160603,-9.5807111,bus,Moukawama Qi,agadir_bus_node_6265297740,Moukawama Qi
+agadir,30.4137611,-9.578265,bus,Souk El Had Entree 6,agadir_bus_node_6265297741,Souk El Had Entree 6
+agadir,30.4144782,-9.5784313,bus,Souk El Had Entree 6,agadir_bus_node_6265297742,Souk El Had Entree 6
+agadir,30.4149663,-9.5736381,bus,Laazib Moulay Rachid,agadir_bus_node_6265297743,Laazib Moulay Rachid
+agadir,30.4151097,-9.5737535,bus,Laazib Moulay Rachid,agadir_bus_node_6265297744,Laazib Moulay Rachid
+agadir,30.4154081,-9.5680296,bus,Marche Des Poissons,agadir_bus_node_6265297745,Marche Des Poissons
+agadir,30.4155607,-9.5681477,bus,Marche Des Poissons,agadir_bus_node_6265297746,Marche Des Poissons
+agadir,30.4167358,-9.5660019,bus,Gare Routiere,agadir_bus_node_6265297747,Gare Routiere
+agadir,30.4169069,-9.5661575,bus,Gare Routiere,agadir_bus_node_6265297748,Gare Routiere
+agadir,30.4182161,-9.5637059,bus,Zerktouni -Erac - Afoulki,agadir_bus_node_6265297749,Zerktouni -Erac - Afoulki
+agadir,30.4183549,-9.5639205,bus,Zerktouni -Erac - Afoulki,agadir_bus_node_6265297750,Zerktouni -Erac - Afoulki
+agadir,30.4276758,-9.5561904,bus,Entree Hay Mohammadi,agadir_bus_node_6265297751,Entree Hay Mohammadi
+agadir,30.427588,-9.5565444,bus,Entree Hay Mohammadi,agadir_bus_node_6265297752,Entree Hay Mohammadi
+agadir,30.4300626,-9.5561045,bus,Lotissement Afoulki,agadir_bus_node_6265297753,Lotissement Afoulki
+agadir,30.4319313,-9.556295,bus,Cafe Kenya,agadir_bus_node_6265297754,Cafe Kenya
+agadir,30.4318827,-9.5565766,bus,Cafe Kenya,agadir_bus_node_6265297755,Cafe Kenya
+agadir,30.4325742,-9.5550209,bus,4Eme Arrondissement,agadir_bus_node_6265297756,4Eme Arrondissement
+agadir,30.4328032,-9.5545864,bus,4Eme Arrondissement,agadir_bus_node_6265297757,4Eme Arrondissement
+agadir,30.4333582,-9.552556,bus,Mondial Paramedical,agadir_bus_node_6265297758,Mondial Paramedical
+agadir,30.4379788,-9.549222,bus,Entree Ait El Mouden,agadir_bus_node_6265297759,Entree Ait El Mouden
+agadir,30.4406196,-9.5528296,bus,Reservoir Onep - Les Piemonts,agadir_bus_node_6265297760,Reservoir Onep - Les Piemonts
+agadir,30.4402288,-9.5526472,bus,Reservoir Onep - Les Piemonts,agadir_bus_node_6265297761,Reservoir Onep - Les Piemonts
+agadir,30.4442571,-9.5574617,bus,Ait El Mouden Trminus,agadir_bus_node_6265297764,Ait El Mouden Trminus
+agadir,30.3963464,-9.5476556,bus,Ibn Zouhr Imm,agadir_bus_node_6265662561,Ibn Zouhr Imm
+agadir,30.3973227,-9.5484012,bus,Ibn Zouhr Imm,agadir_bus_node_6265662562,Ibn Zouhr Imm
+agadir,30.3986923,-9.5505524,bus,Jet Sakane,agadir_bus_node_6265662563,Jet Sakane
+agadir,30.400011,-9.5524299,bus,Jet Sakane,agadir_bus_node_6265662564,Jet Sakane
+agadir,30.4005662,-9.5541143,bus,Farah 1,agadir_bus_node_6265662565,Farah 1
+agadir,30.40083,-9.5540017,bus,Farah 1,agadir_bus_node_6265662566,Farah 1
+agadir,30.3994558,-9.5560455,bus,Imm Farah,agadir_bus_node_6265662567,Imm Farah
+agadir,30.3993494,-9.5557988,bus,Imm Farah,agadir_bus_node_6265662568,Imm Farah
+agadir,30.3980214,-9.5610452,bus,Wifaq 2,agadir_bus_node_6265662569,Wifaq 2
+agadir,30.3980677,-9.5611739,bus,Wifaq 2,agadir_bus_node_6265662570,Wifaq 2
+agadir,30.3947085,-9.558599,bus,Wifaq 1,agadir_bus_node_6265662571,Wifaq 1
+agadir,30.3948473,-9.5585668,bus,Wifaq 1,agadir_bus_node_6265662572,Wifaq 1
+agadir,30.3922375,-9.5588726,bus,Douar Amzil,agadir_bus_node_6265662573,Douar Amzil
+agadir,30.3922838,-9.559004,bus,Douar Amzil,agadir_bus_node_6265662574,Douar Amzil
+agadir,30.3904144,-9.5620886,bus,Av Laayoune,agadir_bus_node_6265662575,Av Laayoune
+agadir,30.3905879,-9.5620456,bus,Av Laayoune,agadir_bus_node_6265662576,Av Laayoune
+agadir,30.3912022,-9.5685178,bus,Bensergao Centre,agadir_bus_node_6265662577,Bensergao Centre
+agadir,30.3914185,-9.5685124,bus,Bensergao Centre,agadir_bus_node_6265662578,Bensergao Centre
+agadir,30.3924272,-9.571766,bus,Wifaq Terminus,agadir_bus_node_6265662579,Wifaq Terminus
+agadir,30.3925985,-9.5716506,bus,Wifaq Terminus,agadir_bus_node_6265662580,Wifaq Terminus
+agadir,30.4033873,-9.5405341,bus,Lhouda Zone Villa,agadir_bus_node_6265662581,Lhouda Zone Villa
+agadir,30.402986,-9.5403251,bus,Lhouda Zone Villa,agadir_bus_node_6265662582,Lhouda Zone Villa
+agadir,30.3974245,-9.5416072,bus,Lhouda-Tanalt,agadir_bus_node_6265662583,Lhouda-Tanalt
+agadir,30.3974662,-9.5419532,bus,Lhouda-Tanalt,agadir_bus_node_6265662584,Lhouda-Tanalt
+agadir,30.3943316,-9.5346654,bus,El Houda Banques,agadir_bus_node_6265662885,El Houda Banques
+agadir,30.4040845,-9.5442354,bus,Fac De Sciences 2,agadir_bus_node_6265662892,Fac De Sciences 2
+agadir,30.404372,-9.5442488,bus,Fac De Sciences 2,agadir_bus_node_6265662893,Fac De Sciences 2
+agadir,30.4040137,-9.5465248,bus,Fac De Sciences,agadir_bus_node_6265662894,Fac De Sciences
+agadir,30.4043229,-9.5465368,bus,Fac De Sciences,agadir_bus_node_6265662895,Fac De Sciences
+agadir,30.40392,-9.5495871,bus,Fac De Lettres,agadir_bus_node_6265662896,Fac De Lettres
+agadir,30.4042492,-9.5493468,bus,Fac De Lettres,agadir_bus_node_6265662897,Fac De Lettres
+agadir,30.4210749,-9.6003717,bus,Hassan 2 - Vallee Des Oiseaux,agadir_bus_node_6265662898,Hassan 2 - Vallee Des Oiseaux
+agadir,30.4227402,-9.6007472,bus,Mosquée Loubnan,agadir_bus_node_6265662899,Mosquée Loubnan
+agadir,30.4236885,-9.6000069,bus,Mosquee Loubnan,agadir_bus_node_6265662900,Mosquee Loubnan
+agadir,30.4239846,-9.5970619,bus,Olahao,agadir_bus_node_6265662901,Olahao
+agadir,30.4231057,-9.5954418,bus,Talborjt Les Arcades,agadir_bus_node_6265662902,Talborjt Les Arcades
+agadir,30.4226524,-9.5941436,bus,Talborjt Les Arcades,agadir_bus_node_6265662903,Talborjt Les Arcades
+agadir,30.4100138,-9.5760924,bus,Sidi Youssef - Mosquée,agadir_bus_node_6265662904,Sidi Youssef - Mosquée
+agadir,30.4102035,-9.5763981,bus,Sidi Youssef - Mosquée,agadir_bus_node_6265662905,Sidi Youssef - Mosquée
+agadir,30.4100693,-9.5741022,bus,Av. Omar Benjelloun - Riad Salam,agadir_bus_node_6265662906,Av. Omar Benjelloun - Riad Salam
+agadir,30.4101942,-9.5741665,bus,Av. Omar Benjelloun - Riad Salam,agadir_bus_node_6265662907,Av. Omar Benjelloun - Riad Salam
+agadir,30.410757,-9.5711855,bus,Massira Toumbouktou,agadir_bus_node_6265662908,Massira Toumbouktou
+agadir,30.409875,-9.5698053,bus,Massira Toumbouktou,agadir_bus_node_6265662909,Massira Toumbouktou
+agadir,30.407733,-9.5660877,bus,Ecole Massira,agadir_bus_node_6265662910,Ecole Massira
+agadir,30.407918,-9.5659456,bus,Ecole Massira,agadir_bus_node_6265662911,Ecole Massira
+agadir,30.4057667,-9.5628288,bus,3Eme Arrondissement Urbain,agadir_bus_node_6265662912,3Eme Arrondissement Urbain
+agadir,30.4060073,-9.5627698,bus,3Eme Arrondissement Urbain,agadir_bus_node_6265662913,3Eme Arrondissement Urbain
+agadir,30.4037749,-9.5539078,bus,Barreau Est - Ouest Encg,agadir_bus_node_6265662914,Barreau Est - Ouest Encg
+agadir,30.4040502,-9.5540687,bus,Barreau Est - Ouest Encg,agadir_bus_node_6265662915,Barreau Est - Ouest Encg
+agadir,30.4046748,-9.537093,bus,Aswak Assalam - Dakhla Aswak,agadir_bus_node_6265662916,Aswak Assalam - Dakhla Aswak
+agadir,30.4043509,-9.5358914,bus,Aswak Assalam - Dakhla Aswak,agadir_bus_node_6265662917,Aswak Assalam - Dakhla Aswak
+agadir,30.4190626,-9.5951521,bus,Av Mly Abdellah Conservatoire,agadir_bus_node_6265901079,Av Mly Abdellah Conservatoire
+agadir,30.4191436,-9.5949832,bus,Av Mly Abdellah Conservatoire,agadir_bus_node_6265901080,Av Mly Abdellah Conservatoire
+agadir,30.4155191,-9.591558,bus,Rue de Fès - Boutchakate,agadir_bus_node_6265901081,Rue de Fès - Boutchakate
+agadir,30.4164906,-9.5919442,bus,Rue de Fès - Boutchakate,agadir_bus_node_6265901082,Rue de Fès - Boutchakate
+agadir,30.412866,-9.589895,bus,Rue de Fès - Cinéma Salam,agadir_bus_node_6265901083,Rue de Fès - Cinéma Salam
+agadir,30.4133193,-9.5899835,bus,Rue de Fès - Cinéma Salam,agadir_bus_node_6265901084,Rue de Fès - Cinéma Salam
+agadir,30.417388,-9.5732975,bus,Med Ikbal Caserne,agadir_bus_node_6265902485,Med Ikbal Caserne
+agadir,30.4187111,-9.5728254,bus,Med Ikbal Caserne,agadir_bus_node_6265902486,Med Ikbal Caserne
+agadir,30.4202284,-9.5709962,bus,Av. Hansali - Iman Boukhari,agadir_bus_node_6265902487,Av. Hansali - Iman Boukhari
+agadir,30.420004,-9.5709291,bus,Av. Hansali - Iman Boukhari,agadir_bus_node_6265902488,Av. Hansali - Iman Boukhari
+agadir,30.421031,-9.5673537,bus,Av. Hansali Pharmacie Khiam,agadir_bus_node_6265902489,Av. Hansali Pharmacie Khiam
+agadir,30.4212923,-9.5674101,bus,Av. Hansali Pharmacie Khiam,agadir_bus_node_6265902490,Av. Hansali Pharmacie Khiam
+agadir,30.4120871,-9.5535739,bus,Dakhla Mosquee Abou Baker,agadir_bus_node_6265902491,Dakhla Mosquee Abou Baker
+agadir,30.4121356,-9.5534551,bus,Dakhla Mosquee Abou Baker,agadir_bus_node_6265902492,Dakhla Mosquee Abou Baker
+agadir,30.4095558,-9.5596075,bus,Hassan I - L'Ghazali,agadir_bus_node_6265902565,Hassan I - L'Ghazali
+agadir,30.4098704,-9.559527,bus,Hassan I - L'Ghazali,agadir_bus_node_6265902566,Hassan I - L'Ghazali
+agadir,30.4113092,-9.5631427,bus,Hassan I - Cnops,agadir_bus_node_6265902567,Hassan I - Cnops
+agadir,30.4115498,-9.5629013,bus,Hassan I - Cnops,agadir_bus_node_6265902568,Hassan I - Cnops
+agadir,30.4267461,-9.5570996,bus,Entree Hay Mohammedie,agadir_bus_node_6265902569,Entree Hay Mohammedie
+agadir,30.4268826,-9.5570219,bus,Entree Hay Mohammedie,agadir_bus_node_6265902570,Entree Hay Mohammedie
+agadir,30.4289988,-9.5617372,bus,Hay Mohammedie-Zaouia,agadir_bus_node_6265902571,Hay Mohammedie-Zaouia
+agadir,30.429119,-9.5616245,bus,Hay Mohammedie-Zaouia,agadir_bus_node_6265902572,Hay Mohammedie-Zaouia
+agadir,30.4300765,-9.5639205,bus,Hay Mohammedie-Addoha,agadir_bus_node_6265902573,Hay Mohammedie-Addoha
+agadir,30.4303031,-9.5639527,bus,Hay Mohammedie-Addoha,agadir_bus_node_6265902574,Hay Mohammedie-Addoha
+agadir,30.4333096,-9.570626,bus,Hay Mohammedie-Fal Oumlil,agadir_bus_node_6265902575,Hay Mohammedie-Fal Oumlil
+agadir,30.4334669,-9.5702505,bus,Hay Mohammedie-Fal Oumlil,agadir_bus_node_6265902576,Hay Mohammedie-Fal Oumlil
+agadir,30.4333605,-9.5752555,bus,Les Amicales Rn1 - Afriquia,agadir_bus_node_6265902577,Les Amicales Rn1 - Afriquia
+agadir,30.4336935,-9.5750248,bus,Les Amicales Rn1 - Afriquia,agadir_bus_node_6265902578,Les Amicales Rn1 - Afriquia
+agadir,30.4094286,-9.5848686,bus,Onep,agadir_bus_node_6266262220,Onep
+agadir,30.411182,-9.5792306,bus,Souk Lhad Porte 2,agadir_bus_node_6266262221,Souk Lhad Porte 2
+agadir,30.4111496,-9.5801103,bus,Souk Lhad Porte 2,agadir_bus_node_6266262222,Souk Lhad Porte 2
+agadir,30.4124473,-9.5762962,bus,Souk Lhad - Amsernat,agadir_bus_node_6266262223,Souk Lhad - Amsernat
+agadir,30.4125179,-9.5752971,bus,Souk Lhad - Amsernat,agadir_bus_node_6266262224,Souk Lhad - Amsernat
+agadir,30.4146031,-9.5793217,bus,Souk Lhad Terminus,agadir_bus_node_6266366212,Souk Lhad Terminus
+agadir,30.4147373,-9.5792949,bus,Souk Lhad Terminus,agadir_bus_node_6266366213,Souk Lhad Terminus
+agadir,30.4118782,-9.5894122,bus,Place Salam,agadir_bus_node_6266653732,Place Salam
+agadir,30.4180684,-9.6038266,bus,Arrêt du train touristique,agadir_bus_node_6853908286,Arrêt du train touristique
+agadir,30.4158782,-9.5792427,bus,Arrêt node_9260363818,agadir_bus_node_9260363818,Arrêt node_9260363818
+agadir,30.423903,-9.5641036,bus,Arrêt node_9260376917,agadir_bus_node_9260376917,Arrêt node_9260376917
+agadir,30.4113797,-9.5916332,bus,Arrêt node_11243363537,agadir_bus_node_11243363537,Arrêt node_11243363537
+agadir,30.406081,-9.552136,bus,Place Al Wid,agadir_bus_node_12475750058,Place Al Wid
+agadir,30.4059996,-9.5522081,bus,Place Al Wid,agadir_bus_node_12475750059,Place Al Wid
+agadir,30.4212633,-9.6005151,bus,Place Al Amal,agadir_bus_node_12475914224,Place Al Amal
+agadir,30.4212345,-9.6005417,bus,Place Al Amal,agadir_bus_node_12475914225,Place Al Amal
+agadir,30.4175768,-9.5966208,bus,Rue de la foire,agadir_bus_node_12475914230,Rue de la foire
+agadir,30.4175522,-9.5966561,bus,Rue de la foire,agadir_bus_node_12475914231,Rue de la foire
+agadir,30.4144758,-9.5936877,bus,Al Inbiâat,agadir_bus_node_12475918754,Al Inbiâat
+agadir,30.4144454,-9.5937265,bus,Al  Inbiâat,agadir_bus_node_12475918755,Al  Inbiâat
+agadir,30.4119588,-9.5912944,bus,La Résistance,agadir_bus_node_12475918756,La Résistance
+agadir,30.4119426,-9.5913359,bus,La Résistance,agadir_bus_node_12475918757,La Résistance
+agadir,30.4099062,-9.5893628,bus,Abattoirs,agadir_bus_node_12475918758,Abattoirs
+agadir,30.4098781,-9.5894001,bus,Abattoirs,agadir_bus_node_12475918759,Abattoirs
+agadir,30.4082534,-9.5871295,bus,Al Kamra,agadir_bus_node_12475918760,Al Kamra
+agadir,30.4082321,-9.5870997,bus,Al Kamra,agadir_bus_node_12475918761,Al Kamra
+agadir,30.4100791,-9.5830632,bus,Hay El Hassani,agadir_bus_node_12475932644,Hay El Hassani
+agadir,30.4101139,-9.5830726,bus,Hay El Hassani,agadir_bus_node_12475932645,Hay El Hassani
+agadir,30.4116176,-9.5774583,bus,Souk El Had,agadir_bus_node_12475932646,Souk El Had
+agadir,30.4116233,-9.5774836,bus,Souk El Had,agadir_bus_node_12475932647,Souk El Had
+agadir,30.4143341,-9.5702061,bus,Al Massira,agadir_bus_node_12475932648,Al Massira
+agadir,30.4143115,-9.570187,bus,Al Massira,agadir_bus_node_12475932649,Al Massira
+agadir,30.4119417,-9.5639188,bus,Al Fadia,agadir_bus_node_12475932650,Al Fadia
+agadir,30.4118516,-9.5639703,bus,Al Fadia,agadir_bus_node_12475932651,Al Fadia
+agadir,30.4100751,-9.5602015,bus,Hassan I,agadir_bus_node_12475932652,Hassan I
+agadir,30.4099869,-9.5602321,bus,Hassan I,agadir_bus_node_12475932653,Hassan I
+agadir,30.4078404,-9.555657,bus,Dakhla,agadir_bus_node_12475932654,Dakhla
+agadir,30.4077357,-9.5556791,bus,Dakhla,agadir_bus_node_12475932655,Dakhla
+agadir,30.4129612,-9.5744462,bus,Amsirnat,agadir_bus_node_12476014685,Amsirnat
+agadir,30.4129246,-9.5744271,bus,Amsirnat,agadir_bus_node_12476014686,Amsirnat
+agadir,30.4036714,-9.5497341,bus,Salam,agadir_bus_node_12476014687,Salam
+agadir,30.403647,-9.5497049,bus,Salam,agadir_bus_node_12476014688,Salam
+agadir,30.4038163,-9.5442546,bus,Facultés,agadir_bus_node_12476014689,Facultés
+agadir,30.4038002,-9.5442322,bus,Facultés,agadir_bus_node_12476014690,Facultés
+agadir,30.4034087,-9.54039,bus,Al Houda,agadir_bus_node_12476014691,Al Houda
+agadir,30.4034125,-9.5404224,bus,Al Houda,agadir_bus_node_12476014692,Al Houda
+agadir,30.3993931,-9.5413032,bus,L'avenue,agadir_bus_node_12476030860,L'avenue
+agadir,30.399393,-9.5413509,bus,L'avenue,agadir_bus_node_12476030861,L'avenue
+agadir,30.3956568,-9.5416348,bus,Ajdir,agadir_bus_node_12476030862,Ajdir
+agadir,30.3956429,-9.541621,bus,Ajdir,agadir_bus_node_12476030863,Ajdir
+agadir,30.3950278,-9.537933,bus,Place Argan,agadir_bus_node_12476030864,Place Argan
+agadir,30.3950121,-9.5379178,bus,Place Argan,agadir_bus_node_12476030865,Place Argan
+agadir,30.4199198,-9.602514,bus,Airport Shuttle Bus (50 MAD),agadir_bus_node_13990533513,Airport Shuttle Bus (50 MAD)
+agadir,30.3962623,-9.596075,bus,Hôtel IBEROSTAR,agadir_bus_node_14372607901,Hôtel IBEROSTAR
+agadir,30.4281592,-9.635337,bus,Arrêt node_6254844185,agadir_bus_node_6254844185,Arrêt node_6254844185
+agadir,30.4258567,-9.6154925,bus,Arrêt node_5321933653,agadir_bus_node_5321933653,Arrêt node_5321933653
+agadir,30.3657914,-9.5444527,bus,Arrêt node_6254844194,agadir_bus_node_6254844194,Arrêt node_6254844194
+agadir,30.3860675,-9.5728254,bus,Arrêt node_6254815838,agadir_bus_node_6254815838,Arrêt node_6254815838
+agadir,30.3830514,-9.5696095,bus,Arrêt node_6254815839,agadir_bus_node_6254815839,Arrêt node_6254815839
+agadir,30.3709886,-9.5504129,bus,Arrêt node_6254844192,agadir_bus_node_6254844192,Arrêt node_6254844192
+agadir,30.423648,-9.6103616,bus,Arrêt node_6254844189,agadir_bus_node_6254844189,Arrêt node_6254844189
+agadir,30.4221523,-9.6069351,bus,Arrêt node_5321934117,agadir_bus_node_5321934117,Arrêt node_5321934117
+agadir,30.3746333,-9.5561005,bus,Arrêt node_6254815841,agadir_bus_node_6254815841,Arrêt node_6254815841
+agadir,30.3628501,-9.5349171,bus,Arrêt node_6254844196,agadir_bus_node_6254844196,Arrêt node_6254844196
+agadir,30.3615187,-9.5288573,bus,Arrêt node_6254815831,agadir_bus_node_6254815831,Arrêt node_6254815831
+agadir,30.3520439,-9.5375034,bus,Arrêt node_6265662890,agadir_bus_node_6265662890,Arrêt node_6265662890
+agadir,30.353023,-9.5350814,bus,Arrêt node_6265662889,agadir_bus_node_6265662889,Arrêt node_6265662889
+agadir,30.3717881,-9.5487674,bus,Arrêt node_6254815843,agadir_bus_node_6254815843,Arrêt node_6254815843
+agadir,30.3817748,-9.5187306,bus,Arrêt node_6266262225,agadir_bus_node_6266262225,Arrêt node_6266262225
+agadir,30.3789286,-9.5150292,bus,Arrêt node_6266262227,agadir_bus_node_6266262227,Arrêt node_6266262227
+agadir,30.3794053,-9.5134199,bus,Arrêt node_6266262229,agadir_bus_node_6266262229,Arrêt node_6266262229
+agadir,30.3787667,-9.5103192,bus,Arrêt node_6266262231,agadir_bus_node_6266262231,Arrêt node_6266262231
+agadir,30.3787389,-9.5059097,bus,Arrêt node_6266262233,agadir_bus_node_6266262233,Arrêt node_6266262233
+agadir,30.3785515,-9.5032436,bus,Arrêt node_6265662525,agadir_bus_node_6265662525,Arrêt node_6265662525
+agadir,30.3783502,-9.5008886,bus,Arrêt node_6265662523,agadir_bus_node_6265662523,Arrêt node_6265662523
+agadir,30.3770543,-9.4974876,bus,Arrêt node_6265662522,agadir_bus_node_6265662522,Arrêt node_6265662522
+agadir,30.3760524,-9.4954115,bus,Arrêt node_6265662519,agadir_bus_node_6265662519,Arrêt node_6265662519
+agadir,30.3750018,-9.4914928,bus,Arrêt node_6265662517,agadir_bus_node_6265662517,Arrêt node_6265662517
+agadir,30.3778272,-9.5049012,bus,Arrêt node_6265662527,agadir_bus_node_6265662527,Arrêt node_6265662527
+agadir,30.3735509,-9.5050728,bus,Arrêt node_6265902563,agadir_bus_node_6265902563,Arrêt node_6265902563
+agadir,30.3706166,-9.5029619,bus,Arrêt node_6265902562,agadir_bus_node_6265902562,Arrêt node_6265902562
+agadir,30.3577445,-9.4879872,bus,Arrêt node_6265902561,agadir_bus_node_6265902561,Arrêt node_6265902561
+agadir,30.3534072,-9.4882768,bus,Arrêt node_6265902559,agadir_bus_node_6265902559,Arrêt node_6265902559
+agadir,30.350514,-9.4973803,bus,Arrêt node_6265902558,agadir_bus_node_6265902558,Arrêt node_6265902558
+agadir,30.3492536,-9.5009623,bus,Arrêt node_6265902556,agadir_bus_node_6265902556,Arrêt node_6265902556
+agadir,30.3973667,-9.5321283,bus,Arrêt node_6255423135,agadir_bus_node_6255423135,Arrêt node_6255423135
+agadir,30.4570847,-9.6330214,bus,Arrêt node_5622078521,agadir_bus_node_5622078521,Arrêt node_5622078521
+agadir,30.4601558,-9.635337,bus,Arrêt node_6265662559,agadir_bus_node_6265662559,Arrêt node_6265662559
+agadir,30.4629302,-9.6374425,bus,Arrêt node_6265662557,agadir_bus_node_6265662557,Arrêt node_6265662557
+agadir,30.4646318,-9.6387219,bus,Arrêt node_6265662556,agadir_bus_node_6265662556,Arrêt node_6265662556
+agadir,30.4650341,-9.6422142,bus,Arrêt node_6265662554,agadir_bus_node_6265662554,Arrêt node_6265662554
+agadir,30.4638596,-9.6441829,bus,Arrêt node_6265662552,agadir_bus_node_6265662552,Arrêt node_6265662552
+agadir,30.4606321,-9.6445906,bus,Arrêt node_6265662550,agadir_bus_node_6265662550,Arrêt node_6265662550
+agadir,30.4566415,-9.644537,bus,Arrêt node_6265662547,agadir_bus_node_6265662547,Arrêt node_6265662547
+agadir,30.4553976,-9.6443492,bus,Arrêt node_6265662545,agadir_bus_node_6265662545,Arrêt node_6265662545
+agadir,30.4474204,-9.6540535,bus,Arrêt node_6265662544,agadir_bus_node_6265662544,Arrêt node_6265662544
+agadir,30.4455428,-9.6515054,bus,Arrêt node_6265662542,agadir_bus_node_6265662542,Arrêt node_6265662542
+agadir,30.4412648,-9.6473158,bus,Arrêt node_6265662541,agadir_bus_node_6265662541,Arrêt node_6265662541
+agadir,30.4361125,-9.6431852,bus,Arrêt node_6265297724,agadir_bus_node_6265297724,Arrêt node_6265297724
+agadir,30.4335964,-9.6393871,bus,Arrêt node_6265662540,agadir_bus_node_6265662540,Arrêt node_6265662540
+agadir,30.4290913,-9.6341729,bus,Arrêt node_6265297721,agadir_bus_node_6265297721,Arrêt node_6265297721
+agadir,30.4499177,-9.6577442,bus,Arrêt node_6265297731,agadir_bus_node_6265297731,Arrêt node_6265297731
+agadir,30.4597298,-9.662187,bus,Arrêt node_5321934337,agadir_bus_node_5321934337,Arrêt node_5321934337
+agadir,30.4453347,-9.6550727,bus,Arrêt node_6265297729,agadir_bus_node_6265297729,Arrêt node_6265297729
+agadir,30.4563086,-9.6602011,bus,Arrêt node_6265297732,agadir_bus_node_6265297732,Arrêt node_6265297732
+agadir,30.3797061,-9.478991,bus,Arrêt node_6265662937,agadir_bus_node_6265662937,Arrêt node_6265662937
+agadir,30.3959138,-9.5058051,bus,Arrêt node_6265662925,agadir_bus_node_6265662925,Arrêt node_6265662925
+agadir,30.3792433,-9.4805575,bus,Arrêt node_6265662935,agadir_bus_node_6265662935,Arrêt node_6265662935
+agadir,30.3842321,-9.4845539,bus,Arrêt node_6265662931,agadir_bus_node_6265662931,Arrêt node_6265662931
+agadir,30.3919414,-9.5006096,bus,Arrêt node_6265662929,agadir_bus_node_6265662929,Arrêt node_6265662929
+agadir,30.3937553,-9.5029807,bus,Arrêt node_6265662927,agadir_bus_node_6265662927,Arrêt node_6265662927
+agadir,30.3814832,-9.4831324,bus,Arrêt node_6265662933,agadir_bus_node_6265662933,Arrêt node_6265662933
+agadir,30.3937622,-9.5089003,bus,Arrêt node_6265662922,agadir_bus_node_6265662922,Arrêt node_6265662922
+agadir,30.3914694,-9.5110461,bus,Arrêt node_6265662921,agadir_bus_node_6265662921,Arrêt node_6265662921
+agadir,30.3978549,-9.5238269,bus,Arrêt node_6265662919,agadir_bus_node_6265662919,Arrêt node_6265662919
+agadir,30.3801967,-9.4726181,bus,Arrêt node_6265662940,agadir_bus_node_6265662940,Arrêt node_6265662940
+agadir,30.3808076,-9.4698983,bus,Arrêt node_6265662942,agadir_bus_node_6265662942,Arrêt node_6265662942
+agadir,30.3797432,-9.4745868,bus,Arrêt node_6265662938,agadir_bus_node_6265662938,Arrêt node_6265662938
+agadir,30.3813675,-9.4674441,bus,Arrêt node_6265662944,agadir_bus_node_6265662944,Arrêt node_6265662944
+agadir,30.3526249,-9.5450431,bus,Arrêt node_6265662510,agadir_bus_node_6265662510,Arrêt node_6265662510
+agadir,30.351824,-9.5546964,bus,Arrêt node_6265662516,agadir_bus_node_6265662516,Arrêt node_6265662516
+agadir,30.3521238,-9.5376979,bus,Arrêt node_6265662499,agadir_bus_node_6265662499,Arrêt node_6265662499
+agadir,30.3629241,-9.5465184,bus,Arrêt node_6265662505,agadir_bus_node_6265662505,Arrêt node_6265662505
+agadir,30.3873039,-9.5735349,bus,Arrêt node_6254815837,agadir_bus_node_6254815837,Arrêt node_6254815837
+agadir,30.352192,-9.5479855,bus,Arrêt node_6265662512,agadir_bus_node_6265662512,Arrêt node_6265662512
+agadir,30.3520624,-9.5412129,bus,Arrêt node_6265662508,agadir_bus_node_6265662508,Arrêt node_6265662508
+agadir,30.3570641,-9.5498926,bus,Arrêt node_6265662502,agadir_bus_node_6265662502,Arrêt node_6265662502
+agadir,30.3521365,-9.5517352,bus,Arrêt node_6265662513,agadir_bus_node_6265662513,Arrêt node_6265662513
+agadir,30.3725576,-9.5526981,bus,Arrêt node_6254815842,agadir_bus_node_6254815842,Arrêt node_6254815842
+agadir,30.3554625,-9.5521241,bus,Arrêt node_6265662500,agadir_bus_node_6265662500,Arrêt node_6265662500
+agadir,30.3758739,-9.5573571,bus,Arrêt node_6254815840,agadir_bus_node_6254815840,Arrêt node_6254815840
+agadir,30.4007127,-9.518672,bus,Arrêt node_4794989024,agadir_bus_node_4794989024,Arrêt node_4794989024
+agadir,30.4048367,-9.5297438,bus,Arrêt node_6265902494,agadir_bus_node_6265902494,Arrêt node_6265902494
+agadir,30.3993401,-9.5148307,bus,Arrêt node_6265902501,agadir_bus_node_6265902501,Arrêt node_6265902501
+agadir,30.4041844,-9.5231777,bus,Arrêt node_6265902496,agadir_bus_node_6265902496,Arrêt node_6265902496
+agadir,30.3966889,-9.5133662,bus,Arrêt node_6265902502,agadir_bus_node_6265902502,Arrêt node_6265902502
+agadir,30.4029722,-9.5215148,bus,Arrêt node_6265902498,agadir_bus_node_6265902498,Arrêt node_6265902498
+agadir,30.4454734,-9.656961,bus,Arrêt node_6266366211,agadir_bus_node_6266366211,Arrêt node_6266366211
+agadir,30.4497327,-9.6576691,bus,Arrêt node_6266366208,agadir_bus_node_6266366208,Arrêt node_6266366208
+agadir,30.4266842,-9.6191123,bus,Arrêt node_6254844187,agadir_bus_node_6254844187,Arrêt node_6254844187
+agadir,30.5132715,-9.6560866,bus,Arrêt node_6266366227,agadir_bus_node_6266366227,Arrêt node_6266366227
+agadir,30.4898884,-9.6710372,bus,Arrêt node_6266366216,agadir_bus_node_6266366216,Arrêt node_6266366216
+agadir,30.4506857,-9.656157,bus,Arrêt node_5321921629,agadir_bus_node_5321921629,Arrêt node_5321921629
+agadir,30.4368803,-9.6432495,bus,Arrêt node_6265297725,agadir_bus_node_6265297725,Arrêt node_6265297725
+agadir,30.4598986,-9.6620449,bus,Arrêt node_5321933916,agadir_bus_node_5321933916,Arrêt node_5321933916
+agadir,30.4456954,-9.6512103,bus,Arrêt node_6265297727,agadir_bus_node_6265297727,Arrêt node_6265297727
+agadir,30.4454503,-9.6553007,bus,Arrêt node_6265297728,agadir_bus_node_6265297728,Arrêt node_6265297728
+agadir,30.4475499,-9.6538818,bus,Arrêt node_6265662543,agadir_bus_node_6265662543,Arrêt node_6265662543
+agadir,30.4237232,-9.6099003,bus,Arrêt node_6254844190,agadir_bus_node_6254844190,Arrêt node_6254844190
+agadir,30.4576403,-9.6607026,bus,Arrêt node_6265297733,agadir_bus_node_6265297733,Arrêt node_6265297733
+agadir,30.5066948,-9.6573901,bus,Arrêt node_6266366224,agadir_bus_node_6266366224,Arrêt node_6266366224
+agadir,30.498745,-9.66611,bus,Arrêt node_6266366220,agadir_bus_node_6266366220,Arrêt node_6266366220
+agadir,30.4413481,-9.6468973,bus,Arrêt node_6265297726,agadir_bus_node_6265297726,Arrêt node_6265297726
+agadir,30.5182004,-9.6545058,bus,Arrêt node_6266366229,agadir_bus_node_6266366229,Arrêt node_6266366229
+agadir,30.4261945,-9.6156496,bus,Arrêt node_6254844188,agadir_bus_node_6254844188,Arrêt node_6254844188
+agadir,30.5017124,-9.6613276,bus,Arrêt node_6266366222,agadir_bus_node_6266366222,Arrêt node_6266366222
+agadir,30.4338739,-9.6393442,bus,Arrêt node_6265297723,agadir_bus_node_6265297723,Arrêt node_6265297723
+agadir,30.4482713,-9.6586025,bus,Arrêt node_6265297730,agadir_bus_node_6265297730,Arrêt node_6265297730
+agadir,30.4291745,-9.6337545,bus,Arrêt node_6265297722,agadir_bus_node_6265297722,Arrêt node_6265297722
+agadir,30.4796072,-9.6674913,bus,Arrêt node_6266366214,agadir_bus_node_6266366214,Arrêt node_6266366214
+agadir,30.497393,-9.6715549,bus,Arrêt node_6266366218,agadir_bus_node_6266366218,Arrêt node_6266366218
+agadir,30.4229235,-9.6080133,bus,Arrêt node_6254844191,agadir_bus_node_6254844191,Arrêt node_6254844191
+agadir,30.4295446,-9.6315524,bus,Arrêt node_6266653733,agadir_bus_node_6266653733,Arrêt node_6266653733
+agadir,30.4992488,-9.6719062,bus,Arrêt node_6266653736,agadir_bus_node_6266653736,Arrêt node_6266653736
+agadir,30.5053811,-9.6722442,bus,Arrêt node_6266653738,agadir_bus_node_6266653738,Arrêt node_6266653738
+agadir,30.5065747,-9.6782577,bus,Arrêt node_6266653739,agadir_bus_node_6266653739,Arrêt node_6266653739
+agadir,30.51106,-9.6810874,bus,Arrêt node_6266653742,agadir_bus_node_6266653742,Arrêt node_6266653742
+agadir,30.5146879,-9.6832922,bus,Arrêt node_6266653744,agadir_bus_node_6266653744,Arrêt node_6266653744
+agadir,30.5238588,-9.6872699,bus,Arrêt node_6266653746,agadir_bus_node_6266653746,Arrêt node_6266653746
+agadir,30.5386472,-9.6957243,bus,Arrêt node_6266653748,agadir_bus_node_6266653748,Arrêt node_6266653748
+agadir,30.523573,-9.6875119,bus,Arrêt node_5320916906,agadir_bus_node_5320916906,Arrêt node_5320916906
+agadir,30.4991436,-9.6719813,bus,Arrêt node_5323574014,agadir_bus_node_5323574014,Arrêt node_5323574014
+agadir,30.5235499,-9.687313,bus,Arrêt node_5323518202,agadir_bus_node_5323518202,Arrêt node_5323518202
+agadir,30.6488734,-9.8847824,bus,Arrêt node_6266867977,agadir_bus_node_6266867977,Arrêt node_6266867977
+agadir,30.6321401,-9.8816335,bus,Arrêt node_6266867971,agadir_bus_node_6266867971,Arrêt node_6266867971
+agadir,30.6349811,-9.8822343,bus,Arrêt node_6266867973,agadir_bus_node_6266867973,Arrêt node_6266867973
+agadir,30.6371874,-9.8832429,bus,Arrêt node_6266867975,agadir_bus_node_6266867975,Arrêt node_6266867975
+agadir,30.7076697,-9.8606479,bus,Arrêt node_6266867983,agadir_bus_node_6266867983,Arrêt node_6266867983
+agadir,30.7051306,-9.8514935,bus,Arrêt node_6266868285,agadir_bus_node_6266868285,Arrêt node_6266868285
+agadir,30.7021256,-9.840011,bus,Arrêt node_6266868288,agadir_bus_node_6266868288,Arrêt node_6266868288
+agadir,30.5921332,-9.761433,bus,Arrêt node_6266867956,agadir_bus_node_6266867956,Arrêt node_6266867956
+agadir,30.6792126,-9.8776639,bus,Arrêt node_6266867982,agadir_bus_node_6266867982,Arrêt node_6266867982
+agadir,30.6058193,-9.7780868,bus,Arrêt node_6266867962,agadir_bus_node_6266867962,Arrêt node_6266867962
+agadir,30.6297052,-9.8326457,bus,Arrêt node_6266867966,agadir_bus_node_6266867966,Arrêt node_6266867966
+agadir,30.5466561,-9.7235388,bus,Arrêt node_6266867949,agadir_bus_node_6266867949,Arrêt node_6266867949
+agadir,30.6270648,-9.8493826,bus,Arrêt node_6266867967,agadir_bus_node_6266867967,Arrêt node_6266867967
+agadir,30.5984478,-9.7742674,bus,Arrêt node_6266867959,agadir_bus_node_6266867959,Arrêt node_6266867959
+agadir,30.6956033,-9.8259938,bus,Arrêt node_6266868290,agadir_bus_node_6266868290,Arrêt node_6266868290
+agadir,30.5853541,-9.7569269,bus,Arrêt node_6266867954,agadir_bus_node_6266867954,Arrêt node_6266867954
+agadir,30.5716605,-9.7451547,bus,Arrêt node_6266867951,agadir_bus_node_6266867951,Arrêt node_6266867951
+agadir,30.6666997,-9.883554,bus,Arrêt node_6266867979,agadir_bus_node_6266867979,Arrêt node_6266867979
+agadir,30.6232934,-9.8148465,bus,Arrêt node_6266867964,agadir_bus_node_6266867964,Arrêt node_6266867964
+agadir,30.5946914,-9.7675216,bus,Arrêt node_6266867957,agadir_bus_node_6266867957,Arrêt node_6266867957
+agadir,30.6260539,-9.8746035,bus,Arrêt node_6266867970,agadir_bus_node_6266867970,Arrêt node_6266867970
+agadir,30.3795025,-9.4788516,bus,Arrêt node_6265662936,agadir_bus_node_6265662936,Arrêt node_6265662936
+agadir,30.3958074,-9.505915,bus,Arrêt node_6265662924,agadir_bus_node_6265662924,Arrêt node_6265662924
+agadir,30.3790582,-9.480536,bus,Arrêt node_6265662934,agadir_bus_node_6265662934,Arrêt node_6265662934
+agadir,30.3914972,-9.5003092,bus,Arrêt node_6265662928,agadir_bus_node_6265662928,Arrêt node_6265662928
+agadir,30.3841858,-9.4847632,bus,Arrêt node_6265662930,agadir_bus_node_6265662930,Arrêt node_6265662930
+agadir,30.3934591,-9.5029163,bus,Arrêt node_6265662926,agadir_bus_node_6265662926,Arrêt node_6265662926
+agadir,30.3813999,-9.4834113,bus,Arrêt node_6265662932,agadir_bus_node_6265662932,Arrêt node_6265662932
+agadir,30.3939357,-9.5083532,bus,Arrêt node_6265662923,agadir_bus_node_6265662923,Arrêt node_6265662923
+agadir,30.3915227,-9.5106381,bus,Arrêt node_6265662920,agadir_bus_node_6265662920,Arrêt node_6265662920
+agadir,30.397568,-9.5242238,bus,Arrêt node_6265662918,agadir_bus_node_6265662918,Arrêt node_6265662918
+agadir,30.3800625,-9.4725537,bus,Arrêt node_6265662939,agadir_bus_node_6265662939,Arrêt node_6265662939
+agadir,30.3806548,-9.4698662,bus,Arrêt node_6265662941,agadir_bus_node_6265662941,Arrêt node_6265662941
+agadir,30.3567933,-9.5334318,bus,Arrêt node_6265662887,agadir_bus_node_6265662887,Arrêt node_6265662887
+agadir,30.3538678,-9.5352021,bus,Arrêt node_6265662888,agadir_bus_node_6265662888,Arrêt node_6265662888
+agadir,30.3777578,-9.5261121,bus,Arrêt node_6265662886,agadir_bus_node_6265662886,Arrêt node_6265662886
+agadir,30.462839,-9.637802,bus,Arrêt node_5619381421,agadir_bus_node_5619381421,Arrêt node_5619381421
+agadir,30.4601697,-9.6443653,bus,Arrêt node_6265662549,agadir_bus_node_6265662549,Arrêt node_6265662549
+agadir,30.4635637,-9.643904,bus,Arrêt node_6265662551,agadir_bus_node_6265662551,Arrêt node_6265662551
+agadir,30.4643544,-9.6389043,bus,Arrêt node_6265662555,agadir_bus_node_6265662555,Arrêt node_6265662555
+agadir,30.4597674,-9.6355194,bus,Arrêt node_6265662558,agadir_bus_node_6265662558,Arrêt node_6265662558
+agadir,30.4568912,-9.6333414,bus,Arrêt node_6265662560,agadir_bus_node_6265662560,Arrêt node_6265662560
+agadir,30.4556982,-9.64414,bus,Arrêt node_6265662546,agadir_bus_node_6265662546,Arrêt node_6265662546
+agadir,30.4572796,-9.6442848,bus,Arrêt node_6265662548,agadir_bus_node_6265662548,Arrêt node_6265662548
+agadir,30.4647474,-9.6418548,bus,Arrêt node_6265662553,agadir_bus_node_6265662553,Arrêt node_6265662553
+agadir,30.3525276,-9.5452684,bus,Arrêt node_6265662509,agadir_bus_node_6265662509,Arrêt node_6265662509
+agadir,30.351706,-9.5546508,bus,Arrêt node_6265662515,agadir_bus_node_6265662515,Arrêt node_6265662515
+agadir,30.3630746,-9.546564,bus,Arrêt node_6265662504,agadir_bus_node_6265662504,Arrêt node_6265662504
+agadir,30.3521087,-9.5478407,bus,Arrêt node_6265662511,agadir_bus_node_6265662511,Arrêt node_6265662511
+agadir,30.3572076,-9.5500481,bus,Arrêt node_6265662503,agadir_bus_node_6265662503,Arrêt node_6265662503
+agadir,30.3519768,-9.54106,bus,Arrêt node_6265662507,agadir_bus_node_6265662507,Arrêt node_6265662507
+agadir,30.3521133,-9.5510674,bus,Arrêt node_6265662514,agadir_bus_node_6265662514,Arrêt node_6265662514
+agadir,30.355319,-9.5526981,bus,Arrêt node_6265662501,agadir_bus_node_6265662501,Arrêt node_6265662501
+agadir,30.3492027,-9.5032516,bus,Arrêt node_6265902554,agadir_bus_node_6265902554,Arrêt node_6265902554
+agadir,30.375254,-9.5045257,bus,Arrêt node_6265662528,agadir_bus_node_6265662528,Arrêt node_6265662528
+agadir,30.37972,-9.50459,bus,Arrêt node_6265902564,agadir_bus_node_6265902564,Arrêt node_6265902564
+agadir,30.3998861,-9.5179582,bus,Arrêt node_6265902499,agadir_bus_node_6265902499,Arrêt node_6265902499
+agadir,30.4046609,-9.5297331,bus,Arrêt node_6265902493,agadir_bus_node_6265902493,Arrêt node_6265902493
+agadir,30.3991944,-9.5148334,bus,Arrêt node_6265902500,agadir_bus_node_6265902500,Arrêt node_6265902500
+agadir,30.4039206,-9.5233065,bus,Arrêt node_6265902495,agadir_bus_node_6265902495,Arrêt node_6265902495
+agadir,30.4025511,-9.5215416,bus,Arrêt node_6265902497,agadir_bus_node_6265902497,Arrêt node_6265902497
+agadir,30.3817609,-9.5185053,bus,Arrêt node_6266262226,agadir_bus_node_6266262226,Arrêt node_6266262226
+agadir,30.3790258,-9.5155227,bus,Arrêt node_6266262228,agadir_bus_node_6266262228,Arrêt node_6266262228
+agadir,30.3795997,-9.5134896,bus,Arrêt node_6266262230,agadir_bus_node_6266262230,Arrêt node_6266262230
+agadir,30.3789194,-9.5099491,bus,Arrêt node_6266262232,agadir_bus_node_6266262232,Arrêt node_6266262232
+agadir,30.3789564,-9.5058721,bus,Arrêt node_6266262234,agadir_bus_node_6266262234,Arrêt node_6266262234
+agadir,30.3787551,-9.5032758,bus,Arrêt node_6265662526,agadir_bus_node_6265662526,Arrêt node_6265662526
+agadir,30.3785561,-9.5009851,bus,Arrêt node_6265662524,agadir_bus_node_6265662524,Arrêt node_6265662524
+agadir,30.3778087,-9.498201,bus,Arrêt node_6265662521,agadir_bus_node_6265662521,Arrêt node_6265662521
+agadir,30.3762722,-9.4953311,bus,Arrêt node_6265662520,agadir_bus_node_6265662520,Arrêt node_6265662520
+agadir,30.3753721,-9.4907123,bus,Arrêt node_6265662518,agadir_bus_node_6265662518,Arrêt node_6265662518
+agadir,30.4453671,-9.6570843,bus,Arrêt node_6266366210,agadir_bus_node_6266366210,Arrêt node_6266366210
+agadir,30.4481557,-9.6587634,bus,Arrêt node_6266366209,agadir_bus_node_6266366209,Arrêt node_6266366209
+agadir,30.5181771,-9.654665,bus,Arrêt node_6266366228,agadir_bus_node_6266366228,Arrêt node_6266366228
+agadir,30.5125621,-9.6563602,bus,Arrêt node_6266366226,agadir_bus_node_6266366226,Arrêt node_6266366226
+agadir,30.5066163,-9.6576369,bus,Arrêt node_6266366225,agadir_bus_node_6266366225,Arrêt node_6266366225
+agadir,30.5018418,-9.6615315,bus,Arrêt node_6266366223,agadir_bus_node_6266366223,Arrêt node_6266366223
+agadir,30.4988259,-9.6661422,bus,Arrêt node_6266366221,agadir_bus_node_6266366221,Arrêt node_6266366221
+agadir,30.4975247,-9.6715844,bus,Arrêt node_6266366219,agadir_bus_node_6266366219,Arrêt node_6266366219
+agadir,30.489759,-9.6713108,bus,Arrêt node_6266366217,agadir_bus_node_6266366217,Arrêt node_6266366217
+agadir,30.4789137,-9.6676576,bus,Arrêt node_6266366215,agadir_bus_node_6266366215,Arrêt node_6266366215
+agadir,30.5108821,-9.6812993,bus,Arrêt node_6266653741,agadir_bus_node_6266653741,Arrêt node_6266653741
+agadir,30.4983798,-9.6726787,bus,Arrêt node_6266653735,agadir_bus_node_6266653735,Arrêt node_6266653735
+agadir,30.5442664,-9.7079779,bus,Arrêt node_6266653749,agadir_bus_node_6266653749,Arrêt node_6266653749
+agadir,30.5060871,-9.6779788,bus,Arrêt node_6266653740,agadir_bus_node_6266653740,Arrêt node_6266653740
+agadir,30.4294706,-9.6317509,bus,Arrêt node_6266653734,agadir_bus_node_6266653734,Arrêt node_6266653734
+agadir,30.5238588,-9.6875382,bus,Arrêt node_6266653745,agadir_bus_node_6266653745,Arrêt node_6266653745
+agadir,30.5385594,-9.6958315,bus,Arrêt node_6266653747,agadir_bus_node_6266653747,Arrêt node_6266653747
+agadir,30.5134378,-9.6828979,bus,Arrêt node_6266653743,agadir_bus_node_6266653743,Arrêt node_6266653743
+agadir,30.5052239,-9.6722884,bus,Arrêt node_6266653737,agadir_bus_node_6266653737,Arrêt node_6266653737
+agadir,30.6488688,-9.8850131,bus,Arrêt node_6266867978,agadir_bus_node_6266867978,Arrêt node_6266867978
+agadir,30.63166,-9.8818025,bus,Arrêt node_6266867972,agadir_bus_node_6266867972,Arrêt node_6266867972
+agadir,30.6348334,-9.8824972,bus,Arrêt node_6266867974,agadir_bus_node_6266867974,Arrêt node_6266867974
+agadir,30.6371366,-9.8834574,bus,Arrêt node_6266867976,agadir_bus_node_6266867976,Arrêt node_6266867976
+agadir,30.7080663,-9.8557073,bus,Arrêt node_6266867984,agadir_bus_node_6266867984,Arrêt node_6266867984
+agadir,30.705179,-9.8513863,bus,Arrêt node_6266868286,agadir_bus_node_6266868286,Arrêt node_6266868286
+agadir,30.7017958,-9.8406655,bus,Arrêt node_6266868287,agadir_bus_node_6266868287,Arrêt node_6266868287
+agadir,30.5920685,-9.7616583,bus,Arrêt node_6266867955,agadir_bus_node_6266867955,Arrêt node_6266867955
+agadir,30.6788343,-9.8778704,bus,Arrêt node_6266867981,agadir_bus_node_6266867981,Arrêt node_6266867981
+agadir,30.6058054,-9.7782263,bus,Arrêt node_6266867961,agadir_bus_node_6266867961,Arrêt node_6266867961
+agadir,30.6294975,-9.8326671,bus,Arrêt node_6266867965,agadir_bus_node_6266867965,Arrêt node_6266867965
+agadir,30.6244913,-9.8662001,bus,Arrêt node_6266867968,agadir_bus_node_6266867968,Arrêt node_6266867968
+agadir,30.5466284,-9.7231686,bus,Arrêt node_6266867950,agadir_bus_node_6266867950,Arrêt node_6266867950
+agadir,30.5984062,-9.7744471,bus,Arrêt node_6266867960,agadir_bus_node_6266867960,Arrêt node_6266867960
+agadir,30.6954142,-9.8264283,bus,Arrêt node_6266868289,agadir_bus_node_6266868289,Arrêt node_6266868289
+agadir,30.5852479,-9.7570825,bus,Arrêt node_6266867953,agadir_bus_node_6266867953,Arrêt node_6266867953
+agadir,30.6699573,-9.8825535,bus,Arrêt node_6266867980,agadir_bus_node_6266867980,Arrêt node_6266867980
+agadir,30.5717806,-9.745321,bus,Arrêt node_6266867952,agadir_bus_node_6266867952,Arrêt node_6266867952
+agadir,30.6231088,-9.8150879,bus,Arrêt node_6266867963,agadir_bus_node_6266867963,Arrêt node_6266867963
+agadir,30.6259823,-9.8747054,bus,Arrêt node_6266867969,agadir_bus_node_6266867969,Arrêt node_6266867969
+agadir,30.5939341,-9.7654295,bus,Arrêt node_6266867958,agadir_bus_node_6266867958,Arrêt node_6266867958
+agadir,30.3659289,-9.5444631,bus,Arrêt node_6254844193,agadir_bus_node_6254844193,Arrêt node_6254844193
+agadir,30.3647675,-9.5411579,bus,Arrêt node_6254844195,agadir_bus_node_6254844195,Arrêt node_6254844195
+agadir,30.3629791,-9.534848,bus,Arrêt node_6254844197,agadir_bus_node_6254844197,Arrêt node_6254844197
+agadir,30.4280043,-9.6350339,bus,Arrêt node_6254844186,agadir_bus_node_6254844186,Arrêt node_6254844186
+agadir,30.3716907,-9.5431984,bus,Arrêt node_6254815844,agadir_bus_node_6254815844,Arrêt node_6254815844
+agadir,30.4274753,-9.616184,bus,Arrêt node_12471096226,agadir_bus_node_12471096226,Arrêt node_12471096226
+agadir,30.4230221,-9.6084365,bus,Arrêt node_12475914226,agadir_bus_node_12475914226,Arrêt node_12475914226
+agadir,30.4229782,-9.6084548,bus,Arrêt node_12475914227,agadir_bus_node_12475914227,Arrêt node_12475914227
+agadir,30.4249027,-9.6128461,bus,Arrêt node_12475914228,agadir_bus_node_12475914228,Arrêt node_12475914228
+agadir,30.4248743,-9.6128595,bus,Arrêt node_12475914229,agadir_bus_node_12475914229,Arrêt node_12475914229
+agadir,30.3934424,-9.5329653,bus,Arrêt node_12476092707,agadir_bus_node_12476092707,Arrêt node_12476092707
+agadir,30.3934431,-9.5329345,bus,Arrêt node_12476092708,agadir_bus_node_12476092708,Arrêt node_12476092708
+agadir,30.3910778,-9.5298571,bus,Arrêt node_12476092709,agadir_bus_node_12476092709,Arrêt node_12476092709
+agadir,30.3910592,-9.5298626,bus,Arrêt node_12476092710,agadir_bus_node_12476092710,Arrêt node_12476092710
+agadir,30.3870713,-9.5246217,bus,Arrêt node_12476092711,agadir_bus_node_12476092711,Arrêt node_12476092711
+agadir,30.3870606,-9.5246314,bus,Arrêt node_12476092712,agadir_bus_node_12476092712,Arrêt node_12476092712
+agadir,30.3833703,-9.5198028,bus,Arrêt node_12476092713,agadir_bus_node_12476092713,Arrêt node_12476092713
+agadir,30.38336,-9.5198121,bus,Arrêt node_12476092714,agadir_bus_node_12476092714,Arrêt node_12476092714
+agadir,30.3805761,-9.5173919,bus,Arrêt node_12476092715,agadir_bus_node_12476092715,Arrêt node_12476092715
+agadir,30.3805653,-9.5173634,bus,Arrêt node_12476092716,agadir_bus_node_12476092716,Arrêt node_12476092716
+agadir,30.3819287,-9.5124773,bus,Arrêt node_12476105827,agadir_bus_node_12476105827,Arrêt node_12476105827
+agadir,30.3818844,-9.5124652,bus,Arrêt node_12476105828,agadir_bus_node_12476105828,Arrêt node_12476105828
+agadir,30.3788035,-9.5105875,bus,Arrêt node_12476105829,agadir_bus_node_12476105829,Arrêt node_12476105829
+agadir,30.3787815,-9.5105697,bus,Arrêt node_12476105830,agadir_bus_node_12476105830,Arrêt node_12476105830
+agadir,30.3788124,-9.50559,bus,Arrêt node_12476105831,agadir_bus_node_12476105831,Arrêt node_12476105831
+agadir,30.3787936,-9.5055655,bus,Arrêt node_12476105832,agadir_bus_node_12476105832,Arrêt node_12476105832
+agadir,30.3783973,-9.4999302,bus,Arrêt node_12476105833,agadir_bus_node_12476105833,Arrêt node_12476105833
+agadir,30.3783798,-9.4999172,bus,Arrêt node_12476105834,agadir_bus_node_12476105834,Arrêt node_12476105834
+agadir,30.3765911,-9.4951079,bus,Arrêt node_12476105835,agadir_bus_node_12476105835,Arrêt node_12476105835
+agadir,30.376739,-9.4954179,bus,Arrêt node_12476105836,agadir_bus_node_12476105836,Arrêt node_12476105836

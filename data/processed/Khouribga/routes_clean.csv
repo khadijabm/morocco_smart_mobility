@@ -1,0 +1,25 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+6016397,L1,bus,Quartier Benjeloune - Q. Orange,Quartier Benjeloune,Q. Orange,ALSA Khouribga,6.52,17,#E63946,Khouribga
+6016398,L2,bus,Quartier Benjeloune - Q.Industrielle,Quartier Benjeloune,Q.Industrielle,ALSA Khouribga,11.08,22,#E63946,Khouribga
+6017165,L4,bus,Bvd Ariha - Q. Massira,Bvd Ariha,Q. Massira,ALSA Khouribga,4.9,2,#E63946,Khouribga
+6017166,L4,bus,Q. Massira - Bvd Ariha,Q. Massira,Bvd Ariha,ALSA Khouribga,4.92,2,#E63946,Khouribga
+6017210,L1,bus,Q. Orange - Quartier Benjeloune,Q. Orange,Quartier Benjeloune,ALSA Khouribga,7.93,17,#E63946,Khouribga
+7422128,L2,bus,Q.Industrielle - Quartier Benjeloune,Q.Industrielle,Quartier Benjeloune,ALSA Khouribga,10.53,22,#E63946,Khouribga
+10217963,L3,bus,Hay Faraj -Hôpital Hassan II,Hay Faraj,Hôpital Hassan II,ALSA Khouribga,9.88,44,#E63946,Khouribga
+10218071,L6,bus,Marjane - Résidence FAR,Marjane,Résidence FAR,ALSA Khouribga,15.07,34,#E63946,Khouribga
+10218120,L1A,bus,Quartier Benjeloune- Quartier Orange,,,ALSA Khouribga,2.35,6,#E63946,Khouribga
+10218121,L7,bus,Quartier Benjeloune-Douar Jamaa,Quartier Benjeloune,Douar Jamaa,ALSA Khouribga,11.69,39,#E63946,Khouribga
+14606420,L3,bus,Hôpital Hassan II-Hay Faraj,Hôpital Hassan II,Hay Faraj,ALSA Khouribga,8.01,42,#E63946,Khouribga
+14606651,L7,bus,Douar Jamaa-Quartier Benjeloune,Douar Jamaa,Quartier Benjeloune,ALSA Khouribga,10.85,39,#E63946,Khouribga
+14607288,L5,bus,Hay Zaitouna II-Quartier Erac,Hay Zaitouna II,Quartier Erac,ALSA Khouribga,11.98,31,#E63946,Khouribga
+14607289,L5,bus,Quartier Erac-Hay Zaitouna II,Quartier Erac,Hay Zaitouna II,ALSA Khouribga,15.42,31,#E63946,Khouribga
+14607375,L9,bus,Marjane-Boulanouar,Marjane,Boulanouar,ALSA Khouribga,19.21,18,#E63946,Khouribga
+14607376,L9,bus,Boulanouar-Marjane,Boulanouar,Marjane,ALSA Khouribga,10.09,18,#E63946,Khouribga
+14610473,L10,bus,Boujniba-Hôpital Hassan II,,,ALSA Khouribga,15.81,26,#E63946,Khouribga
+14610474,L10,bus,Hôpital Hassan II-Boujniba,,,ALSA Khouribga,15.81,26,#E63946,Khouribga
+14610732,L11,bus,Hattane-Marjane,Hattane,Marjane,ALSA Khouribga,43.95,26,#E63946,Khouribga
+14610733,L11,bus,Marjane-Hattane,Marjane,Hattane,ALSA Khouribga,41.78,26,#E63946,Khouribga
+14610906,L5S,bus,Bvd Mouqaouama-Souk Al Had,Bvd Mouqaouama,Souk Al Had,ALSA Khouribga,17.34,42,#E63946,Khouribga
+14610907,L5S,bus,Souk Al Had-Bvd Mouqaouama,Souk Al Had,Bvd Mouqaouama,ALSA Khouribga,24.31,57,#E63946,Khouribga
+14612053,L3S,bus,Souk Al Had-Q.Yasmine(Massira),Souk Al Had,Q.Yasmine(Massira),ALSA Khouribga,13.66,27,#E63946,Khouribga
+14612054,L3S,bus,Q.Yasmine(Massira I)-Souk Al Had,Q.Yasmine(Massira I),Souk Al Had,ALSA Khouribga,13.2,42,#E63946,Khouribga

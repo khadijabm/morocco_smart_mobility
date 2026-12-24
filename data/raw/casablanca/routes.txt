@@ -1,0 +1,7 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+T1,3,T1,Sidi Moumen-Lissasfa,0,EF7C00,FFFFFF
+T2,3,T2,Bernoussi-Ain Diab,0,FCE100,000000
+T3,3,T3,Casa Port-Hay Al Wahda,0,a8677d,FFFFFF
+T4,3,T4,Parc de la ligue arabe-Mohammed Erradi,0,5693c1,FFFFFF
+BW1,1,BW1,Omar AL Khayam-Salmia 2,3,05780F,FFFFFF
+BW2,1,BW2,Ouled Azzouz-Oulmes,3,50DC64,000000

@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymongo
+neo4j
+pandas
+networkx
+requests
+python-dotenv
+pytest
+httpx

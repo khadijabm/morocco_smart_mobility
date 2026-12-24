@@ -1,0 +1,11 @@
+stop_id,stop_name,stop_name_ar,lat,lon,lines,modes,city
+110_COACH,Marrakech,,31.630631,-8.017179,,,oncf
+200_RAIL,Casa Voyageurs,,33.590467,-7.589582,,,oncf
+229_RAIL,Rabat Agdal,,34.001427,-6.857109,,,oncf
+250_RAIL,Kenitra,,34.251629,-6.581961,,,oncf
+303_RAIL,Tanger Ville,,35.768942,-5.784357,,,oncf
+363_COACH,Meknes,,33.896794,-5.531882,,,oncf
+380_COACH,Fes,,34.047331,-5.005321,,,oncf
+800,Beni-mellal,,32.336353,-6.35429,,,oncf
+818,Khenifra (suprat.),,32.934147,-5.669181,,,oncf
+820,Mrirt (suprat.),,33.159958,-5.566196,,,oncf

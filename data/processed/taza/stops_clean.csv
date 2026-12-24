@@ -1,0 +1,13 @@
+city,lat,lon,mode,name,stop_id,stop_name
+taza,34.2155428,-4.007947,bus,Arrêt node_1698212152,taza_bus_node_1698212152,Arrêt node_1698212152
+taza,34.2040978,-4.0166726,bus,Arrêt node_1698212166,taza_bus_node_1698212166,Arrêt node_1698212166
+taza,34.218531,-4.0058997,bus,Arrêt node_1698212179,taza_bus_node_1698212179,Arrêt node_1698212179
+taza,34.2237512,-4.0076188,bus,Arrêt node_1698212185,taza_bus_node_1698212185,Arrêt node_1698212185
+taza,34.2208624,-4.0074953,bus,Arrêt node_1698212190,taza_bus_node_1698212190,Arrêt node_1698212190
+taza,34.2050112,-4.015094,bus,Arrêt node_1698212210,taza_bus_node_1698212210,Arrêt node_1698212210
+taza,34.2133318,-4.0115897,bus,Arrêt node_1698212220,taza_bus_node_1698212220,Arrêt node_1698212220
+taza,34.2206274,-4.0075462,bus,Arrêt node_1698212257,taza_bus_node_1698212257,Arrêt node_1698212257
+taza,34.2220973,-4.0085006,bus,Plaza de la Independencia ساحة الاستقلال,taza_bus_node_1698212271,Plaza de la Independencia ساحة الاستقلال
+taza,34.2092761,-4.0151011,bus,1-2-3-4-5-6 Taza Haute,taza_bus_node_1698666997,1-2-3-4-5-6 Taza Haute
+taza,34.2309708,-4.0095066,bus,Arrêt node_10025848620,taza_bus_node_10025848620,Arrêt node_10025848620
+taza,34.2310313,-4.0097492,bus,Arrêt node_10025848621,taza_bus_node_10025848621,Arrêt node_10025848621

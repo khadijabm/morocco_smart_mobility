@@ -1,0 +1,37 @@
+route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,shape_id,wheelchair_accessible,bikes_allowed
+T1,SVC_WEEKDAY,T1_0_WEEKDAY,Lissasfa Terminus,,0,,shape_T1_0,1,0
+T1,SVC_WEEKDAY,T1_1_WEEKDAY,Sidi Moumen Terminus,,1,,shape_T1_1,1,0
+T1,SVC_SATURDAY,T1_0_SATURDAY,Lissasfa Terminus,,0,,shape_T1_0,1,0
+T1,SVC_SATURDAY,T1_1_SATURDAY,Sidi Moumen Terminus,,1,,shape_T1_1,1,0
+T1,SVC_SUNDAY_HOLIDAY,T1_0_SUNDAY_HOLIDAY,Lissasfa Terminus,,0,,shape_T1_0,1,0
+T1,SVC_SUNDAY_HOLIDAY,T1_1_SUNDAY_HOLIDAY,Sidi Moumen Terminus,,1,,shape_T1_1,1,0
+T2,SVC_WEEKDAY,T2_0_WEEKDAY,Ain Diab Plage Terminus,,0,,shape_T2_0,1,0
+T2,SVC_WEEKDAY,T2_1_WEEKDAY,Sidi Bernoussi Terminus,,1,,shape_T2_1,1,0
+T2,SVC_SATURDAY,T2_0_SATURDAY,Ain Diab Plage Terminus,,0,,shape_T2_0,1,0
+T2,SVC_SATURDAY,T2_1_SATURDAY,Sidi Bernoussi Terminus,,1,,shape_T2_1,1,0
+T2,SVC_SUNDAY_HOLIDAY,T2_0_SUNDAY_HOLIDAY,Ain Diab Plage Terminus,,0,,shape_T2_0,1,0
+T2,SVC_SUNDAY_HOLIDAY,T2_1_SUNDAY_HOLIDAY,Sidi Bernoussi Terminus,,1,,shape_T2_1,1,0
+T3,SVC_WEEKDAY,T3_0_WEEKDAY,Hay Al Wahda Terminus,,0,,shape_T3_0,1,0
+T3,SVC_WEEKDAY,T3_1_WEEKDAY,Casa Port Terminus,,1,,shape_T3_1,1,0
+T3,SVC_SATURDAY,T3_0_SATURDAY,Hay Al Wahda Terminus,,0,,shape_T3_0,1,0
+T3,SVC_SATURDAY,T3_1_SATURDAY,Casa Port Terminus,,1,,shape_T3_1,1,0
+T3,SVC_SUNDAY_HOLIDAY,T3_0_SUNDAY_HOLIDAY,Hay Al Wahda Terminus,,0,,shape_T3_0,1,0
+T3,SVC_SUNDAY_HOLIDAY,T3_1_SUNDAY_HOLIDAY,Casa Port Terminus,,1,,shape_T3_1,1,0
+T4,SVC_WEEKDAY,T4_0_WEEKDAY,Mohammed Erradi Terminus,,0,,shape_T4_0,1,0
+T4,SVC_WEEKDAY,T4_1_WEEKDAY,Parc de la ligue arabe Terminus,,1,,shape_T4_1,1,0
+T4,SVC_SATURDAY,T4_0_SATURDAY,Mohammed Erradi Terminus,,0,,shape_T4_0,1,0
+T4,SVC_SATURDAY,T4_1_SATURDAY,Parc de la ligue arabe Terminus,,1,,shape_T4_1,1,0
+T4,SVC_SUNDAY_HOLIDAY,T4_0_SUNDAY_HOLIDAY,Mohammed Erradi Terminus,,0,,shape_T4_0,1,0
+T4,SVC_SUNDAY_HOLIDAY,T4_1_SUNDAY_HOLIDAY,Parc de la ligue arabe Terminus,,1,,shape_T4_1,1,0
+BW1,SVC_WEEKDAY,BW1_0_WEEKDAY,Omar El Khayam Terminus Arrivée,,0,,shape_BW1_0,1,0
+BW1,SVC_WEEKDAY,BW1_1_WEEKDAY,Salmia 2 Terminus Arrivée,,1,,shape_BW1_1,1,0
+BW1,SVC_SATURDAY,BW1_0_SATURDAY,Omar El Khayam Terminus Arrivée,,0,,shape_BW1_0,1,0
+BW1,SVC_SATURDAY,BW1_1_SATURDAY,Salmia 2 Terminus Arrivée,,1,,shape_BW1_1,1,0
+BW1,SVC_SUNDAY_HOLIDAY,BW1_0_SUNDAY_HOLIDAY,Omar El Khayam Terminus Arrivée,,0,,shape_BW1_0,1,0
+BW1,SVC_SUNDAY_HOLIDAY,BW1_1_SUNDAY_HOLIDAY,Salmia 2 Terminus Arrivée,,1,,shape_BW1_1,1,0
+BW2,SVC_WEEKDAY,BW2_0_WEEKDAY,Oulmes terminus Arrivée,,0,,shape_BW2_0,1,0
+BW2,SVC_WEEKDAY,BW2_1_WEEKDAY,Ouled Azzouz Terminus Arrivée,,1,,shape_BW2_1,1,0
+BW2,SVC_SATURDAY,BW2_0_SATURDAY,Oulmes terminus Arrivée,,0,,shape_BW2_0,1,0
+BW2,SVC_SATURDAY,BW2_1_SATURDAY,Ouled Azzouz Terminus Arrivée,,1,,shape_BW2_1,1,0
+BW2,SVC_SUNDAY_HOLIDAY,BW2_0_SUNDAY_HOLIDAY,Oulmes terminus Arrivée,,0,,shape_BW2_0,1,0
+BW2,SVC_SUNDAY_HOLIDAY,BW2_1_SUNDAY_HOLIDAY,Ouled Azzouz Terminus Arrivée,,1,,shape_BW2_1,1,0

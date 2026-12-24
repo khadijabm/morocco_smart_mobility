@@ -1,0 +1,5 @@
+attribution_id,agency_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+1,0093,ONCF,0,1,1,https://www.oncf.ma/
+2,SUPRATOURS,Supratours,0,1,0,https://www.supratours.ma/
+3,,oncf-gtfs project (unofficial),1,0,0,https://github.com/orhazal/oncf-gtfs-unofficial
+4,,OpenStreetMap contributors,1,0,0,https://www.openstreetmap.org/copyright

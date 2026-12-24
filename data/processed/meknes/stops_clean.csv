@@ -1,0 +1,443 @@
+stop_id,stop_name,stop_name_ar,lat,lon,lines,modes,routes_count,has_shelter,has_bench,city
+27652229,Beaugosse,,33.899616,-5.54713,N10;N14;N17;N19;N21;N26;N3;N6;N7;N9;RN12,bus,11,False,False,meknes
+260152119,Arrêt 260152119,,34.055428,-4.9744,19,bus,1,False,False,meknes
+260152137,Arrêt 260152137,,34.06038,-4.972413,19,bus,1,False,False,meknes
+332478236,Marché Central,السوق المركزي,33.899444,-5.550587,N14;N17;N19;N20;N24;N3;N5;N6;N7;N9;RN12,bus,11,False,False,meknes
+542729229,Gendarmerie Royale,,33.900034,-5.537873,RN12,bus,1,False,False,meknes
+543979599,Sidi Said,,33.890491,-5.578089,N17;N19;N20,bus,3,False,False,meknes
+1020287758,Ain Maàza (Lycée Al Imam Ali),,33.883612,-5.536405,N16;N18,bus,2,False,False,meknes
+1021229973,Résidence Achourouk,,33.886809,-5.499058,N19;N7,bus,2,False,False,meknes
+1104884043,Bab Tizimi,,33.90008,-5.563935,N10;N15;N16;N17;N18;N19;N20;N22;N24;N28;N5;N6;N9;RN12,bus,14,False,False,meknes
+1526214148,Relax,,33.899187,-5.51774,N10;N6,bus,2,False,False,meknes
+1589080919,Diour Doha,,33.922025,-5.4928,N10,bus,1,False,False,meknes
+1589080920,Diour Fiach,,33.92208,-5.48852,N10,bus,1,False,False,meknes
+1589623514,Pont Hamria,Pont Hamria,33.897057,-5.540897,N10;N14;N17;N19;N24;N3;N5;N6;RN12,bus,9,False,False,meknes
+1589623716,Kharrouba,,33.899672,-5.525134,N10;N24;N5;N6,bus,4,False,False,meknes
+1589623725,Kharrouba,,33.899756,-5.52559,N10;N6,bus,2,False,False,meknes
+1589623835,ISTA Sidi Baba,,33.903931,-5.572909,N10;N15;N16;N17;N18;N20;N28;N6;N9;RN12,bus,10,False,False,meknes
+1589644540,Délégation du MEN,,33.879889,-5.564824,N21;N3,bus,2,False,False,meknes
+1589896828,Anciens Combattants,,33.903552,-5.52438,N14;N17;N19;N3,bus,4,False,False,meknes
+1589903106,Marché Central,السوق المركزي,33.899539,-5.550639,N10;N14;N17;N19;N20;N21;N26;N3;N6;N7;N9;RN12,bus,12,False,False,meknes
+1596350655,Wifak,,33.894725,-5.579994,N19,bus,1,False,False,meknes
+1601789981,Arrêt 1601789981,,33.867273,-5.58113,N20,bus,1,False,False,meknes
+1603451973,Touarga (Lot Radia Mabrouka),,33.877432,-5.568227,RN12,bus,1,False,False,meknes
+1608165536,Mosquée Mohammadi,,33.867791,-5.576123,N11;N20,bus,2,False,False,meknes
+1608165641,Souk Mabrouka,,33.880052,-5.573204,N11;N20,bus,2,False,False,meknes
+1608165929,ISTA Sidi Baba,,33.903421,-5.572966,N10;N15;N16;N17;N18;N20;N22;N24;N28;N5;N6;N9;RN12,bus,13,False,False,meknes
+1608165932,Sijilmassa,,33.873452,-5.57506,N11;N20,bus,2,False,False,meknes
+1608166002,Bab Jdid,,33.896809,-5.574151,N10;N16;N17;N18;N20;N22;N24;N28;N5;N6;N9;RN12,bus,12,False,False,meknes
+1609235353,Stade d’Honneur,,33.891835,-5.53783,N9,bus,1,False,False,meknes
+1620720066,Zouitina Entrée,,33.855716,-5.514535,N9,bus,1,False,False,meknes
+1687718716,Place Jbari,,34.042762,-5.002024,17;19,bus,2,False,False,meknes
+1698212152,Arrêt 1698212152,,34.215543,-4.007947,,bus,0,False,False,meknes
+1698212166,Arrêt 1698212166,,34.204098,-4.016673,,bus,0,True,False,meknes
+1698212179,Arrêt 1698212179,,34.218531,-4.0059,,bus,0,False,False,meknes
+1698212185,Arrêt 1698212185,,34.223751,-4.007619,,bus,0,False,False,meknes
+1698212190,Arrêt 1698212190,,34.220862,-4.007495,,bus,0,False,False,meknes
+1698212210,Arrêt 1698212210,,34.205011,-4.015094,,bus,0,False,False,meknes
+1698212220,Arrêt 1698212220,,34.213332,-4.01159,,bus,0,False,False,meknes
+1698212257,Arrêt 1698212257,,34.220627,-4.007546,,bus,0,False,False,meknes
+1698212271,Plaza de la Independencia ساحة الاستقلال,ساحة الاستقلال,34.222097,-4.008501,,bus,0,True,False,meknes
+1698666997,1-2-3-4-5-6 Taza Haute,,34.209276,-4.015101,,bus,0,False,False,meknes
+1793977625,Lot Walili,,33.939855,-5.21631,N6,bus,1,False,False,meknes
+3153948263,Oued Amlil,,34.1913,-4.272932,,bus,0,False,False,meknes
+3685438103,Mosquée Iran,,33.898428,-5.536093,N14;N19;N3,bus,3,False,False,meknes
+4133232700,50,,34.01602,-5.026897,,bus,0,False,False,meknes
+4134130194,9,,34.059507,-4.981731,,bus,0,True,True,meknes
+4134185228,50,,34.018566,-5.026395,,bus,0,False,False,meknes
+4147847436,Rcif,,34.061626,-4.973137,19,bus,1,False,False,meknes
+4268449126,Avenue Egypte,,34.044261,-5.002891,16;19;3,bus,3,False,False,meknes
+4292013892,Le serpent,,33.812934,-4.838576,,bus,0,False,False,meknes
+4323271705,Bus 16,,33.760163,-5.485675,,bus,0,False,False,meknes
+4323306706,Bus 18-16,,33.760012,-5.485544,,bus,0,False,False,meknes
+4731214522,Oued Fes,,34.054528,-5.032836,,bus,0,False,False,meknes
+4738025529,Kiosque bureau City bus,,34.041792,-5.000269,17;19,bus,2,False,False,meknes
+4771614022,Moulay Yacoub,,34.086593,-5.178733,,bus,0,False,False,meknes
+4772587622,Fes cité bus,,34.023258,-4.996981,16,bus,1,False,False,meknes
+4791831044,City Bus,,34.041192,-5.003512,16,bus,1,False,False,meknes
+5006072370,Terminus Lahdim,,33.889984,-5.566556,N10;N11;N16;N18;N21;N22;N23;N24;N28;N3;N5;N6;N7;N9;RN12,bus,15,False,False,meknes
+5006125854,Gare De Meknès,,33.898256,-5.532247,N10;N24;N5;N6,bus,4,False,False,meknes
+5006127201,Pont Hamria,Pont Hamria,33.897096,-5.541173,N10;N14;N17;N19;N26;N3;N6;RN12,bus,8,False,False,meknes
+5006148967,Bab Jdid,,33.896813,-5.574289,N10;N16;N17;N18;N20;N28;N6;N9;RN12,bus,9,False,False,meknes
+5021849035,Collége Allal Ben Abdellah,Collége Allal Ben Abdellah,33.899007,-5.547599,N14;N17;N19;N24;N3;N5;N6;N7;N9;RN12,bus,10,False,False,meknes
+5176838822,Bus stop 15 to Moulay Idriss,,33.899421,-5.55378,N15;N28,bus,2,False,False,meknes
+5184505021,Arrêt 5184505021,,34.061993,-4.972931,19,bus,1,False,False,meknes
+5250159621,Aeroport Saiss,,33.933016,-4.982354,16,bus,1,False,False,meknes
+5299233621,Arrêt 5299233621,,34.0323,-4.997304,16;17,bus,2,False,False,meknes
+5306004022,La gare de Fes,,34.045483,-5.006189,16;43,bus,2,False,False,meknes
+5585666921,フェズ駅前,,34.045384,-5.004431,16;19;43,bus,3,False,False,meknes
+5736890550,Tribunal Administratif et Commercial,,33.902824,-5.532306,N14;N17;N19;N3,bus,4,False,False,meknes
+5750080321,Arrêt 5750080321,,34.037779,-5.002755,16;17;4,bus,3,False,False,meknes
+5885873786,Arrêt 5885873786,,34.028712,-5.044023,,bus,0,False,False,meknes
+5921576085,الحافلة رقم 24,الحافلة رقم 24,33.901866,-5.362667,,bus,0,False,False,meknes
+6392099479,Usine LAFARGE,,33.910423,-5.491594,N10,bus,1,False,False,meknes
+6437100577,Arrêt 6437100577,,34.059037,-5.532297,,bus,0,False,False,meknes
+6437101186,#15 fir Meknes,,34.05875,-5.532944,N15,bus,1,False,False,meknes
+6582247880,Garage RATM,,33.893482,-5.516046,N7,bus,1,False,False,meknes
+6583779808,Zouitina Entrée,,33.855979,-5.514226,N22,bus,1,False,False,meknes
+6584102949,Terminus Bougaraà,,33.883448,-5.498082,N19;N7,bus,2,False,False,meknes
+6772077335,Ain Toto,,33.910588,-5.415775,N24;N6,bus,2,False,False,meknes
+6788852540,Douar Mahdouma,,33.936698,-5.325063,N6,bus,1,False,False,meknes
+6792592177,ENA,,33.846203,-5.478279,N22,bus,1,False,False,meknes
+6799721640,Sébaàyoune Entrée 2,,33.909433,-5.381011,N24,bus,1,False,False,meknes
+6799885355,Ecole Attakddoum,,33.8882,-5.499469,N19;N7,bus,2,False,False,meknes
+6799927976,RADEEM,,33.893564,-5.548878,N16;N18;N22,bus,3,False,False,meknes
+6800090684,Zitoune Maàrka,,33.867258,-5.547237,N21;RN12,bus,2,False,False,meknes
+6800097582,Yasmina,,33.894756,-5.503771,N14;N19;N26,bus,3,False,False,meknes
+6800098650,Yasmina,,33.895,-5.504012,N14;N19,bus,2,False,False,meknes
+6802050331,Ecole Chakib Arsalane,,33.921411,-5.486136,N10,bus,1,False,False,meknes
+6802143415,Mosquée Mohammadi,,33.867788,-5.576011,N11,bus,1,False,False,meknes
+6802198542,Le serpent,,33.812888,-4.83851,,bus,0,False,False,meknes
+6802209399,Zerhounia,,33.901632,-5.579478,N19,bus,1,False,False,meknes
+6802244481,Rond Point El Mansour,,33.867561,-5.580838,N20;N23,bus,2,False,False,meknes
+6802406032,Marché,,33.903093,-5.578471,N19,bus,1,False,False,meknes
+6802599898,Passage Bassatine,,33.898792,-5.5089,N14;N19,bus,2,False,False,meknes
+6802780163,Mosquée Riad,,33.919332,-5.484048,N10,bus,1,False,False,meknes
+6802857612,Cinema Malaki,,33.906203,-5.532569,N14;N17;N19;N26;N3,bus,5,False,False,meknes
+6802905980,Zitoune,,33.869954,-5.550083,N26,bus,1,False,False,meknes
+6802946017,Terminus Ouislane,,33.915885,-5.482862,N10,bus,1,False,False,meknes
+6805301578,Agdal,,33.880341,-5.545061,N14,bus,1,False,False,meknes
+6808377801,Errahba,,33.896603,-5.575971,N19,bus,1,False,False,meknes
+6809812195,Gendarmerie Royale,,33.886624,-5.539812,N16;N18;N22,bus,3,False,False,meknes
+6819657850,Terminus Ain Taoujdate,,33.941188,-5.203217,N6,bus,1,False,False,meknes
+6819887056,Bab Tizimi,,33.900182,-5.563921,N10;N15;N16;N17;N18;N19;N20;N28;N6;N9;RN12,bus,11,False,False,meknes
+6820106764,Mosquée Centrale,,33.902853,-5.374242,N24,bus,1,False,False,meknes
+6840630419,Mosquée Abou Bakr Siddik,,33.860664,-5.531143,N14,bus,1,False,False,meknes
+6840630435,Teminus Sidi Bouzekri,,33.859823,-5.531874,N14,bus,1,False,False,meknes
+6852120888,Bus Shelter,,33.537153,-5.104191,,bus,0,False,False,meknes
+6852120889,Bus Shelter,,33.537325,-5.106179,,bus,0,False,False,meknes
+6866055539,Relax,,33.89893,-5.517158,N10;N24;N5;N6,bus,4,False,False,meknes
+6868657495,Commune Urbaine Meknès,,33.862921,-5.533059,N14;N16;N18,bus,3,False,False,meknes
+6868795586,Frigo,,33.950981,-5.301134,N6,bus,1,False,False,meknes
+7165304676,Place Lahdim,,33.892626,-5.565001,,bus,0,False,False,meknes
+7289273287,La gare de Fes,,34.04541,-5.004293,16;19;43,bus,3,False,False,meknes
+7296431834,Arrêt 7296431834,,34.060256,-4.963993,,bus,0,False,False,meknes
+7296431835,Arrêt 7296431835,,34.060214,-4.963964,,bus,0,True,False,meknes
+7296431836,Arrêt 7296431836,,34.060163,-4.963926,,bus,0,True,False,meknes
+7728494346,Sbata Mosquée Hassan II,,33.87899,-5.562059,N3,bus,1,False,False,meknes
+7728622611,Délégation du MEN,,33.879926,-5.564609,N3,bus,1,False,False,meknes
+7728622612,Lycée Omar Bnou Lkhattab,,33.88252,-5.569319,N3;RN12,bus,2,False,False,meknes
+7728622613,Mosqué Moulay Meliana,,33.883715,-5.570481,N11;N3;RN12,bus,3,False,False,meknes
+7728622614,Riad,,33.886218,-5.568724,N11;N3;N7;RN12,bus,4,False,False,meknes
+7728622615,Terminus Lahdim,,33.889943,-5.566465,N10;N11;N16;N18;N28;N3;N5;N6;N7;N9;RN12,bus,11,False,False,meknes
+7728622616,Bab Bouamayer,,33.894302,-5.557748,N3;N7,bus,2,False,False,meknes
+7728622617,Cinema Malaki,,33.907063,-5.532453,N14;N17;N19;N26;N3,bus,5,False,False,meknes
+7728622618,Lahmidi,,33.906025,-5.529361,N14;N17;N19;N3,bus,4,False,False,meknes
+7728622619,Pharmacie Borj,,33.904635,-5.526577,N14;N17;N19;N3,bus,4,False,False,meknes
+7728937907,Anciens Combattants,,33.903723,-5.524528,N14;N17;N19;N26;N3,bus,5,False,False,meknes
+7728937912,Pharmacie Borj,,33.904713,-5.526537,N14;N17;N19;N26;N3,bus,5,False,False,meknes
+7728937913,Lahmidi,,33.906132,-5.529346,N14;N17;N19;N26;N3,bus,5,False,False,meknes
+7728981699,Salle Couverte Al Massira,,33.901859,-5.532855,N14;N19;N26;N3,bus,4,False,False,meknes
+7728981703,CTM,,33.897973,-5.537117,N10;N14;N17;N19;N26;N3;N6;RN12,bus,8,False,True,meknes
+7728981708,Carly,,33.896986,-5.544543,N10;N14;N17;N19;N21;N26;N3;N6;N7;N9;RN12,bus,11,False,False,meknes
+7729012974,Bab Bouamayer,,33.894314,-5.557912,N21;N3;N7,bus,3,False,False,meknes
+7729012977,Lahboul,,33.896254,-5.561282,N21;N3;N7,bus,3,False,False,meknes
+7729012982,Riad,,33.886258,-5.568824,N11;N21;N23;N3;N7;RN12,bus,6,False,False,meknes
+7729034785,Mosquée Moulay Meliana,,33.883743,-5.570575,N11;N21;N23;N3;RN12,bus,5,False,False,meknes
+7729034790,Lycée Omar Bnou Lkhattab,,33.882453,-5.569382,N21;N3;RN12,bus,3,False,False,meknes
+7729034800,Sbata Mosquée Hassan II,,33.87887,-5.562042,N21;N3,bus,2,False,False,meknes
+7729123560,Terminus Ouislane,,33.915844,-5.483138,N10,bus,1,False,False,meknes
+7729123566,Diour Fiach,,33.922239,-5.488711,N10,bus,1,False,False,meknes
+7729123569,Diour Nasr,,33.922765,-5.490694,N10,bus,1,False,False,meknes
+7729123571,Pharmacie Al Wahda,,33.920844,-5.492692,N10,bus,1,False,False,meknes
+7729123572,Ecole El Mehdi Bnou Toumart,,33.919697,-5.492404,N10,bus,1,False,False,meknes
+7729123573,Diour Yasmina,,33.916855,-5.491717,N10,bus,1,False,False,meknes
+7729123574,Dar Chabab,,33.913777,-5.491583,N10,bus,1,False,False,meknes
+7729184791,La Cité,,33.903047,-5.490456,N10,bus,1,False,False,meknes
+7729184796,La Cité,,33.904024,-5.491219,N10,bus,1,False,False,meknes
+7729184797,Rihab,,33.901187,-5.503865,,bus,0,False,False,meknes
+7729184798,Passage Bassatine,,33.89967,-5.50683,N10;N6,bus,2,False,False,meknes
+7729184800,Maison Peugeot,,33.899479,-5.521355,N10;N6,bus,2,False,False,meknes
+7730948758,Club Tennis,,33.896696,-5.556987,N10;N15;N16;N17;N18;N19;N20;N28;N6;N9;RN12,bus,11,False,False,meknes
+7730948763,Bab Berdaine,,33.901885,-5.567748,N10;N15;N16;N17;N18;N19;N20;N28;N6;N9;RN12,bus,11,False,False,meknes
+7730948771,Gare Routière,,33.892844,-5.57515,N10;N15;N16;N17;N18;N20;N28;N6;N9;RN12,bus,10,False,False,meknes
+7730948774,Gare Routière,,33.892851,-5.574987,N10;N15;N16;N17;N18;N20;N22;N24;N28;N5;N6;N9;RN12,bus,13,False,False,meknes
+7730980073,Mellah,,33.889954,-5.570164,N10;N28;N6;N9;RN12,bus,5,False,False,meknes
+7731447527,Bab Berdaine,,33.901867,-5.569203,N10;N15;N16;N17;N18;N19;N20;N22;N24;N28;N5;N6;N9;RN12,bus,14,False,False,meknes
+7731447534,Club Tennis,,33.896471,-5.556956,N10;N15;N16;N17;N18;N19;N20;N22;N24;N28;N5;N6;N9;RN12,bus,14,False,False,meknes
+7731447537,Plcae Al Istiqlal,,33.896851,-5.550563,N10,bus,1,False,False,meknes
+7731447550,Passage Bassatine,,33.899113,-5.507828,N10;N24;N5;N6,bus,4,False,False,meknes
+7731447553,Carrefour Market,,33.900562,-5.50478,N10;N24;N5;N6,bus,4,False,False,meknes
+7731447558,Usine LAFARGE,,33.910529,-5.491516,N10,bus,1,False,False,meknes
+7731447561,Dar Chabab,,33.913906,-5.491545,N10,bus,1,False,False,meknes
+7733746379,Zahwa,,33.874344,-5.536159,N14,bus,1,False,False,meknes
+7734663027,Terminus Sidi Bouzekri,,33.859821,-5.53156,N14,bus,1,False,False,meknes
+7734695729,Qachla Hay Oued Dahab,,33.864266,-5.534372,N14,bus,1,False,False,meknes
+7734695732,Palais Ayyam Zamane,,33.867469,-5.537675,N14,bus,1,False,False,meknes
+7734695735,Faculté De Lettre,,33.871259,-5.53782,N14;N16;N18,bus,3,False,False,meknes
+7734695738,Zahwa,,33.8744,-5.536113,N14,bus,1,False,False,meknes
+7734695741,Prefecture Meknès Ismailia,,33.88236,-5.543505,N14,bus,1,False,False,meknes
+7734695744,Bab Noqba,,33.883676,-5.54665,N14,bus,1,False,False,meknes
+7734770380,Bab Kasbah,,33.884987,-5.551268,N14,bus,1,False,False,meknes
+7734785685,Diour Jdad,,33.887764,-5.552757,N14,bus,1,False,False,meknes
+7736837926,Bab Bouamayer,,33.894207,-5.556661,N14,bus,1,False,False,meknes
+7737007265,Pharmacie Badr,,33.901999,-5.521236,N14;N17;N19,bus,3,False,False,meknes
+7737007268,Fassia Mabrouka,,33.901018,-5.51755,N14;N17;N19,bus,3,False,False,meknes
+7737007269,Terminus Hay Mly Ismail (Mosquée Anouar),,33.900457,-5.514957,N14;N17;N19,bus,3,False,False,meknes
+7737933087,L'Habitat,,33.896299,-5.505715,N14;N19;N26,bus,3,False,False,meknes
+7737933092,5ème Commissariat,,33.891965,-5.503612,N14;N19;N26;N7,bus,4,False,False,meknes
+7740629713,Terminus Bassatine,,33.89168,-5.500807,N14;N19;N26;N7,bus,4,False,False,meknes
+7740629714,Passage Bassatine,,33.898756,-5.509777,N14;N19;N26,bus,3,False,False,meknes
+7740629717,Mosquée Anouar,,33.900676,-5.515562,N14;N17;N19;N26,bus,4,False,False,meknes
+7740629720,Fassia Mabrouka,,33.901174,-5.517772,N14;N17;N19;N26,bus,4,False,False,meknes
+7740629723,Pharmacie Badr,,33.90212,-5.521271,N14;N17;N19;N26,bus,4,False,False,meknes
+7740629726,Bab Bouamayer,,33.894197,-5.55677,N14;N26,bus,2,False,False,meknes
+7740629729,Diour Jdad,,33.887841,-5.55285,N14;N26,bus,2,False,False,meknes
+7740629732,Bab Kasbah,,33.88493,-5.551277,N14;N26,bus,2,False,False,meknes
+7740629733,Bab Noqba,,33.883668,-5.546796,N14;N26,bus,2,False,False,meknes
+7740629736,Prefecture Meknès Ismailia,,33.882359,-5.543647,N14;N26,bus,2,False,False,meknes
+7740629744,Faculté De Lettre,,33.871295,-5.537928,N14;N16;N18,bus,3,False,False,meknes
+7740629747,Palais Ayyam Zamane,,33.867406,-5.53774,N14,bus,1,False,False,meknes
+7741431926,Qachla Hay Oued Dahab,,33.864243,-5.534462,N14,bus,1,False,False,meknes
+7741431929,Commune Urbaine Meknès,,33.862856,-5.533125,N14;N16;N18,bus,3,False,False,meknes
+7741431932,Mosquée Abou Bakr Siddik,,33.86132,-5.531929,N14,bus,1,False,False,meknes
+7741669546,Terminus EST Marjane,,33.856959,-5.578903,N20;N23;N26,bus,3,False,False,meknes
+7741710451,Terminus EST Marjane,,33.85658,-5.578883,N20;N26,bus,2,False,False,meknes
+7745269747,Terminus Boustane Ouislane,,33.904724,-5.481526,N5,bus,1,False,False,meknes
+7745309437,Terminus Boustane Ouislane,,33.904772,-5.481565,N5,bus,1,False,False,meknes
+7746479781,Label Gallery (Label Vie Carrefrour),,33.89278,-5.541827,N7;N9,bus,2,False,False,meknes
+7746498162,Sicome,,33.892716,-5.511887,N7,bus,1,False,False,meknes
+7746521988,Collége Bassatine,,33.892181,-5.506776,N7,bus,1,False,False,meknes
+7746521989,Sicome,,33.893019,-5.512689,N7,bus,1,False,False,meknes
+7746521990,Marché De Gros,,33.89321,-5.520329,N7,bus,1,False,False,meknes
+7746521991,Résidence Nouria,,33.892884,-5.52554,N7,bus,1,False,False,meknes
+7746521992,Café Point Bleu,,33.892545,-5.530779,N7,bus,1,False,False,meknes
+7746521993,Stade d’Honneur,,33.892116,-5.537673,N7,bus,1,False,False,meknes
+7746521994,Collége Moulay Youssef,,33.894131,-5.541849,N7;N9,bus,2,False,False,meknes
+7746627957,Boulangerie Salima,,33.904025,-5.483095,N5,bus,1,False,False,meknes
+7746627958,Boulangerie Salima,,33.904074,-5.483124,,bus,0,False,False,meknes
+7746627959,Pharmacie Al Boustane,,33.902356,-5.48673,N5,bus,1,False,False,meknes
+7746627960,Pharmacie Al Boustane,,33.902409,-5.486766,,bus,0,False,False,meknes
+7747290725,Terminus Ain Taoujdate,,33.94129,-5.203328,N6,bus,1,False,False,meknes
+7747349510,El Kharroub,,33.936188,-5.3144,N6,bus,1,False,False,meknes
+7747351025,Lot Al Qods,,33.942285,-5.207699,N6,bus,1,False,False,meknes
+7747351026,La Fontaine,,33.939923,-5.208945,N6,bus,1,False,False,meknes
+7747351027,La Grande Mosquée,,33.93881,-5.211031,N6,bus,1,False,False,meknes
+7747351028,Nouwayel,,33.938075,-5.213192,N6,bus,1,False,False,meknes
+7747351029,Dar Chabab,,33.937697,-5.215202,N6,bus,1,False,False,meknes
+7747351030,Entrée,,33.942786,-5.21784,N6,bus,1,False,False,meknes
+7747351031,Station Inov,,33.954716,-5.223859,N6,bus,1,False,False,meknes
+7747351032,M'haya,,33.978772,-5.244104,N6,bus,1,False,False,meknes
+7747351033,Maria,,33.972478,-5.25694,N6,bus,1,False,False,meknes
+7747351034,Ain Chkef,,33.963005,-5.276427,N6,bus,1,False,False,meknes
+7747398292,Olea Food,,33.929034,-5.351185,N6,bus,1,False,False,meknes
+7747398293,Oued Jdida وادي الجديدة,وادي الجديدة,33.921963,-5.369711,N6,bus,1,False,False,meknes
+7747431235,Rond Point Sébaàyoune,,33.920254,-5.387513,N24;N6,bus,2,False,False,meknes
+7747431236,El Aoura,,33.915599,-5.40827,N24;N6,bus,2,False,False,meknes
+7747436084,Vers Fès,,33.907587,-5.429167,N24;N6,bus,2,False,False,meknes
+7747464285,Giratoire Rabat - Fès,,33.89493,-5.45436,N24;N6,bus,2,False,False,meknes
+7747475740,Souaber,,33.893416,-5.465701,N24;N6,bus,2,False,False,meknes
+7747475741,Station ZIZ,,33.897315,-5.475616,N24;N6,bus,2,False,False,meknes
+7747475742,Aladin,,33.898679,-5.479069,N24;N6,bus,2,False,False,meknes
+7747475743,El Warayni,,33.899777,-5.481918,N24;N6,bus,2,False,False,meknes
+7747475744,Al Boustane,,33.901856,-5.48684,N24;N6,bus,2,False,False,meknes
+7756422149,Stade d’Honneur,,33.891862,-5.537954,N9,bus,1,False,False,meknes
+7756422150,Hôpital Militaire,,33.889775,-5.533775,N9,bus,1,False,False,meknes
+7756422151,Collège El Fechtali,,33.885511,-5.5356,N9,bus,1,False,False,meknes
+7756422152,Ain Maàza (Lycée Al Imam Ali),,33.883394,-5.536347,N16;N18;N22;N9,bus,4,False,False,meknes
+7756422153,Piscine Silm,,33.879007,-5.53295,N16;N18;N22;N9,bus,4,False,False,meknes
+7756422154,Zahwa,,33.872778,-5.530789,N22;N9,bus,2,False,False,meknes
+7756422155,Ludiparc,,33.868453,-5.525816,N22;N9,bus,2,False,False,meknes
+7756422156,Soria 1,,33.862513,-5.520218,N22;N9,bus,2,False,False,meknes
+7756422157,Soria 2,,33.859199,-5.517689,N22;N9,bus,2,False,False,meknes
+7756422158,Terminus Zouitina,,33.854988,-5.508098,N9,bus,1,False,False,meknes
+7756616243,Bab Lghoul,,33.882012,-5.571869,N11;N20;N23,bus,3,False,False,meknes
+7756616244,Souk Mabrouka,,33.879487,-5.573588,N11;N20;N23,bus,3,False,False,meknes
+7756616245,Sijilmassa,,33.873473,-5.575166,N11;N20;N23,bus,3,False,False,meknes
+7756616246,ISTA Route Agourai,,33.870242,-5.576381,N11;N20,bus,2,False,False,meknes
+7756616247,Café Black Iris,,33.863277,-5.576706,N11;N20,bus,2,False,False,meknes
+7756616248,Café Al Andalous,,33.862136,-5.57679,N11,bus,1,False,False,meknes
+7756616249,Café Souss,,33.863202,-5.572097,N11,bus,1,False,False,meknes
+7756616250,Jardin Marjane Sokna,,33.863899,-5.569172,N11,bus,1,False,False,meknes
+7756616251,Mosquée Marjane Sokna,,33.863485,-5.567109,N11,bus,1,False,False,meknes
+7757354894,Hôpital Mohamed V,,33.903801,-5.541498,RN12,bus,1,False,False,meknes
+7757507648,RADEEM,,33.879215,-5.568535,RN12,bus,1,False,False,meknes
+7757507649,Touarga (Boucherie Bouayad),,33.876286,-5.566208,RN12,bus,1,False,False,meknes
+7757507650,Touarga (Jardin 20 Août),,33.875074,-5.56378,RN12,bus,1,False,False,meknes
+7757507651,Mosquée Roua,,33.871794,-5.561177,RN12,bus,1,False,False,meknes
+7757507652,Laàouija,,33.869404,-5.558172,RN12,bus,1,False,False,meknes
+7757507653,Zitoune Swika,,33.8669,-5.554966,RN12,bus,1,False,False,meknes
+7757507654,Lycée Ibn Roumi,,33.866396,-5.552637,N21;RN12,bus,2,False,False,meknes
+7757507655,Zitoune Jbabra,,33.866111,-5.549548,N21;RN12,bus,2,False,False,meknes
+7757507656,Faculté Des Sciences,,33.867328,-5.54478,N21;N26;RN12,bus,3,False,False,meknes
+7757507657,La Touraine,,33.864435,-5.542778,N21;N26;RN12,bus,3,False,False,meknes
+7757507658,Kortoba قرطبة,قرطبة,33.862271,-5.545902,N21;N26;RN12,bus,3,False,False,meknes
+7757507659,Marjane,,33.86027,-5.548876,N11;N21;N26;RN12,bus,4,False,False,meknes
+7757507660,Terminus Baramila,,33.855309,-5.544686,,bus,0,False,False,meknes
+7757559633,Terminus Toulal,,33.879335,-5.60095,N17,bus,1,False,False,meknes
+7757559634,Borj Toulal,,33.88183,-5.597288,N17,bus,1,False,False,meknes
+7757559635,Poste Police Toulal,,33.883865,-5.594243,N17,bus,1,False,False,meknes
+7757559636,Mosquée Sefli Toulal,,33.88593,-5.592339,N17,bus,1,False,False,meknes
+7757559637,Bab Toulal,,33.887407,-5.591713,N17,bus,1,False,False,meknes
+7757559638,Faculté De Droit,,33.887983,-5.584589,N17,bus,1,False,False,meknes
+7757559639,Sidi Said,,33.890412,-5.578028,N17;N20,bus,2,False,False,meknes
+7757586425,Gare De Meknès (Al Omrane),,33.89858,-5.531967,N17,bus,1,False,False,meknes
+7757649006,Terminus Borj Machkok,,33.884686,-5.577535,N19,bus,1,False,False,meknes
+7757649007,Ecole Mohamed Ezzerktouni,,33.88463,-5.579871,N19,bus,1,False,False,meknes
+7757649008,Mosquée Al Khair,,33.885828,-5.578743,N19,bus,1,False,False,meknes
+7757649009,Lycée Hommane El Fetouaki,,33.887876,-5.576733,N19;N20,bus,2,False,False,meknes
+7757649010,Station Afriquia Sidi Said,,33.88945,-5.579625,N19;N20,bus,2,False,False,meknes
+7757649011,Usine Moulay Massaoud,,33.891284,-5.580467,N19,bus,1,False,False,meknes
+7757649012,Pharmacie Sidi Said,,33.89376,-5.582822,N19,bus,1,False,False,meknes
+7758088179,Hay Salam,,33.894584,-5.582553,N19,bus,1,False,False,meknes
+7758088180,Café Jbel Lahbib,,33.899843,-5.578908,N19,bus,1,False,False,meknes
+7758088181,Zerhounia,,33.902194,-5.579558,N19,bus,1,False,False,meknes
+7758088182,Mouqawama,,33.904094,-5.575984,N19,bus,1,False,False,meknes
+7758088183,Sidi Baba,,33.905341,-5.574007,N19,bus,1,False,False,meknes
+7761081050,Lycée Hommane El Fetouaki,,33.887817,-5.576798,N19;N20,bus,2,False,False,meknes
+7761086677,Wifaq,,33.898,-5.579723,N19,bus,1,False,False,meknes
+7761125104,Pharmacie Sidi Said,,33.893799,-5.582998,N19,bus,1,False,False,meknes
+7761263663,Al jazira,,33.874392,-5.558718,N21,bus,1,False,False,meknes
+7761263664,Zitoune Mosquée Al Houda,,33.870129,-5.555178,N21,bus,1,False,False,meknes
+7761263665,Cité Universitaire,,33.859598,-5.550947,N11;N21;N26,bus,3,False,False,meknes
+7761263666,Restaurant Al Madina,,33.85941,-5.55441,N21;N26,bus,2,False,False,meknes
+7761263667,Marjane 1,,33.858723,-5.556006,N21,bus,1,False,False,meknes
+7761263668,Mosquée Narjiss,,33.857196,-5.554127,N21,bus,1,False,False,meknes
+7761263669,Pharmacie Narjiss,,33.854001,-5.556275,N21,bus,1,False,False,meknes
+7761263670,Terminus Hay Naim,,33.854053,-5.557084,N21,bus,1,False,False,meknes
+7761430414,Lot Amine,,33.856011,-5.507725,N22,bus,1,False,False,meknes
+7761430415,Sidi Slimane Moul Lkifane,,33.840416,-5.466063,N22,bus,1,False,False,meknes
+7761430416,Agropolis,,33.834466,-5.453205,N22,bus,1,False,False,meknes
+7761430417,Oued Ouislane,,33.829537,-5.439851,N22,bus,1,False,False,meknes
+7761430418,Rond Point Haj Kaddour,,33.824414,-5.425424,N22,bus,1,False,False,meknes
+7761430419,Café Nakhil,,33.825913,-5.42414,N22,bus,1,False,False,meknes
+7761430420,Café Saàda,,33.828433,-5.422774,N22,bus,1,False,False,meknes
+7761430421,Terminus Haj Kaddour,,33.829653,-5.422107,N22,bus,1,False,False,meknes
+7762316791,Camelia 1,,33.874978,-5.577257,N23,bus,1,False,False,meknes
+7762316792,Camelia 2,,33.876393,-5.579258,N23,bus,1,False,False,meknes
+7762316793,Hammam Camelia,,33.875169,-5.58064,N23,bus,1,False,False,meknes
+7762316794,Collége Ibn Hazem,,33.871577,-5.583878,N23,bus,1,False,False,meknes
+7762316795,Jardin El Mansour,,33.869048,-5.583793,N23,bus,1,False,False,meknes
+7762316796,Ecole Ajraoui,,33.869564,-5.580228,N23,bus,1,False,False,meknes
+7762316797,Swika Mansour,,33.868372,-5.584227,N23,bus,1,False,False,meknes
+7762316798,Mosquée Mansour,,33.865728,-5.585689,N23,bus,1,False,False,meknes
+7762316799,Route Marjane 2,,33.862687,-5.586692,N23,bus,1,False,False,meknes
+7762316800,54-road,,33.861038,-5.585119,N23,bus,1,False,False,meknes
+7762316801,Usine De Tricotage,,33.860536,-5.581142,N23,bus,1,False,False,meknes
+7762316802,Café Aababou,,33.859972,-5.577928,N20;N23,bus,2,False,False,meknes
+7762316803,Marjane Supermarché,,33.855446,-5.580545,N23,bus,1,False,False,meknes
+7762582207,Souk Hébdomadaire,,33.901819,-5.367163,N24,bus,1,False,False,meknes
+7762582208,Terminus Sébaàyoune,,33.901736,-5.358545,N24,bus,1,False,False,meknes
+7762586856,Usine,,33.921092,-5.396395,N24;N6,bus,2,False,False,meknes
+7762586857,Sébaàyoune Entrée 1,,33.914665,-5.383232,N24,bus,1,False,False,meknes
+7762586858,Rond Point Principal Sébaàyoune,,33.902356,-5.377987,N24,bus,1,False,False,meknes
+7765433036,Terminus Zouitina,,33.855097,-5.508108,N9,bus,1,False,False,meknes
+7765433049,Arrêt 7765433049,,33.879007,-5.532836,N16;N18;N9,bus,3,False,False,meknes
+7767821214,Mosquée Marjane Sokna,,33.863571,-5.567126,N11,bus,1,False,False,meknes
+7767821217,Jardin Marjane Sokna,,33.863925,-5.568953,N11,bus,1,False,False,meknes
+7767821220,ISTA Route Agourai,,33.8702,-5.576302,N11;N20,bus,2,False,False,meknes
+7767821222,Bab Lghoul,,33.881967,-5.57178,N11;N20,bus,2,False,False,meknes
+7767847218,Florence,,33.863252,-5.576589,N11,bus,1,False,False,meknes
+7773812133,Marjane,,33.860218,-5.548787,N11;RN12,bus,2,False,False,meknes
+7773812136,Kortoba قرطبة,قرطبة,33.862204,-5.545832,RN12,bus,1,False,False,meknes
+7773812139,La Touraine,,33.864365,-5.542712,RN12,bus,1,False,False,meknes
+7773812142,Faculté Des Sciences,,33.867408,-5.544738,RN12,bus,1,False,False,meknes
+7773994840,Gendarmerie Royale,,33.900264,-5.537965,RN12,bus,1,False,False,meknes
+7773994841,Hôpital Mohamed V,,33.903851,-5.541409,RN12,bus,1,False,False,meknes
+7785592345,Faculté De Droit,,33.888076,-5.584588,N17,bus,1,False,False,meknes
+7785592348,Bab Toulal,,33.887492,-5.591728,N17,bus,1,False,False,meknes
+7785616097,Tribunal Administratif et Commercial,,33.902821,-5.532444,N17,bus,1,False,False,meknes
+7785616100,Gare De Meknès (Al Omrane),,33.898621,-5.532367,N17,bus,1,False,False,meknes
+7802044391,Arrêt 7802044391,,33.89995,-5.579068,N19,bus,1,False,False,meknes
+7803908881,Arrêt 7803908881,,33.885878,-5.574481,N20,bus,1,False,False,meknes
+7803908884,Arrêt 7803908884,,33.866194,-5.576879,N20,bus,1,False,False,meknes
+7803917385,Arrêt 7803917385,,33.861833,-5.57724,N20,bus,1,False,False,meknes
+7803991365,Arrêt 7803991365,,33.858881,-5.578234,N20,bus,1,False,False,meknes
+7803991366,Arrêt 7803991366,,33.862302,-5.576947,N20,bus,1,False,False,meknes
+7803991374,Arrêt 7803991374,,33.863509,-5.576498,N20,bus,1,False,False,meknes
+7803991377,Arrêt 7803991377,,33.866071,-5.576908,N20,bus,1,False,False,meknes
+7803991380,Arrêt 7803991380,,33.878445,-5.573736,N20,bus,1,False,False,meknes
+7804042799,Arrêt 7804042799,,33.883606,-5.571253,N20,bus,1,False,False,meknes
+7804042802,Arrêt 7804042802,,33.885781,-5.574246,N20,bus,1,False,False,meknes
+7817966148,Agdal 1,,33.878744,-5.542383,N26,bus,1,False,False,meknes
+7817966151,Agdal 2,,33.877005,-5.544106,N26,bus,1,False,False,meknes
+7817966154,Hippodrome,,33.874005,-5.547057,N26,bus,1,False,False,meknes
+7817966157,Pharmacie des nobles,,33.859317,-5.55731,N11;N26,bus,2,False,False,meknes
+7817966160,Route Marjane Sokna,,33.85921,-5.560819,N26,bus,1,False,False,meknes
+7817966163,Riad Zitoune,,33.859013,-5.567058,N26,bus,1,False,False,meknes
+7817966166,ENSAM,,33.85886,-5.572037,N26,bus,1,False,False,meknes
+7817966169,Dar Talib,,33.858746,-5.57566,N26,bus,1,False,False,meknes
+7817966172,Café Aababou,,33.858665,-5.578038,N26,bus,1,False,False,meknes
+7821102231,Arrêt 7821102231,,33.942353,-5.207647,N6,bus,1,False,False,meknes
+7821102232,Arrêt 7821102232,,33.940184,-5.216495,N6,bus,1,False,False,meknes
+7821102233,Arrêt 7821102233,,33.978849,-5.244172,N6,bus,1,False,False,meknes
+7821102234,وادي الجديدة,وادي الجديدة,33.922035,-5.369711,N6,bus,1,False,False,meknes
+7821102235,Arrêt 7821102235,,33.92056,-5.385963,N6,bus,1,False,False,meknes
+7821102236,Arrêt 7821102236,,33.893322,-5.464324,N6,bus,1,False,False,meknes
+7821102237,Station ZIZ,,33.897321,-5.475416,N6,bus,1,False,False,meknes
+7821102238,Arrêt 7821102238,,33.898745,-5.479032,N6,bus,1,False,False,meknes
+7821102239,Arrêt 7821102239,,33.899867,-5.481875,N6,bus,1,False,False,meknes
+7821102240,Arrêt 7821102240,,33.901928,-5.486801,N6,bus,1,False,False,meknes
+8308369916,Gare De Meknes,,33.898565,-5.53211,,bus,0,False,False,meknes
+8364875981,Arrêt 8364875981,,33.899568,-5.523999,,bus,0,False,False,meknes
+8510969280,Bab Jiaf,,34.054638,-4.986182,2;4,bus,2,True,False,meknes
+8511580887,Arrêt 8511580887,,34.036464,-5.001904,16;17;4,bus,3,False,False,meknes
+8511580888,Arrêt 8511580888,,34.036573,-5.001743,16;17;4,bus,3,False,False,meknes
+8511580889,Derb Sidi Boujida,,34.066881,-4.966882,,bus,0,False,False,meknes
+8511580890,Arrêt 8511580890,,34.037858,-4.996711,,bus,0,False,False,meknes
+8520737709,Café al alam,,34.040483,-5.008948,16;4,bus,2,False,False,meknes
+8520737712,Oued fes,,34.059606,-5.038838,4,bus,1,False,False,meknes
+8520737713,Café al alam,,34.040349,-5.00906,16;4,bus,2,False,False,meknes
+8520737716,Av Chefchaouni,,34.042945,-4.99666,4,bus,1,False,False,meknes
+8520771718,Marjane Agdal,,34.054346,-5.03644,4,bus,1,False,False,meknes
+8520771719,Av Chefchaouni,,34.042963,-4.996803,4,bus,1,False,False,meknes
+8520771720,Oued fes,,34.059434,-5.039002,4,bus,1,False,False,meknes
+8538595203,Ain Allah,,34.039691,-5.140542,43,bus,1,False,False,meknes
+8538617532,Douyet,,34.033873,-5.102602,43,bus,1,False,False,meknes
+8538617543,Douyet,,34.033632,-5.10224,43,bus,1,False,False,meknes
+8538963119,Oulad Aide,,34.06117,-5.148272,,bus,0,False,False,meknes
+8538963146,Douar Etallaha,,34.055431,-5.093665,,bus,0,False,False,meknes
+8539030333,Arrêt 8539030333,,34.063619,-4.985534,,bus,0,False,False,meknes
+8542752312,Station El Mizane,,34.03492,-4.998632,16;17,bus,2,False,False,meknes
+8542778917,Arrêt 8542778917,,34.013196,-5.007899,17,bus,1,False,False,meknes
+8542778949,Ain Chkef,,33.964018,-5.025958,17,bus,1,False,False,meknes
+8567065556,Lalla Amina,,34.038557,-4.997489,4,bus,1,False,False,meknes
+10025848620,Arrêt 10025848620,,34.230971,-4.009507,,bus,0,False,False,meknes
+10025848621,Arrêt 10025848621,,34.231031,-4.009749,,bus,0,False,False,meknes
+10110264270,Mellah,,33.890063,-5.570208,N5;RN12,bus,2,False,False,meknes
+10110264272,Bus stop 15 to Moulay Idriss,,33.899473,-5.553899,N15;N28,bus,2,False,False,meknes
+10110286159,network:wikidata=Q114727483,,33.857003,-5.546004,RN12,bus,1,False,False,meknes
+10110294892,Bus stop 15,,34.056897,-5.523064,N15,bus,1,False,False,meknes
+10110339451,Ain Karma,,33.974506,-5.577429,N15,bus,1,False,False,meknes
+10110339452,Ain Karma,,33.974496,-5.577656,N15,bus,1,False,False,meknes
+10110339453,Karienne (Saidia),,33.908463,-5.556542,N15;N28,bus,2,False,False,meknes
+10110339454,Karienne (Saidia),,33.908479,-5.55668,N15;N28,bus,2,False,False,meknes
+10110339455,Bus stop 28 Pharmacie L'Oum,,33.904554,-5.555409,N28,bus,1,False,False,meknes
+10110339456,Bus stop 28 Pharmacie L'Oum,,33.904364,-5.555685,,bus,0,False,False,meknes
+10110339457,Bus stop 28,,33.901355,-5.554141,N28,bus,1,False,False,meknes
+10110339458,Bus stop 28,,33.901396,-5.554423,N15;N28,bus,2,False,False,meknes
+10110339459,Ain Karma,,34.008651,-5.616722,,bus,0,False,False,meknes
+10110339460,Ain Karma,,34.008616,-5.616135,,bus,0,False,False,meknes
+10110354463,Café Assilm,,33.863203,-5.564964,N11,bus,1,False,False,meknes
+10110354464,Café Assilm,,33.862942,-5.565017,N11,bus,1,False,False,meknes
+10110354465,Basma 3,,33.86252,-5.562905,N11,bus,1,False,False,meknes
+10110354466,Basma 3,,33.862765,-5.562793,N11,bus,1,False,False,meknes
+10110354467,Pharmacie Al Azhar,,33.861296,-5.562286,N11,bus,1,False,False,meknes
+10110354468,Basma 4,,33.861392,-5.561962,N11,bus,1,False,False,meknes
+10110354469,Pharmacie des nobles,,33.859035,-5.558302,N11,bus,1,False,False,meknes
+10110354470,Cité Universitaire,,33.859491,-5.550767,N11,bus,1,False,False,meknes
+10111471551,Gendarmerie Royale,,33.88671,-5.539647,N16;N18,bus,2,False,False,meknes
+10111471553,maison de la culture,,33.893723,-5.548807,,bus,0,False,False,meknes
+10111540323,Zahwa,,33.873667,-5.535956,N16;N18,bus,2,False,False,meknes
+10111540324,Zahwa,,33.873675,-5.535739,N16;N18,bus,2,False,False,meknes
+10111540325,Terminus Café Laymouna,,33.84565,-5.523763,N16;N18,bus,2,False,False,meknes
+10111540326,Terminus Café Laymouna,,33.845612,-5.523461,N16;N18,bus,2,False,False,meknes
+10111540327,Zone Industriel (ziz),,33.851476,-5.526213,N16;N18,bus,2,False,False,meknes
+10111540328,Zone Industriel (ziz),,33.851401,-5.526458,N16;N18,bus,2,False,False,meknes
+10111540329,Sicar Auto(Douar Moussa),,33.854936,-5.52786,N16;N18,bus,2,False,False,meknes
+10111540330,Sicar Auto(Douar Moussa),,33.855089,-5.527597,N16;N18,bus,2,False,False,meknes
+10111540331,Usine de marbre,,33.860652,-5.530275,N16;N18,bus,2,False,False,meknes
+10111540332,Usine de marbre,,33.860612,-5.530584,N16;N18,bus,2,False,False,meknes
+11274835357,Arrêt 11274835357,,33.848961,-5.468387,,bus,0,False,False,meknes
+12879596806,مطحة توقف الحافلات النقل في آيت حسان,,33.49069,-4.027732,,bus,0,True,False,meknes
+14264516701,214,,34.008613,-4.978486,,bus,0,False,False,meknes
+14264516702,51 303,,34.009931,-4.97955,,bus,0,False,False,meknes
+14264517501,214,,34.008786,-4.978462,,bus,0,False,False,meknes
+14264517601,51 303,,34.010001,-4.979409,,bus,0,False,False,meknes
+14349257600,Arrêt 14349257600,,33.372013,-3.977071,,bus,0,False,False,meknes
+14405717601,Arrêt 14405717601,,34.056954,-5.523824,,bus,0,False,False,meknes
+8341781530,Arrêt 8341781530,,33.892942,-5.564722,N21;N3;N7,bus,3,False,False,meknes
+10111471554,Arrêt 10111471554,,33.892937,-5.548233,N16;N18;N22,bus,3,False,False,meknes
+5006122384,Arrêt 5006122384,,33.899371,-5.521002,N10;N24;N5;N6,bus,4,False,False,meknes
+6353164686,Arrêt 6353164686,,34.056861,-5.523176,N15,bus,1,False,False,meknes
+4990268886,Arrêt 4990268886,,34.061286,-4.952407,3,bus,1,False,False,meknes

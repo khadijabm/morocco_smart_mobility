@@ -1,0 +1,218 @@
+stop_id,stop_name,stop_name_ar,lat,lon,lines,modes,city
+110,Marrakech,,31.630631,-8.017179,,,oncf
+110_RAIL,Marrakech,,31.630426,-8.017667,,,oncf
+110_COACH,Marrakech,,31.630631,-8.017179,,,oncf
+120,Benguerir,,32.245754,-7.958554,,,oncf
+120_RAIL,Benguerir,,32.246282,-7.95893,,,oncf
+139,Settat,,32.993969,-7.62339,,,oncf
+139_RAIL,Settat,,32.994057,-7.623645,,,oncf
+140,Sidi El Aidi,,33.127217,-7.626336,,,oncf
+140_RAIL,Sidi El Aidi,,33.127043,-7.626278,,,oncf
+151,Tamdrost,,33.076542,-7.553263,,,oncf
+151_RAIL,Tamdrost,,33.076542,-7.553263,,,oncf
+153,Moualine El Oued,,33.007393,-7.480187,,,oncf
+153_RAIL,Moualine El Oued,,33.00739,-7.480191,,,oncf
+155,Ras El Ain,,32.978235,-7.39192,,,oncf
+155_RAIL,Ras El Ain,,32.978088,-7.392257,,,oncf
+159,Sidi Hajjaj,,32.911799,-7.266098,,,oncf
+159_RAIL,Sidi Hajjaj,,32.911559,-7.266433,,,oncf
+163,Mrizig,,32.846035,-7.097722,,,oncf
+163_RAIL,Mrizig,,32.845951,-7.097784,,,oncf
+167,Khouribga,,32.883824,-6.908981,,,oncf
+167_RAIL,Khouribga,,32.883637,-6.908527,,,oncf
+168,Sidi Rhazouani,,32.892077,-6.870248,,,oncf
+168_RAIL,Sidi Rhazouani,,32.892077,-6.870248,,,oncf
+171,El Goufaf,,32.919922,-6.721904,,,oncf
+171_RAIL,El Goufaf,,32.919916,-6.721917,,,oncf
+173,Oued Zem,,32.864656,-6.562978,,,oncf
+173_RAIL,Oued Zem,,32.864809,-6.562926,,,oncf
+183,Berrechid,,33.260494,-7.592116,,,oncf
+183_RAIL,Berrechid,,33.260525,-7.592362,,,oncf
+185,Ennouasser,,33.374268,-7.623807,,,oncf
+185_RAIL,Ennouasser,,33.374651,-7.623768,,,oncf
+187,Bouskoura,,33.461147,-7.652053,,,oncf
+187_RAIL,Bouskoura,,33.460698,-7.651249,,,oncf
+190,Aeroport Med V,,33.373877,-7.579649,,,oncf
+190_RAIL,Aeroport Med V,,33.373877,-7.579649,,,oncf
+191,Casa Oasis,,33.554817,-7.631641,,,oncf
+191_RAIL,Casa Oasis,,33.554817,-7.631641,,,oncf
+192,Facultes,,33.541287,-7.650071,,,oncf
+192_RAIL,Facultes,,33.541,-7.650149,,,oncf
+194,Ennassim,,33.517386,-7.658287,,,oncf
+194_RAIL,Ennassim,,33.517386,-7.658287,,,oncf
+200,Casa Voyageurs,,33.590131,-7.590102,,,oncf
+200_RAIL,Casa Voyageurs,,33.590467,-7.589582,,,oncf
+206,Casa Port,,33.599369,-7.612656,,,oncf
+206_RAIL,Casa Port,,33.598229,-7.611883,,,oncf
+213,Ain Sebaa,,33.608652,-7.524124,,,oncf
+213_RAIL,Ain Sebaa,,33.608742,-7.524411,,,oncf
+217,Mohammedia,,33.695653,-7.387769,,,oncf
+217_RAIL,Mohammedia,,33.695653,-7.387769,,,oncf
+221,Bouznika,,33.790423,-7.161696,,,oncf
+221_RAIL,Bouznika,,33.790036,-7.162494,,,oncf
+223,Skhirat,,33.854187,-7.03878,,,oncf
+223_RAIL,Skhirat,,33.854187,-7.03878,,,oncf
+227,Temara,,33.916953,-6.930016,,,oncf
+227_RAIL,Temara,,33.916953,-6.930016,,,oncf
+228,Rabat Riad,,33.964067,-6.882898,,,oncf
+228_RAIL,Rabat Riad,,33.96364,-6.88314,,,oncf
+229,Rabat Agdal,,34.001109,-6.857096,,,oncf
+229_RAIL,Rabat Agdal,,34.001427,-6.857109,,,oncf
+231,Rabat Ville,,34.01652,-6.835705,,,oncf
+231_RAIL,Rabat Ville,,34.015877,-6.837096,,,oncf
+237,Sale,,34.038536,-6.815537,,,oncf
+237_RAIL,Sale,,34.038746,-6.815038,,,oncf
+238,Sale Tabriquet,,34.052601,-6.805154,,,oncf
+238_RAIL,Sale Tabriquet,,34.051788,-6.805748,,,oncf
+250,Kenitra,,34.251629,-6.581961,,,oncf
+250_RAIL,Kenitra,,34.251629,-6.581961,,,oncf
+259,Sidi Yahia,,34.312002,-6.307743,,,oncf
+259_RAIL,Sidi Yahia,,34.31224,-6.307871,,,oncf
+261,Dar El Guedari,,34.429962,-6.103063,,,oncf
+261_RAIL,Dar El Guedari,,34.430023,-6.10297,,,oncf
+264,Sidi Slimane Medina,,34.269741,-5.922479,,,oncf
+264_RAIL,Sidi Slimane Medina,,34.269859,-5.921415,,,oncf
+303,Tanger Ville,,35.770577,-5.785686,,,oncf
+303_RAIL,Tanger Ville,,35.768942,-5.784357,,,oncf
+303_COACH,Tanger Ville,,35.770577,-5.785686,,,oncf
+310,Dalia,,35.661373,-5.821909,,,oncf
+310_RAIL,Dalia,,35.661526,-5.821598,,,oncf
+317,Asilah,,35.482347,-6.023543,,,oncf
+317_RAIL,Asilah,,35.483374,-6.023409,,,oncf
+318,Tnine Sidi Lyaman,,35.340405,-5.980485,,,oncf
+318_RAIL,Tnine Sidi Lyaman,,35.340893,-5.980569,,,oncf
+321,Tleta Rissana,,35.218993,-5.944775,,,oncf
+321_RAIL,Tleta Rissana,,35.219592,-5.944778,,,oncf
+325,El Ksar El Kebir,,35.010014,-5.906393,,,oncf
+325_RAIL,El Ksar El Kebir,,35.010542,-5.906341,,,oncf
+337,Souk El Arbaa,,34.68456,-5.998976,,,oncf
+337_RAIL,Souk El Arbaa,,34.684458,-5.99868,,,oncf
+339,Mechra Bel Ksiri,,34.577322,-5.961404,,,oncf
+339_RAIL,Mechra Bel Ksiri,,34.577657,-5.961578,,,oncf
+350,Sidi Kacem,,34.231368,-5.718632,,,oncf
+350_RAIL,Sidi Kacem,,34.231448,-5.71896,,,oncf
+362,Meknes Al Amir,,33.899695,-5.545609,,,oncf
+362_RAIL,Meknes Al Amir,,33.899411,-5.545203,,,oncf
+363,Meknes,,33.896794,-5.531882,,,oncf
+363_RAIL,Meknes,,33.896652,-5.530995,,,oncf
+363_COACH,Meknes,,33.896794,-5.531882,,,oncf
+365,Sebaa-aioun,,33.901876,-5.375067,,,oncf
+365_RAIL,Sebaa-aioun,,33.901602,-5.375438,,,oncf
+367,Ain-taoujdate,,33.934281,-5.213457,,,oncf
+367_RAIL,Ain-taoujdate,,33.934182,-5.213167,,,oncf
+380,Fes,,34.047331,-5.005321,,,oncf
+380_RAIL,Fes,,34.047264,-5.006545,,,oncf
+380_COACH,Fes,,34.047331,-5.005321,,,oncf
+406,Sidi Harazem,,34.038069,-4.872685,,,oncf
+406_RAIL,Sidi Harazem,,34.038243,-4.872575,,,oncf
+411,Ain Sbit,,34.059543,-4.781067,,,oncf
+411_RAIL,Ain Sbit,,34.059976,-4.781246,,,oncf
+413,Touabaa,,34.099743,-4.706338,,,oncf
+413_RAIL,Touabaa,,34.099827,-4.706072,,,oncf
+417,Matmata,,34.11665,-4.517263,,,oncf
+417_RAIL,Matmata,,34.11673,-4.517132,,,oncf
+423,Oued Amlil,,34.188447,-4.281629,,,oncf
+423_RAIL,Oued Amlil,,34.188553,-4.281787,,,oncf
+431,Taza,,34.232877,-4.008627,,,oncf
+431_RAIL,Taza,,34.233189,-4.007958,,,oncf
+437,Msoun,,34.238855,-3.730622,,,oncf
+437_RAIL,Msoun,,34.238683,-3.730555,,,oncf
+441,Guercif,,34.229377,-3.349385,,,oncf
+441_RAIL,Guercif,,34.229553,-3.349357,,,oncf
+451,Taourirt,,34.409089,-2.89816,,,oncf
+451_RAIL,Taourirt,,34.408645,-2.897973,,,oncf
+459,El Aioun,,34.583697,-2.51125,,,oncf
+459_RAIL,El Aioun,,34.583314,-2.511295,,,oncf
+463,Naima,,34.601185,-2.21884,,,oncf
+463_RAIL,Naima,,34.601185,-2.21884,,,oncf
+470,Beni-oukil,,34.628897,-2.052574,,,oncf
+470_RAIL,Beni-oukil,,34.629203,-2.052184,,,oncf
+490,Oujda,,34.679583,-1.924813,,,oncf
+490_RAIL,Oujda,,34.679808,-1.924767,,,oncf
+57,Safi,,32.285691,-9.243912,,,oncf
+57_RAIL,Safi,,32.285578,-9.244321,,,oncf
+610,El Jadida,,33.218566,-8.510584,,,oncf
+610_RAIL,El Jadida,,33.218566,-8.510584,,,oncf
+625,Azemmour Halte,,33.275205,-8.34321,,,oncf
+625_RAIL,Azemmour Halte,,33.275205,-8.34321,,,oncf
+662,Beni Nsar Ville,,35.26565,-2.930728,,,oncf
+662_RAIL,Beni Nsar Ville,,35.264114,-2.929902,,,oncf
+664,Nador Ville,,35.183977,-2.927975,,,oncf
+664_RAIL,Nador Ville,,35.185741,-2.927319,,,oncf
+666,Nador Sud,,35.16335,-2.959359,,,oncf
+666_RAIL,Nador Sud,,35.163299,-2.959227,,,oncf
+668,Selouane,,35.049717,-2.93957,,,oncf
+668_RAIL,Selouane,,35.049447,-2.939527,,,oncf
+670,Hassi Berkane,,34.868549,-2.903433,,,oncf
+670_RAIL,Hassi Berkane,,34.867843,-2.903937,,,oncf
+674,Melg El Ouidane,,34.571998,-3.020428,,,oncf
+674_RAIL,Melg El Ouidane,,34.571853,-3.020242,,,oncf
+730,Safi (suprat.),,32.284591,-9.247517,,,oncf
+740,Essaouira,,31.5109,-9.767101,,,oncf
+744,Agadir Tassila (suprat.),,30.386295,-9.513935,,,oncf
+745,Agadir (suprat.),,30.416502,-9.565763,,,oncf
+747,Inezgane (suprat),,30.360392,-9.527987,,,oncf
+750,Tiznit,,29.691839,-9.724402,,,oncf
+755,Bouizakarne,,29.173991,-9.715383,,,oncf
+757,Tata,,29.737254,-7.971067,,,oncf
+760,Guelmime,,29.005035,-10.04693,,,oncf
+761,Assa,,28.613079,-9.434144,,,oncf
+762,Zag,,28.022203,-9.296322,,,oncf
+77,Youssoufia,,32.24755,-8.53456,,,oncf
+77_RAIL,Youssoufia,,32.24754,-8.534809,,,oncf
+770,Tan Tan,,28.43939,-11.107,,,oncf
+772,El Argoub (supra),,23.559154,-15.899411,,,oncf
+774,Tichka (supra),,23.229,-16.085,,,oncf
+775,Tan Tan Port,,28.497164,-11.331064,,,oncf
+776,Lamhariz (supra),,22.057356,-16.745567,,,oncf
+778,Gargarate (supra),,21.364992,-16.960316,,,oncf
+780,Tarfaya,,27.938795,-12.924447,,,oncf
+785,Smara,,26.744173,-11.676606,,,oncf
+790,Laayoune,,27.131739,-13.174607,,,oncf
+791,Laayoune Port,,27.097154,-13.41357,,,oncf
+794,Boujdour,,26.124081,-14.475235,,,oncf
+796,Addakhla,,23.706751,-15.944362,,,oncf
+800,Beni-mellal,,32.336353,-6.35429,,,oncf
+806,Tetouan,,35.569557,-5.388025,,,oncf
+818,Khenifra (suprat.),,32.934147,-5.669181,,,oncf
+820,Mrirt (suprat.),,33.159958,-5.566196,,,oncf
+825,Ouarzazate,,30.924953,-6.927985,,,oncf
+826,Elkelaa Mgouna,,31.23698,-6.130103,,,oncf
+828,Boumalne,,31.350104,-5.979939,,,oncf
+830,Tinerhir,,31.520176,-5.532736,,,oncf
+832,Agdz (suprat.),,30.693579,-6.451091,,,oncf
+834,Zagora (suprat.),,30.327383,-5.838543,,,oncf
+840,Tinjdad,,31.50868,-5.034057,,,oncf
+844,Guelmima,,31.688227,-4.95671,,,oncf
+860,Errachidia (suprat.),,31.929844,-4.426801,,,oncf
+862,Erfoud (suprat.),,31.43516,-4.232452,,,oncf
+864,Rissani (suprat.),,31.281824,-4.267364,,,oncf
+870,Merzouga (suprat.),,31.098475,-4.017391,,,oncf
+888,Chefchaouen,,35.167206,-5.275861,,,oncf
+892,Fnideq (supra.),,35.839209,-5.361425,,,oncf
+893,Martil,,35.614494,-5.28772,,,oncf
+110_E1,Marrakech,,31.630627,-8.017036,,,oncf
+110_E2,Marrakech,,31.630516,-8.017544,,,oncf
+110_E3,Marrakech,,31.630466,-8.017527,,,oncf
+110_E4,Marrakech,,31.630422,-8.017511,,,oncf
+153_E1,Moualine El Oued,,33.007043,-7.480176,,,oncf
+153_E2,Moualine El Oued,,33.007036,-7.479961,,,oncf
+155_E1,Ras El Ain,,32.978279,-7.392,,,oncf
+155_E2,Ras El Ain,,32.9782,-7.392112,,,oncf
+159_E1,Sidi Hajjaj,,32.9118,-7.266134,,,oncf
+159_E2,Sidi Hajjaj,,32.911691,-7.266133,,,oncf
+163_E1,Mrizig,,32.8461,-7.097804,,,oncf
+163_E2,Mrizig,,32.846242,-7.097845,,,oncf
+173_E1,Oued Zem,,32.864672,-6.562921,,,oncf
+173_E2,Oued Zem,,32.864547,-6.563008,,,oncf
+200_E1,Casa Voyageurs,,33.590294,-7.590761,,,oncf
+229_E1,Rabat Agdal,,34.000591,-6.856644,,,oncf
+229_E2,Rabat Agdal,,34.000722,-6.856482,,,oncf
+229_E3,Rabat Agdal,,34.000458,-6.856808,,,oncf
+229_E4,Rabat Agdal,,34.001876,-6.85806,,,oncf
+229_E5,Rabat Agdal,,34.001996,-6.857915,,,oncf
+229_E6,Rabat Agdal,,34.001713,-6.858257,,,oncf
+231_E1,Rabat Ville,,34.016519,-6.835543,,,oncf
+363_E1,Meknes,,33.896882,-5.531887,,,oncf
+380_E1,Fes,,34.047063,-5.005194,,,oncf
+77_E1,Youssoufia,,32.247402,-8.53447,,,oncf

@@ -1,0 +1,53 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+5278778,32H,bus,L32H:Harhoura-Bab El Had,Harhoura,Bab El Had,ALSA Citybus RST,45.27,35,#E63946,rabat_sale/temara_sud
+5279026,32H,bus,L32H:Bab Lhad-Harhoura,Bab El Had,Harhoura,ALSA Citybus RST,33.98,35,#E63946,rabat_sale/temara_sud
+6149081,31,bus,L31:Bab El Had-Mers El Kheir,Avenue Hassan II (Bab El Had)Terminus,Mers El Kheir,ALSA Citybus RST,39.28,39,#E63946,rabat_sale/temara_sud
+7432228,31,bus,L31:Mers El Kheir-Bab El Had,Mers El Kheir,Avenue Hassan II (Bab El Had)Terminus,ALSA Citybus RST,50.16,41,#E63946,rabat_sale/temara_sud
+12949544,101,bus,L101:Hay Ennahda-Hay Fath,Hay Ennahda,Hay Fath,ALSA Citybus RST,26.57,36,#E63946,rabat_sale/temara_sud
+12951541,107,bus,L107:Bab El Had-Hay Fath,Bab Lhad,Hay Fath,ALSA Citybus RST,17.88,26,#E63946,rabat_sale/temara_sud
+12951805,104,bus,L104:mini parc-Hay Fath,mini parc,Hay Fath,ALSA Citybus RST,24.73,26,#E63946,rabat_sale/temara_sud
+12969262,308,bus,Ligne 308,Sidi Yahya,Annour,Alsa National Express,12.67,6,#E63946,rabat_sale/temara_sud
+12980789,306,bus,L306:Commune Essebbah-Maghreb El Arabi,Commune Essebah,El Maghreb el arabi,ALSA Citybus RST,63.67,35,#E63946,rabat_sale/temara_sud
+12980790,102,bus,L102:Z.Industrielle-Place D'Italie,Z.Industriele,Place d'Italie,ALSA Citybus RST,12.03,22,#E63946,rabat_sale/temara_sud
+13009984,303,bus,L303 : Ain Aouda - Tamesna - Maghreb al Arabi,Ain Aouda,Maghreb al Arabi,ALSA Citybus RST,75.97,43,#E63946,rabat_sale/temara_sud
+13011115,6,bus,L6:Hizb AL Istiklal-Marché de gros Témara,Hizb AL Istiklal,Marché de Gros Témara,ALSA Citybus RST,20.62,44,#0c20ff,rabat_sale/temara_sud
+13020058,8,bus,L8 : Ain Aouda-Bab El Had,Ain Aouda,Hizb AL Istiklal,ALSA Citybus RST,56.73,40,#E63946,rabat_sale/temara_sud
+13020380,7,bus,L7:Marché de gros Témara-Bab El Had,Marché de gros Témara,Avenue Hassan II (Bab El Had)Terminus,ALSA Citybus RST,33.99,37,#f87f00,rabat_sale/temara_sud
+14660883,6,bus,L6:Marché de gros temara-Hizb AL Istiklal,Marché de gros temara,Hizb AL Istiklal,ALSA Citybus RST,20.59,45,#0c20ff,rabat_sale/temara_sud
+14660977,7,bus,L7:Bab El Had-Marché de gros temara,Avenue Hassan II (Bab El Had)Terminus,Marché de gros temara,ALSA Citybus RST,17.93,37,#f87f00,rabat_sale/temara_sud
+14663820,8,bus,L8:Bab El Had-Ain Aouda,Hizb AL Istiklal,Ain Aouda,ALSA Citybus RST,57.14,39,#E63946,rabat_sale/temara_sud
+14664282,101,bus,L101:Hay Fath-Hay Ennahda,Hay Fath,Hay Ennahda,ALSA Citybus RST,26.15,36,#E63946,rabat_sale/temara_sud
+14664698,102,bus,L102:Place D'Italie-Z.Industrielle,Place D'Italie,Z.Industrielle,ALSA Citybus RST,18.14,23,#E63946,rabat_sale/temara_sud
+14667676,104,bus,L104:Hay Fath-mini parc,,,ALSA Citybus RST,20.59,24,#E63946,rabat_sale/temara_sud
+14667848,107,bus,L107:Hay Fath-Bab El Had,,,ALSA Citybus RST,17.76,23,#E63946,rabat_sale/temara_sud
+14669023,303,bus,L303:El Maghreb Arabi-Ain Aouda,,,ALSA Citybus RST,66.8,44,#E63946,rabat_sale/temara_sud
+14669395,306,bus,L306:El Maghreb Arabi-Commune Essebbah,,,ALSA Citybus RST,69.68,38,#E63946,rabat_sale/temara_sud
+14669501,306B,bus,L306B:El Maghreb Arabi-Hay Fath(Skhirat),El Maghreb Arabi,Hay Fath(Skhirat),ALSA Citybus RST,68.48,35,#E63946,rabat_sale/temara_sud
+14669502,306B,bus,L306B:Hay Fath(Skhirat)-Maghreb Arabi,Hay El Fath,El Maghreb Arabi,ALSA Citybus RST,52.16,34,#E63946,rabat_sale/temara_sud
+14670810,106,bus,L106:Hay Fath-Abdelmoumen,Hay Fath,Abdelmoumen,ALSA Citybus RST,21.05,21,#E63946,rabat_sale/temara_sud
+14670811,106,bus,L106:Abdelmoumen-Hay Fath,Abdelmoumen,Hay Fath,ALSA Citybus RST,20.74,22,#E63946,rabat_sale/temara_sud
+14670929,108,bus,L108:Hay Ennahda-Abdelmoumen,Hay Ennahda,Abdelmoumen,ALSA Citybus RST,9.94,17,#E63946,rabat_sale/temara_sud
+14670930,108,bus,L108:Abdelmoumen-Hay Ennahda,Abdelmoumen,Hay Ennahda,ALSA Citybus RST,10.62,19,#E63946,rabat_sale/temara_sud
+14671852,9,bus,L9:Gare Routiere Agdal-Karia,Gare Routiere Agdal,Hssayen,ALSA Citybus RST,42.53,37,#a019e5,rabat_sale/temara_sud
+14672257,30,bus,L30:Gare Rabat agdal-Wifaq,Gare Rabat agda,Tribunal de prem. Instance(Al Wifak),ALSA Citybus RST,28.17,32,#E63946,rabat_sale/temara_sud
+14672258,30,bus,L30:Wifaq-Gare Rabat agdal,Tribunal de prem. Instance(Al Wifak),Gare Rabat agdal,ALSA Citybus RST,27.76,29,#E63946,rabat_sale/temara_sud
+14672369,33,bus,L33:Bab El Had-Plage de Skhirat,Avenue Hassan II (Bab El Had)Terminus,Plage de Skhirat,ALSA Citybus RST,63.55,48,#E63946,rabat_sale/temara_sud
+14672370,33,bus,L33:Plage de Skhirat-Bab El Had,Plage de Skhirat,Avenue Hassan II (Bab El Had)Terminus,ALSA Citybus RST,63.56,47,#E63946,rabat_sale/temara_sud
+14676180,37,bus,L37:Youssoufia-Ain Atik,Jardin Mini Parc (Youssoufia),Q. Indu. Ain Attiq,ALSA Citybus RST,54.89,38,#E63946,rabat_sale/temara_sud
+14676181,37,bus,L37:Ain Atik-Youssoufia,Q. Indu. Ain Attiq,Jardin Mini Parc (Youssoufia),ALSA Citybus RST,44.42,40,#E63946,rabat_sale/temara_sud
+14676182,37B,bus,L37B:Youssoufia-Massira,Jardin Mini Parc (Youssoufia),Moulay Ali Cherif,ALSA Citybus RST,11.31,22,#E63946,rabat_sale/temara_sud
+14676183,37B,bus,L37B:Massira-Youssoufia,Moulay Ali Cherif,Jardin Mini Parc (Youssoufia),ALSA Citybus RST,11.4,24,#E63946,rabat_sale/temara_sud
+14677599,40,bus,L40:Ain Aouda-C.OumAzza,Ain Aouda,C.OumAzza,ALSA Citybus RST,32.83,5,#E63946,rabat_sale/temara_sud
+14677600,40,bus,L40:C.OumAzza-Ain Aouda,C.OumAzza,Ain Aouda,ALSA Citybus RST,22.89,5,#E63946,rabat_sale/temara_sud
+14679618,34,bus,L34:Bab El Had-Ain Atik,Av. Hassan II (Bab El Had)Terminus,Q. Indu. Ain Attiq,ALSA Citybus RST,53.88,33,#E63946,rabat_sale/temara_sud
+14679619,34,bus,L34:Ain Atik-Bab El Had,Q. Indu. Ain Attiq,Av. Hassan II (Bab El Had)Terminus,ALSA Citybus RST,56.9,32,#E63946,rabat_sale/temara_sud
+14679620,35,bus,L35:El Maghreb el Arabi(Chiga)-Bab El Had,Av. Ibn Sina,Av. Hassan II (Bab El Had)Terminus,ALSA Citybus RST,27.12,34,#E63946,rabat_sale/temara_sud
+14679621,35,bus,L35:Bab El Had-El Maghreb Arabi(Chiga),AAv. Hassan II (Bab El Had)Terminus,Av. Ibn Sina,ALSA Citybus RST,14.97,30,#E63946,rabat_sale/temara_sud
+14679622,36,bus,L36:Bab El Had-El Maghreb Arabi(Chiga),Av. Hassan II (Bab El Had)Terminus,Av. Ibn Sina,ALSA Citybus RST,24.24,23,#E63946,rabat_sale/temara_sud
+14679623,36,bus,L36:El Maghreb Arabi(Chiga)-Bab El Had,,,ALSA Citybus RST,36.46,25,#E63946,rabat_sale/temara_sud
+14679624,38,bus,L38:Tamesna-Bab El Had,RESIDENCE TAWHID-V,AV HASSAN II BAB EL HED,ALSA Citybus RST,51.68,47,#E63946,rabat_sale/temara_sud
+14679625,38,bus,L38:Bab El Had-Tamesna,,,ALSA Citybus RST,44.89,49,#E63946,rabat_sale/temara_sud
+14683958,39,bus,L39:Clinique Ibn Sina-Annour,Clinique Ibn Sina,Annour,ALSA Citybus RST,56.3,43,#E63946,rabat_sale/temara_sud
+14683959,39,bus,L39:Annour-Clinique Ibn Sina,Annour,Clinique Ibn Sina,ALSA Citybus RST,60.14,43,#E63946,rabat_sale/temara_sud
+14863478,L903,bus,L903 :Sidi Moussa Ben Ali- Mohammédia Gare ONCF,Sidi Moussa Ben Ali,Mohammédia Gare ONCF,Casabus,24.4,27,#E63946,rabat_sale/temara_sud
+14863479,L903,bus,L903 : Mohammédia Gare ONCF-Sidi Moussa Ben Ali,Mohammédia Gare ONCF,Sidi Moussa Ben Ali,Casabus,24.08,26,#E63946,rabat_sale/temara_sud

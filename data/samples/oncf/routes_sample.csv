@@ -1,0 +1,3 @@
+route_id,line_ref,route_name,origin,destination,zone,mode,color,city
+10002_200_303,Al Boraq,Casa Voyageurs - Tanger Ville,,,oncf,bus,E82030,oncf
+1000_110_380,1000_110_380,Marrakech - Fes,,,oncf,bus,E9C900,oncf

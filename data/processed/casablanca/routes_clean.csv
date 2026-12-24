@@ -1,0 +1,7 @@
+route_id,line_ref,route_name,origin,destination,zone,mode,color,city
+T1,T1,Sidi Moumen-Lissasfa,,,casa_tramway,tram,EF7C00,casablanca
+T2,T2,Bernoussi-Ain Diab,,,casa_tramway,tram,FCE100,casablanca
+T3,T3,Casa Port-Hay Al Wahda,,,casa_tramway,tram,a8677d,casablanca
+T4,T4,Parc de la ligue arabe-Mohammed Erradi,,,casa_tramway,tram,5693c1,casablanca
+BW1,BW1,Omar AL Khayam-Salmia 2,,,casa_tramway,bus,05780F,casablanca
+BW2,BW2,Ouled Azzouz-Oulmes,,,casa_tramway,bus,50DC64,casablanca

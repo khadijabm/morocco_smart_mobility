@@ -1,0 +1,45 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+10220311,L30,bus,30 Bir Anzaran - Sidi Taibi - Oulad Sbita,,,Foughal Bus Kenitra,69.06,2,#E63946,kenitra
+14592230,L30,bus,30 Oulad Sbita-Bir Anzaran,,,Foughal Bus Kenitra,41.08,2,#E63946,kenitra
+14592716,L03,bus,03 Place Moulay Youssef-Ain Sbaa,,,Foughal Bus Kenitra,13.52,32,#E63946,kenitra
+14592717,L03,bus,03 Ain Sbaa-Place Moulay Youssef,,,Foughal Bus Kenitra,13.32,32,#E63946,kenitra
+14593158,L02,bus,02 Ain Ariss-Bir Rami(El Hencha),,,Foughal Bus Kenitra,29.41,77,#E63946,kenitra
+14593159,L02,bus,02 Bir Rami(El Hencha)-Ain Ariss,,,Foughal Bus Kenitra,27.05,73,#E63946,kenitra
+14595055,L04,bus,04 Hay Ouled Arfaa-Haddada,,,Foughal Bus Kenitra,24.7,78,#E63946,kenitra
+14595056,L04,bus,04 Haddada-Hay Ouled Arfaa,,,Foughal Bus Kenitra,16.39,78,#E63946,kenitra
+14595217,L05,bus,05 Hay Ouled Arfaa-Hay Ouled Oujih,,,Foughal Bus Kenitra,21.87,2,#E63946,kenitra
+14595218,L05,bus,05 Hay Ouled Oujih-Hay Ouled Arfaa,,,Foughal Bus Kenitra,23.0,2,#E63946,kenitra
+14595565,L01,bus,01 Ain Sebaa-Gare de Train,,,Foughal Bus Kenitra,12.62,4,#E63946,kenitra
+14595566,L01,bus,01 Gare de Train-Ain Sebaa,,,Foughal Bus Kenitra,12.59,2,#E63946,kenitra
+14596792,L06,bus,06 Cité Saknina-Facultés,,,Foughal Bus Kenitra,7.21,15,#E63946,kenitra
+14596793,L06,bus,06 Facultés-Cité Saknina,,,Foughal Bus Kenitra,4.37,14,#E63946,kenitra
+14596839,L07,bus,07 Hay Oulad Mbarek-Hay Lalla Meryem,,,Foughal Bus Kenitra,17.58,2,#E63946,kenitra
+14596840,L07,bus,07 Hay Lalla Meryem-Hay Oulad Mbarek,,,Foughal Bus Kenitra,17.31,48,#E63946,kenitra
+14596919,L08,bus,08 Hay Lalla Meryem-Hay El Haouzia,,,Foughal Bus Kenitra,14.82,17,#E63946,kenitra
+14596920,L08,bus,08 Hay El Haouzia-Hay Lalla Meryem,,,Foughal Bus Kenitra,18.73,17,#E63946,kenitra
+14599064,L32,bus,32 Ouled Bourahma-Facultés,Ouled Bourahma,Facultés,Foughal Bus Kenitra,33.8,37,#E63946,kenitra
+14599065,L32,bus,32 Facultés-Ouled Bourahma,Facultés,Ouled Bourahma,Foughal Bus Kenitra,56.9,39,#E63946,kenitra
+14599315,L34,bus,34 Sidi Allal Tazi-Facultés,,,Foughal Bus Kenitra,96.71,31,#E63946,kenitra
+14599316,L34,bus,34 Facultés-Sidi Allal Tazi,,,Foughal Bus Kenitra,57.78,32,#E63946,kenitra
+14599317,L33,bus,33 Facultés-Sidi Allal Tazi,,,Foughal Bus Kenitra,111.05,39,#E63946,kenitra
+14599318,L33,bus,33 Sidi Allal Tazi-Facultés,,,Foughal Bus Kenitra,86.66,6,#E63946,kenitra
+14599319,L17,bus,17 Hay Nkhakhsa-Facultés,,,Foughal Bus Kenitra,21.66,37,#E63946,kenitra
+14599320,L17,bus,17 Facultés-Hay Nkhakhsa,,,Foughal Bus Kenitra,21.28,39,#E63946,kenitra
+14599724,L11,bus,11 Hay Younes(Alliance)-Place Mohamed V,,,Foughal Bus Kenitra,14.65,54,#E63946,kenitra
+14599725,L11,bus,11 Place Mohamed V -Hay Younes(Alliance),,,Foughal Bus Kenitra,14.53,54,#E63946,kenitra
+14599887,L15,bus,15 Bassatine Haj Mansour-Salle Couverte Al Wahda,,,Foughal Bus Kenitra,8.96,32,#E63946,kenitra
+14599888,L15,bus,15 Salle Couverte Al Wahda-Bassatine Haj Mansour,,,Foughal Bus Kenitra,8.88,32,#E63946,kenitra
+14599965,L16,bus,16 Bassatine Haj Mansour-Hay Oulad oujih,,,Foughal Bus Kenitra,20.34,53,#E63946,kenitra
+14599966,L16,bus,16 Hay Oulad oujih-Bassatine Haj Mansour,,,Foughal Bus Kenitra,14.93,53,#E63946,kenitra
+14600115,L12,bus,12 Hay Younes(Alliance)-Bir Anzaren,Hay Younes(Alliance),Bir Anzaren,Foughal Bus Kenitra,25.63,58,#E63946,kenitra
+14600116,L12,bus,12 Bir Anzaren-Hay Younes(Alliance),Bir Anzaren,Hay Younes(Alliance),Foughal Bus Kenitra,25.06,60,#E63946,kenitra
+14600188,L13,bus,13 Bir Anzaren-Kasbat Mehdiya,,,Foughal Bus Kenitra,19.86,29,#E63946,kenitra
+14600189,L13,bus,13 Kasbat Mehdiya-Bir Anzaren,,,Foughal Bus Kenitra,20.08,30,#E63946,kenitra
+14600202,L14,bus,14 Facultés-Hay Oulad oujih,,,Foughal Bus Kenitra,16.16,36,#E63946,kenitra
+14600203,L14,bus,14 Hay Oulad oujih-Facultés,,,Foughal Bus Kenitra,11.96,39,#E63946,kenitra
+14601520,L09,bus,09 Place Mohamed V-Mehdiya,,,Foughal Bus Kenitra,15.82,31,#E63946,kenitra
+14601521,L09,bus,09 Mehdiya-Place Mohamed V,,,Foughal Bus Kenitra,21.83,32,#E63946,kenitra
+14601522,L10,bus,10 Mehdiya-Place Mohamed V,,,Foughal Bus Kenitra,21.59,29,#E63946,kenitra
+14601523,L10,bus,10 Place Mohamed V-Mehdiya,,,Foughal Bus Kenitra,21.29,28,#E63946,kenitra
+14671163,3,bus,L3:Sidi Taibi-Bab Chellah,Sidi Taibi,Bab Chellah,ALSA Citybus RST,25.05,40,#d86d00,kenitra
+14671164,3,bus,L3:Bab Chellah-Sidi Taibi,Bab Chellah,Sidi Taibi,ALSA Citybus RST,24.51,38,#d86d00,kenitra

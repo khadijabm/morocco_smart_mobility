@@ -1,0 +1,43 @@
+stop_id,stop_name,stop_name_ar,lat,lon,lines,modes,routes_count,has_shelter,has_bench,city
+260152119,Arrêt 260152119,,34.055428,-4.9744,19,bus,1,False,False,fes
+260152137,Arrêt 260152137,,34.06038,-4.972413,19,bus,1,False,False,fes
+1687718716,Place Jbari,,34.042762,-5.002024,17;19,bus,2,False,False,fes
+4133232700,50,,34.01602,-5.026897,,bus,0,False,False,fes
+4134130194,9,,34.059507,-4.981731,,bus,0,True,True,fes
+4134185228,50,,34.018566,-5.026395,,bus,0,False,False,fes
+4147847436,Rcif,,34.061626,-4.973137,19,bus,1,False,False,fes
+4268449126,Avenue Egypte,,34.044261,-5.002891,16;19;3,bus,3,False,False,fes
+4731214522,Oued Fes,,34.054528,-5.032836,,bus,0,False,False,fes
+4738025529,Kiosque bureau City bus,,34.041792,-5.000269,17;19,bus,2,False,False,fes
+4772587622,Fes cité bus,,34.023258,-4.996981,16,bus,1,False,False,fes
+4791831044,City Bus,,34.041192,-5.003512,16,bus,1,False,False,fes
+5184505021,Arrêt 5184505021,,34.061993,-4.972931,19,bus,1,False,False,fes
+5299233621,Arrêt 5299233621,,34.0323,-4.997304,16;17,bus,2,False,False,fes
+5306004022,La gare de Fes,,34.045483,-5.006189,16;43,bus,2,False,False,fes
+5585666921,フェズ駅前,,34.045384,-5.004431,16;19;43,bus,3,False,False,fes
+5750080321,Arrêt 5750080321,,34.037779,-5.002755,16;17;4,bus,3,False,False,fes
+5885873786,Arrêt 5885873786,,34.028712,-5.044023,,bus,0,False,False,fes
+7289273287,La gare de Fes,,34.04541,-5.004293,16;19;43,bus,3,False,False,fes
+7296431834,Arrêt 7296431834,,34.060256,-4.963993,,bus,0,False,False,fes
+7296431835,Arrêt 7296431835,,34.060214,-4.963964,,bus,0,True,False,fes
+7296431836,Arrêt 7296431836,,34.060163,-4.963926,,bus,0,True,False,fes
+8511580887,Arrêt 8511580887,,34.036464,-5.001904,16;17;4,bus,3,False,False,fes
+8511580888,Arrêt 8511580888,,34.036573,-5.001743,16;17;4,bus,3,False,False,fes
+8511580889,Derb Sidi Boujida,,34.066881,-4.966882,,bus,0,False,False,fes
+8511580890,Arrêt 8511580890,,34.037858,-4.996711,,bus,0,False,False,fes
+8520737709,Café al alam,,34.040483,-5.008948,16;4,bus,2,False,False,fes
+8520737712,Oued fes,,34.059606,-5.038838,4,bus,1,False,False,fes
+8520737713,Café al alam,,34.040349,-5.00906,16;4,bus,2,False,False,fes
+8520737716,Av Chefchaouni,,34.042945,-4.99666,4,bus,1,False,False,fes
+8520771718,Marjane Agdal,,34.054346,-5.03644,4,bus,1,False,False,fes
+8520771719,Av Chefchaouni,,34.042963,-4.996803,4,bus,1,False,False,fes
+8520771720,Oued fes,,34.059434,-5.039002,4,bus,1,False,False,fes
+8539030333,Arrêt 8539030333,,34.063619,-4.985534,,bus,0,False,False,fes
+8542752312,Station El Mizane,,34.03492,-4.998632,16;17,bus,2,False,False,fes
+8542778917,Arrêt 8542778917,,34.013196,-5.007899,17,bus,1,False,False,fes
+8567065556,Lalla Amina,,34.038557,-4.997489,4,bus,1,False,False,fes
+14264516701,214,,34.008613,-4.978486,,bus,0,False,False,fes
+14264516702,51 303,,34.009931,-4.97955,,bus,0,False,False,fes
+14264517501,214,,34.008786,-4.978462,,bus,0,False,False,fes
+14264517601,51 303,,34.010001,-4.979409,,bus,0,False,False,fes
+4990268886,Arrêt 4990268886,,34.061286,-4.952407,3,bus,1,False,False,fes

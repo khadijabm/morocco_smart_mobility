@@ -1,0 +1,1338 @@
+stop_id,stop_name,stop_name_ar,lat,lon,lines,modes,routes_count,has_shelter,has_bench,city
+25777629,Marstarkhouch,,35.778615,-5.832301,L17;L5,bus,2,False,False,tanger
+29829910,Mosquée Badr,,35.77032,-5.808449,L10;L12;L16;L2;L8;LI18;LI5,bus,7,False,False,tanger
+300391884,Mosquée Mowahidin,,35.785542,-5.831097,L10;L11;L4B;L9A,bus,4,False,False,tanger
+371690912,Mabrouk,,35.775229,-5.814066,L6;LI9,bus,2,False,False,tanger
+371690926,L6 Rue Fès,,35.777164,-5.814078,L6,bus,1,False,False,tanger
+371691318,Café Picasso,,35.770786,-5.812032,L10;L2;LI5,bus,3,False,False,tanger
+371695547,Rue Hollande,,35.77986,-5.81446,L6,bus,1,False,False,tanger
+371696891,Centre Santé Saïd Noussairi,,35.770119,-5.814493,L11;L12;L3;L6;L7;L9A;LI10;LI11;LI18;LI9,bus,10,False,False,tanger
+371708423,Bir El Ghazi,بئر الغازي,35.716934,-5.804394,L11;LI1;LI14;LI24;LI6,bus,5,False,False,tanger
+371708489,Zahra,,35.740658,-5.800098,L11;L27;L30;LI1;LI14;LI6,bus,6,False,False,tanger
+371727413,Ras Msallah,,35.780756,-5.816226,L14;L18;L6,bus,3,False,False,tanger
+371727499,Lycée Ibn Alkhatib,,35.773976,-5.816983,L10;L11;L12;L2;L3;L6;L7;L9A;LI10;LI11;LI5,bus,11,False,False,tanger
+371728192,Place Oued al Makhazine,,35.777227,-5.819735,L10;L11;L12;L2;L3;L7;L9A;LI10;LI11;LI5,bus,10,False,False,tanger
+371875464,Souk Drissiya,سوق الإدريسية,35.762998,-5.803542,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+371877948,BMCE,,35.75976,-5.802239,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+371880880,Hammam,,35.753464,-5.805448,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+372531086,Banque Populaire,,35.759583,-5.812886,L1;L1B;L27;L3;LI24,bus,5,False,False,tanger
+372568434,Palais des Institutions Italiennes,,35.786103,-5.82078,L17,bus,1,False,False,tanger
+372880931,Entrée de Bouhceine,,35.72618,-5.804018,L11;L30;LI1;LI14;LI24;LI6,bus,6,False,False,tanger
+373005862,Bir Chifa,,35.743205,-5.827739,L20;L20B;L7,bus,3,False,False,tanger
+373007723,Hôpital Kortobi,,35.789228,-5.819067,L17,bus,1,False,False,tanger
+376799663,R.Point El Moujahidine,,35.767286,-5.847016,L17,bus,1,False,False,tanger
+376801575,Cimitière Moujahidine,,35.773752,-5.841512,L17,bus,1,False,False,tanger
+378499690,Arrêt 378499690,,35.747614,-5.798584,L11;L20;L27;L30;LI1;LI14;LI6,bus,7,False,False,tanger
+378506788,Marché Centrale,,35.749105,-5.798622,L11;L20;L20B;L27;L30;LI1;LI14;LI6,bus,8,False,False,tanger
+378508712,Hay Al Haddad 2,حي الحداد 2,35.737323,-5.805316,L12;LI24,bus,2,False,False,tanger
+390400874,Hôtel de Ville,,35.766864,-5.805214,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+390400968,Pharmacie Ben Allal,,35.755537,-5.802338,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+421414881,Entree Sania,,35.782783,-5.759404,L14;L16;LI12;LI3;LI5,bus,5,False,False,tanger
+421414928,Ksar Diyafa,,35.772742,-5.775461,L14;L16;L20;L28;L8;LI12;LI3;LI5,bus,8,False,False,tanger
+421417613,Place Roudani,,35.775718,-5.800313,,bus,0,False,False,tanger
+421420419,Lamtafi,,35.788214,-5.824315,L17,bus,1,False,False,tanger
+421423009,Place Tafilalte,ساحة تافيلالت,35.757005,-5.810631,L1;L1B;L27;L3;LI24,bus,5,False,False,tanger
+421424190,Hawma Al Aouda,,35.746281,-5.807758,L12;L3;LI24,bus,3,False,False,tanger
+421424195,Qiramar,,35.750747,-5.809213,L12;L3;L7;LI24,bus,4,False,False,tanger
+421425869,Dar Tounsi,,35.751921,-5.80123,L11;L23;L27;LI1;LI14;LI6,bus,6,False,False,tanger
+421427547,Hammam Hay Essalem,,35.74459,-5.807137,L12;L3;LI24,bus,3,False,False,tanger
+423749964,Instituut Pastuer,,35.788442,-5.821271,L17,bus,1,False,False,tanger
+423750080,Café Hafa,,35.790068,-5.82139,L17,bus,1,False,False,tanger
+424019040,Place Mozart,ساحة موتسارت,35.771872,-5.796185,L13;L16;L2;L28;L8;LI13;LI18;LI4;LI9,bus,9,False,False,tanger
+572499015,Mosquee Mohamed V,,35.781186,-5.82119,L2,bus,1,False,False,tanger
+659996331,Pharmacie Camilia,,35.773075,-5.829386,L2,bus,1,True,True,tanger
+1023445259,La Zone Franche,المنطقة الحرة,35.715557,-5.910865,,bus,0,False,False,tanger
+1219712840,Croisement Jirari,,35.748426,-5.808437,,bus,0,False,False,tanger
+1219712859,Hammam Hay Essalem,,35.744526,-5.80741,L12;L3;LI24,bus,3,False,False,tanger
+1221226782,Cinéma Tarik,,35.753664,-5.809791,L23;L27;L7;LI14,bus,4,False,False,tanger
+1368148200,Place Oued al Makhazine,,35.777546,-5.818981,L10;L11;L12;L2;L3;L6;L7;L9A;LI10;LI11;LI5,bus,11,False,False,tanger
+1489996565,Sania,,35.780173,-5.758216,L14,bus,1,False,False,tanger
+1684537914,Shuttle To Tanger Med,,35.769374,-5.803221,,bus,0,True,False,tanger
+1708465093,Foret Rmilate,,35.787576,-5.865439,L5,bus,1,False,False,tanger
+1709247152,Hawmat Dzairi,,35.782123,-5.845528,L5,bus,1,False,False,tanger
+1860960592,Mesnana,,35.752678,-5.85136,L1B;L2;L21;L26;L2A,bus,5,False,False,tanger
+1862256493,Lycée Ibn Alkhatib,,35.773915,-5.817194,L10;L11;L12;L2;L3;L7;L9A;LI10;LI11;LI5,bus,10,False,False,tanger
+2156507852,Atacadao,,35.727463,-5.886503,LI10;LI11;LI17;LI18;LI19;LI2;LI8;LI9,bus,8,False,False,tanger
+2173742416,Haskouri,,35.769083,-5.762197,L14;L16;L20;L8;LI12;LI3;LI5,bus,7,False,False,tanger
+2564339553,Machlaoua Terminus,,35.722235,-5.729874,L23,bus,1,False,False,tanger
+2601974167,Arrêt 2601974167,,35.771275,-5.861171,L4,bus,1,False,False,tanger
+2623624844,Terminus Dradeb,,35.78694,-5.834884,L4B,bus,1,False,False,tanger
+2682220980,Hawmat Soussi,,35.731836,-5.802962,L11;L30;LI1;LI14;LI24;LI6,bus,6,False,False,tanger
+2792041450,Boukhalef2,,35.734767,-5.880486,L1;L1B;L2;L20,bus,4,False,False,tanger
+2823593769,Pocargil,,35.74073,-5.774309,L10;L13;L23;LI13;LI16;LI4;LI7,bus,7,False,False,tanger
+2985499868,Ghandouri,,35.787995,-5.754934,L16;LI12;LI3;LI5,bus,4,False,False,tanger
+3017357798,Z. I. Mghogha,,35.73636,-5.766412,L10;L13;L23;LI13;LI16;LI4;LI7,bus,7,False,False,tanger
+3633393372,Arrêt 3633393372,,35.783559,-5.814369,L4,bus,1,False,False,tanger
+3656277846,Place Medina,ساحة المدينة,35.775421,-5.810626,L6;LI9,bus,2,False,False,tanger
+3687261015,LI13 Station Somepi,,35.726814,-5.74773,L23;LI13;LI16;LI4;LI7,bus,5,False,False,tanger
+3968273394,LI24 Entrée Ain Mechlawa,,35.725919,-5.74185,L23;LI13;LI16;LI4;LI7,bus,5,False,False,tanger
+4040739497,Lycée Abi Bakr Razi,,35.768948,-5.811863,L12;L16;L8,bus,3,False,False,tanger
+4110533662,École L'Aouma,مدرسة العومة,35.714203,-5.80417,L11;LI1;LI14;LI24,bus,4,False,False,tanger
+4243613606,Aswak Assalam,,35.738985,-5.872945,L1B;L2;L21;L26;L2A,bus,5,True,True,tanger
+4243613650,Station Afriquia,,35.761276,-5.840177,L1B;L2;L26;L2A,bus,4,False,False,tanger
+4243613693,L2 Hopital Mohammed V,,35.777929,-5.827287,L2,bus,1,False,False,tanger
+4245276073,M'Nar,,35.816526,-5.747646,,bus,0,False,False,tanger
+4245276493,M'Nar Park,,35.810572,-5.739218,L16;LI12;LI3,bus,3,False,False,tanger
+4888598404,Cinéma Tarik,,35.753475,-5.809854,L23;L27;L7;LI14,bus,4,False,False,tanger
+4992531221,Cemetier Souani,,35.767103,-5.819303,L1B;L23;L26;L2A;L8;L9A;LI1;LI8,bus,8,False,False,tanger
+4992838303,École Sidi Mohamed Ibn Abdellah,,35.775624,-5.818242,L10;L11;L12;L2;L3;L6;L7;L9A;LI10;LI11;LI5,bus,11,False,False,tanger
+4992838304,École Sidi Mohamed Ibn Abdellah,,35.775455,-5.818334,L10;L11;L12;L2;L3;L7;L9A;LI10;LI11;LI5,bus,10,False,False,tanger
+4992838306,Résidence le Ziryab,,35.77216,-5.81456,L10;L11;L12;L3;L7;L9A,bus,6,False,False,tanger
+4993101338,Iberia إيبريا,إيبريا,35.784033,-5.822907,L10;L11;L12;L3;L7;L9A;LI10;LI11;LI5,bus,9,False,False,tanger
+4993628696,Place des Nations,,35.776375,-5.803782,L14;L18,bus,2,True,False,tanger
+4993640988,Hawmat Chouk,,35.758235,-5.792846,L10;L13;L18;LI13;LI16;LI4;LI7,bus,7,False,False,tanger
+4993658187,Souk Mghogha,,35.753755,-5.783295,L18,bus,1,False,False,tanger
+4993665830,2ème Station,,35.750156,-5.789277,,bus,0,False,False,tanger
+4993668721,Hawmat Chouk,,35.75822,-5.792553,L10;L13;L18;LI13;LI16;LI4;LI7,bus,7,False,False,tanger
+4993706521,Tribunal,,35.75315,-5.789996,L10;L13;L18;L23;LI13;LI16;LI4;LI7,bus,8,False,False,tanger
+4993749225,Tribunal,,35.753296,-5.789734,L10;L13;L18;L23;LI13;LI16;LI4;LI7,bus,8,False,False,tanger
+4993750466,Z. I. Mghogha,,35.736178,-5.766696,L10;L13;L23;LI13;LI16;LI4;LI7,bus,7,False,False,tanger
+4993785822,Entree Lehmam,,35.74575,-5.78316,L10;L13;L23;LI13;LI16;LI4;LI7,bus,7,False,False,tanger
+4994774772,Avenue de la Marche Verte,شارع المسيرة الخضراء,35.771926,-5.813578,,bus,0,False,False,tanger
+4994781087,Boukhalef Cite Universitaire,بوخالف,35.734352,-5.892531,L1;L1B;L2;L21;L30,bus,5,False,False,tanger
+4994781088,Boukhalef Cite Universitaire,بوخالف,35.734271,-5.892514,L1;L1B;L2;L21;L30;LI19,bus,6,False,False,tanger
+4994921082,Lycée Allal Al Fassi,,35.752177,-5.805298,L11;L23;L27;LI1;LI14;LI6,bus,6,False,False,tanger
+4994922721,Dar Tounsi,,35.75213,-5.801219,L11;L23;L27;LI1;LI14;LI6,bus,6,True,False,tanger
+4995303597,Atacadao,,35.727396,-5.885952,LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,7,False,False,tanger
+4997567875,Rue Fatima Zahra,,35.758298,-5.801863,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+4997932399,Résidence le Ziryab,,35.771983,-5.814782,L10;L11;L12;L3;L7;L9A,bus,6,False,False,tanger
+4998693565,Avenue Marrakech,,35.769054,-5.803701,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+4999152826,Mosquée Badr,,35.770522,-5.808646,L10;L12;L16;L2;L8;LI18;LI5,bus,7,False,False,tanger
+4999164789,Qiramar,,35.750739,-5.809501,L12;L3;L7;LI24,bus,4,False,False,tanger
+4999169013,R. Point Hay Salam,,35.741915,-5.805879,L12;L3,bus,2,False,False,tanger
+4999706714,Tanja El Balia,,35.771539,-5.768475,L14;L16;L20;L28;L8;LI12;LI3;LI5,bus,8,False,False,tanger
+4999834707,Café Picasso,,35.77095,-5.81201,L10;L2;LI5,bus,3,False,False,tanger
+4999834708,Nejma 2,,35.774956,-5.800418,L13;L18;LI5,bus,3,False,False,tanger
+4999834709,Nejma 2,,35.775026,-5.800622,L18;LI5,bus,2,False,False,tanger
+5000037824,Consulat d'Espagne,,35.780265,-5.823927,L17;L2;L5,bus,3,False,False,tanger
+5000305167,LI13 Station Somepi,,35.726626,-5.747646,L23;LI13;LI16;LI4;LI7,bus,5,False,False,tanger
+5288961549,Mrabet,,35.730238,-5.795858,L27,bus,1,False,False,tanger
+5353087321,Plaza Toros بلاصة توروس,بلاصة توروس,35.764942,-5.79774,L10;L18;LI13;LI16;LI4;LI7,bus,6,False,False,tanger
+5478134423,Banque Populaire,,35.772617,-5.79263,L13;L14;LI5,bus,3,False,False,tanger
+5574996061,Croisement Jirari,,35.748308,-5.808381,,bus,0,False,False,tanger
+5574996076,Hawma Al Aouda,,35.746238,-5.807993,L12;L3;LI24,bus,3,False,False,tanger
+5574996083,Croisement Jirari,,35.748465,-5.808889,L12;L3;L7;LI24,bus,4,False,False,tanger
+5574996085,Croisement Jirari,,35.748505,-5.808664,L12;L3;L7;LI24,bus,4,False,False,tanger
+5582157895,R. Point Hay Salam,,35.741858,-5.806121,L12;L3,bus,2,False,False,tanger
+6770156939,Maison des Jeunes,دار الشباب,35.781922,-5.817737,L14;L18;L5;L6,bus,4,False,False,tanger
+6771649558,Lycée Moulay Slimane,,35.775399,-5.838095,L17,bus,1,False,False,tanger
+6789049010,LI3-LI12 Talaa Lakrah,,35.817933,-5.710981,,bus,0,False,False,tanger
+6799834079,Iberia Severo,,35.780906,-5.820547,L10;L11;L12;L2;L3;L6;L7;L9A;LI10;LI11;LI5,bus,11,False,False,tanger
+6799834083,Iberia Severo,,35.780881,-5.820681,L10;L11;L12;L2;L3;L7;L9A;LI10;LI11;LI5,bus,10,False,False,tanger
+6801866261,Entrée de Mojhidine,,35.778841,-5.834347,L17,bus,1,False,False,tanger
+6802758137,Place Roudani,,35.775283,-5.800571,,bus,0,False,False,tanger
+6817292749,LI11   Casabarata,,35.766568,-5.824179,L1B;L23;L26;L2A;L8;L9A;LI1;LI8,bus,8,False,False,tanger
+6828024149,Hawma El Oued,حومة الوادي,35.770378,-5.759441,L14;L16;L20;L8;LI12;LI3;LI5,bus,7,False,False,tanger
+6837354529,Gare train,,35.76907,-5.78737,L20;L20B;L30,bus,3,False,False,tanger
+6840404106,Mosquee El Fath,,35.764635,-5.783211,L20;L20B;L30,bus,3,False,False,tanger
+6944385485,Gare Ferrovaire,,35.771748,-5.784708,AE;L13;L2;L20B;L30;LI12;LI13;LI18;LI3;LI4;LI9,bus,11,False,False,tanger
+6978024685,Trail Atlas,,35.763027,-5.838148,L1B;L2;L26;L2A,bus,4,False,False,tanger
+7271748886,Kitea,,35.724021,-5.89631,L9A;LI10;LI11;LI17;LI18;LI19;LI2;LI8;LI9,bus,9,False,False,tanger
+7271748887,Kitea,,35.724399,-5.896015,L9A;LI10;LI11;LI17;LI18;LI19;LI2;LI8;LI9,bus,9,False,False,tanger
+7482850577,Banque Populaire,,35.772765,-5.792422,L14;LI5,bus,2,False,False,tanger
+9918975048,Café Elmrabet,,35.734021,-5.888241,L1;L1B;L2;L20;LI19,bus,5,False,False,tanger
+9918975049,Immeuble Elmrabet,,35.733932,-5.883081,L1;L1B;L2,bus,3,False,False,tanger
+9918975050,Immeuble Elmrabet,,35.733897,-5.882364,L1;L1B;L2;L20;LI19,bus,5,False,False,tanger
+9918975051,Boukhalef1,,35.736772,-5.878188,L1;L1B;L2;L20,bus,4,False,False,tanger
+9918975052,Boukhalef1,,35.736745,-5.878544,L1;L1B;L2,bus,3,False,False,tanger
+9918975053,Boukhalef2,,35.734918,-5.880711,L1;L1B;L2,bus,3,False,False,tanger
+10049371901,Cinema Tarik,,35.75422,-5.810605,L1;L1B;L3;LI24,bus,4,False,False,tanger
+10049371902,Place Tafilalte,ساحة تافيلالت,35.756716,-5.810665,L1;L1B;L27;L3;LI24,bus,5,False,False,tanger
+10049409644,Mwadafin,,35.762767,-5.817696,L1;LI10;LI11;LI17;LI18;LI2;LI9,bus,7,False,False,tanger
+10049409645,Mwadafin,,35.762639,-5.817507,L1;LI10;LI11;LI17;LI18;LI2;LI9,bus,7,False,False,tanger
+10049409646,Ben Dibane,,35.759367,-5.826118,AE;L1;LI10;LI11;LI17;LI18;LI2;LI9,bus,8,False,False,tanger
+10049409647,Ben Dibane,,35.759108,-5.826111,AE;L1;LI10;LI11;LI17;LI18;LI2;LI9,bus,8,False,False,tanger
+10049409648,Marjane,,35.746034,-5.842781,AE;L1;L20;L20B;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,12,False,False,tanger
+10049409649,Marjane,,35.745888,-5.842574,AE;L1;L20;L20B;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,12,False,False,tanger
+10049409660,Coplexe Hassani,,35.73788,-5.855389,AE;L1;L20;L20B;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,12,True,True,tanger
+10049409661,Coplexe Hassani,,35.737647,-5.855279,AE;L1;L20;L20B;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,12,True,True,tanger
+10049409682,Riad Assalam,,35.734921,-5.864243,L1;L20;L9A;LI10;LI11;LI17;LI2;LI8;LI9,bus,9,False,False,tanger
+10049409683,Riad Assalam,,35.734858,-5.863656,L1;L20;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,10,False,False,tanger
+10049409790,Residence Al Moustakbal,,35.732996,-5.868315,L1;L20;L30;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,11,False,False,tanger
+10049409791,Residence Al Moustakbal,,35.733155,-5.868486,L1;L20;L30;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,11,False,False,tanger
+10049409793,Al Moustakbal,,35.731678,-5.873185,L1;L20;L30;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,11,False,False,tanger
+10049409794,Al Moustakbal,,35.731414,-5.873077,L1;L20;L30;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,11,False,False,tanger
+10049409795,Aswak Assalam,,35.737777,-5.87497,L1;L20;L30,bus,3,False,False,tanger
+10049409796,zemmouri 4,,35.73587,-5.87396,L1;L20;L30,bus,3,False,False,tanger
+10049409829,Azib Haj Kadour,,35.749893,-5.836956,L1;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,9,True,True,tanger
+10049409830,Azib Haj Kadour,,35.750152,-5.837017,L1;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,9,False,False,tanger
+10049409831,Residence Zemouri,,35.752068,-5.833514,L1;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,9,False,False,tanger
+10049409832,Residence Zemouri,,35.75214,-5.833701,L1;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,9,False,False,tanger
+10049902983,Charf,,35.771981,-5.793433,L13;L16;L2;L28;L8;LI13;LI18;LI4;LI9,bus,9,False,False,tanger
+10049902984,Charf,,35.771836,-5.793262,L16;L2;L28;L8;LI13;LI18;LI4;LI9,bus,8,False,False,tanger
+10049902986,Place Mozart,ساحة موتسارت,35.771692,-5.796024,L16;L2;L28;L8;LI13;LI18;LI4;LI9,bus,8,False,False,tanger
+10049966394,Riad Tétouan رياض تطوان,رياض تطوان,35.770401,-5.802208,L13;L16;L2;L28;L8;LI18;LI9,bus,7,False,False,tanger
+10049966395,Riad Tétouan رياض تطوان,رياض تطوان,35.770198,-5.802178,L16;L2;L28;L8;LI18;LI9,bus,6,False,False,tanger
+10049966548,Arrondisment,,35.775546,-5.828834,L2,bus,1,False,False,tanger
+10049966549,Abre Val Fleuri,,35.770581,-5.831396,L2,bus,1,False,False,tanger
+10049966550,Traiteur Rahal,,35.768494,-5.832769,L2,bus,1,False,False,tanger
+10049966551,Poste De Police,,35.765813,-5.834782,L1B;L2;L26;L2A,bus,4,False,False,tanger
+10049966552,Trail Atlas,,35.763171,-5.838282,L1B;L2;L26;L2A,bus,4,False,False,tanger
+10049966553,Station Afriquia,,35.761278,-5.84043,L1B;L2;L26;L2A,bus,4,False,False,tanger
+10049966554,Prison Tanger,,35.75899,-5.843249,L1B;L2;L26;L2A,bus,4,False,False,tanger
+10049966555,Prison Tanger,,35.759132,-5.843357,L1B;L2;L2A,bus,3,False,False,tanger
+10049966580,E.N.C.G.,,35.757135,-5.846509,L1B;L2;L26;L2A,bus,4,False,False,tanger
+10049966581,E.N.C.G.,,35.757307,-5.846638,L1B;L2;L26;L2A,bus,4,False,False,tanger
+10049966649,Mesnana,,35.752769,-5.85178,L1B;L2;L21;L26;L2A,bus,5,False,False,tanger
+10049966650,Maison de Press,,35.748792,-5.857555,L1B;L2;L21;L26;L2A,bus,5,False,False,tanger
+10049966651,Maison de Press,,35.749186,-5.857414,L1B;L2;L21;L26;L2A,bus,5,False,False,tanger
+10049966652,Stade Ibn Batouta,,35.746064,-5.861649,L1B;L2;L21;L26;L2A,bus,5,True,True,tanger
+10049966653,Stade Ibn Batouta,,35.745954,-5.861388,L1B;L2;L21;L26;L2A,bus,5,False,False,tanger
+10049998694,Iberia إيبريا,إيبريا,35.784117,-5.822742,L10;L11;L12;L14;L18;L3;L4;L4B;L6;L7;L9A;LI10;LI11;LI5,bus,14,False,False,tanger
+10049999120,El Bir,,35.743215,-5.865606,L1B;L2;L21;L26;L2A,bus,5,True,True,tanger
+10049999121,El Bir,,35.743314,-5.865889,L1B;L2;L21;L26;L2A,bus,5,False,False,tanger
+10049999174,Aswak Assalam,,35.739055,-5.874152,L1B;L2;L21;L26;L2A,bus,5,False,False,tanger
+10049999259,Café Elmrabet,,35.73419,-5.888137,L1;L1B;L2,bus,3,False,False,tanger
+10050072484,Castilla Bvd. Mly. Soulayman,,35.766539,-5.814258,L11;L16;L1B;L26;L27;L2A;L3;L7;LI1;LI10;LI11;LI16;LI17;LI18;LI2;LI24;LI6;LI7;LI9,bus,19,False,False,tanger
+10050072485,Castilla Bvd. Mly. Soulayman,,35.766682,-5.81405,L16;L1B;L26;L27;L2A;L3;L7;LI10;LI11;LI17;LI18;LI2;LI24;LI9,bus,14,False,False,tanger
+10050112031,Mosquee Mohamed V,,35.781321,-5.82122,L2,bus,1,False,False,tanger
+10050112033,Mosquee Mohamed V,,35.781604,-5.820029,L14;L17;L18;L4B;L5,bus,5,False,False,tanger
+10050112034,Mosquee Mohamed V,,35.781366,-5.820038,L17;L5,bus,2,False,False,tanger
+10050114657,Cimetière Chrétien,,35.78054,-5.842957,L21;L4B;L5,bus,3,False,False,tanger
+10050114658,Palais Royal 1,,35.791214,-5.848511,L5,bus,1,False,False,tanger
+10050114660,Palais Royal 2,,35.789417,-5.85188,L5,bus,1,False,False,tanger
+10052329521,Achnad,,35.738984,-5.831607,L6,bus,1,False,False,tanger
+10052329537,Pharmacie Makarim,,35.741139,-5.831202,L6,bus,1,False,False,tanger
+10052329539,Ecole 18 Novembre,,35.745163,-5.829952,L6,bus,1,False,False,tanger
+10052329548,Hawma Sedam,,35.74804,-5.829125,L6,bus,1,False,False,tanger
+10052329549,Hawma Sedam,,35.748099,-5.828786,L6,bus,1,False,False,tanger
+10052329553,Hôpital Mohammed VI,,35.751345,-5.829039,L6,bus,1,False,False,tanger
+10052329554,Dar Mouigna,,35.753911,-5.828138,L6,bus,1,False,False,tanger
+10052329555,Hôpital Mohammed VI,,35.75151,-5.829196,L6,bus,1,False,False,tanger
+10052329556,Ecole Imam Boukhari,مدرسة الإمام البخاري,35.75661,-5.824734,L6,bus,1,False,False,tanger
+10052329562,Pont Ben Diban,,35.758593,-5.822607,L6,bus,1,False,False,tanger
+10052329569,Hopital Italien,,35.784276,-5.821359,L14;L18;L4B;L6,bus,4,False,False,tanger
+10052493262,Ecole El Farabi,مدرسة الفارابي,35.748681,-5.813728,L7,bus,1,False,False,tanger
+10052493263,Ecole El Farabi,مدرسة الفارابي,35.748874,-5.813567,L7,bus,1,False,False,tanger
+10052493264,Amendis Bir Chifa,,35.746394,-5.816727,L7,bus,1,False,False,tanger
+10052493265,Amendis Bir Chifa,,35.74645,-5.816861,L7,bus,1,False,False,tanger
+10052493288,Ecole Bir Chifa,,35.743658,-5.818175,L20;L20B;L7,bus,3,False,False,tanger
+10052493315,Masjid Bani yussef,,35.743205,-5.820209,L20;L20B;L7,bus,3,False,False,tanger
+10052493318,Souika,,35.743003,-5.824326,L20;L20B;L7,bus,3,False,False,tanger
+10052493325,AttijariWafa Bank,,35.744776,-5.833046,L20;L20B;L7,bus,3,False,False,tanger
+10052493326,AttijariWafa Bank,,35.744621,-5.833256,L20;L20B;L7,bus,3,False,False,tanger
+10052493331,Hotel Ahlan,,35.747208,-5.839911,L20;L20B;L7,bus,3,False,False,tanger
+10052493332,Hotel Ahlan,,35.747126,-5.840193,L20;L20B;L7,bus,3,True,True,tanger
+10052523920,Bir Chifa,,35.743019,-5.827733,L20;L20B;L7,bus,3,False,False,tanger
+10052523922,Masjid Bani yussef,,35.743137,-5.820129,L20;L20B;L7,bus,3,False,False,tanger
+10052523923,Ecole Bir Chifa,,35.743563,-5.818075,L20;L20B;L7,bus,3,False,False,tanger
+10052523957,Hammam,,35.753641,-5.805359,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+10052523959,BMCE,,35.75973,-5.802011,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+10052523962,Hôtel de Ville,,35.766812,-5.805097,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+10052530995,Ain Hiyani,,35.785527,-5.828322,L10;L11;L4B;L9A,bus,4,False,False,tanger
+10052530996,Bmce,,35.78499,-5.824145,L10;L11;L4B;L9A,bus,4,False,False,tanger
+10052530997,Riad Tétouan,,35.769232,-5.802491,L10;L18;LI13;LI16;LI4;LI7,bus,6,False,False,tanger
+10052530998,Riad Tétouan,,35.76941,-5.802269,L10;L18;LI13;LI16;LI4;LI7,bus,6,False,False,tanger
+10052574127,Entree Mghoga,,35.748875,-5.786784,L10;L13;L18;L23;LI13;LI16;LI4;LI7,bus,8,False,False,tanger
+10052574128,Police Mghoga,,35.743927,-5.779358,L10;L13;L23;LI13;LI16;LI4;LI7,bus,7,False,False,tanger
+10052574129,Police Mghoga,,35.743801,-5.779573,L10;L13;L23;LI13;LI16;LI4;LI7,bus,7,False,False,tanger
+10052574131,Pocargil,,35.740863,-5.774171,L10;L13;L23;LI13;LI16;LI4;LI7,bus,7,False,False,tanger
+10053300200,Residence Amrah,,35.719471,-5.804698,L11;LI1;LI14;LI24;LI6,bus,5,False,False,tanger
+10053309860,Place Aouama,,35.737187,-5.801558,L11;L30,bus,2,False,False,tanger
+10053310241,Raimundo Lulio,,35.766985,-5.812853,L11;LI1;LI16;LI6;LI7,bus,5,False,False,tanger
+10053458366,Mrabet,,35.725465,-5.810411,L12,bus,1,False,False,tanger
+10053705092,Marjane Ikhlass Terminus,,35.725786,-5.755243,L13,bus,1,False,False,tanger
+10053705093,L13 Marjane Ikhlass,,35.728608,-5.757343,L13;L23;LI13;LI16;LI4;LI7,bus,6,False,False,tanger
+10053705094,LI4-LI24 Marjane Ikhlass,,35.728829,-5.757224,L13;L23;LI13;LI16;LI4;LI7,bus,6,False,False,tanger
+10053705095,El Azib,,35.732665,-5.765132,L13;L23;LI13;LI16;LI4;LI7,bus,6,False,False,tanger
+10053705096,El Azib,,35.732487,-5.765267,L13;L23;LI13;LI16;LI4;LI7,bus,6,False,False,tanger
+10053723830,Entree Lehmam,,35.745658,-5.783429,L10;L13;L23;LI13;LI16;LI4;LI7,bus,7,False,False,tanger
+10053954780,Hrarech1,,35.777175,-5.753385,L14,bus,1,False,False,tanger
+10054004012,Hotel Ibis,,35.77146,-5.782399,L14;L16;L20;L28;L8;LI12;LI3;LI5,bus,8,False,False,tanger
+10054004014,Nejma,,35.775181,-5.799907,AE;L14,bus,2,False,False,tanger
+10054004015,Nejma,,35.775303,-5.79973,AE;L14,bus,2,False,False,tanger
+10054004016,Hotel Rembrand,,35.779662,-5.808723,L14;L18,bus,2,False,False,tanger
+10054106582,Dchar M'nar,,35.808025,-5.730346,L16,bus,1,False,False,tanger
+10054106608,Entree M'nar,,35.809799,-5.737173,L16,bus,1,False,False,tanger
+10054106610,M'Nar Park,,35.809033,-5.739687,L16;LI12;LI3,bus,3,False,False,tanger
+10054106647,Cap Tingis,,35.802811,-5.744052,L16;LI12;LI3,bus,3,False,False,tanger
+10054106648,Cap Tingis,,35.802699,-5.743784,L16;LI12;LI3,bus,3,False,False,tanger
+10054106659,Force Auxilieres,,35.796608,-5.74667,L16;LI12;LI3,bus,3,False,False,tanger
+10054106660,Mrissate,,35.792529,-5.751378,L16;LI12;LI3;LI5,bus,4,False,False,tanger
+10059520245,Mesnana Terminus,,35.754185,-5.851278,L17,bus,1,False,False,tanger
+10059550959,Mosquee Rahma,,35.756825,-5.852635,L17;L21,bus,2,False,False,tanger
+10059550983,Pharmacie Al Moujahidine,,35.77776,-5.83658,L17,bus,1,False,False,tanger
+10059608604,L17 Cimetiere Marshan,,35.790641,-5.828112,L17,bus,1,False,False,tanger
+10059714014,Mghogha Sghira,,35.752349,-5.785718,L18,bus,1,False,False,tanger
+10059771802,R.Point Gzenaya,,35.706417,-5.908866,LI10;LI11;LI17;LI18;LI2;LI8,bus,6,False,False,tanger
+10059771803,R.Point Gzenaya,,35.706636,-5.909256,LI10;LI11;LI17;LI18;LI2;LI8,bus,6,False,False,tanger
+10059866028,La Zone Franche,,35.718066,-5.904212,L9A;LI10;LI11;LI17;LI18;LI19;LI2;LI8;LI9,bus,9,False,False,tanger
+10059866095,Doha,,35.729365,-5.880538,L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,8,False,False,tanger
+10059866096,Doha,,35.728994,-5.880794,L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,8,False,False,tanger
+10059866102,City Club,,35.739044,-5.850891,L1;L20;L20B;L9A;LI10;LI11;LI17;LI2;LI8;LI9,bus,10,False,False,tanger
+10059866103,City Club,,35.738826,-5.850719,L1;L20;L20B;L9A;LI10;LI11;LI17;LI18;LI2;LI8;LI9,bus,11,False,False,tanger
+10059866173,LI11Hatim Tai,,35.764863,-5.826603,L23;LI1,bus,2,False,False,tanger
+10061406873,Poste De Police,,35.765646,-5.834691,L1B;L2;L26;L2A,bus,4,False,False,tanger
+10061828542,Ecole Al Quds,,35.76452,-5.828933,L8;L9A;LI8,bus,3,False,False,tanger
+10061828545,LI11Hatim Tai,,35.765008,-5.826411,L23;LI1,bus,2,False,False,tanger
+10061828546,Ecole Fatima Ezzahrae,,35.763071,-5.831387,L8;L9A;LI8,bus,3,False,False,tanger
+10061828547,Rue Ibn Ardoune,,35.761716,-5.832266,L8;L9A;LI8,bus,3,False,False,tanger
+10061828548,Centrale Laiterie,,35.759239,-5.829824,L9A;LI8,bus,2,False,False,tanger
+10061828549,Centrale Laiterie,,35.759391,-5.8296,L9A;LI8,bus,2,False,False,tanger
+10061842429,R.Point Gzenaya,,35.70576,-5.908517,L9A,bus,1,False,False,tanger
+10062654975,L19 Amendis,,35.718584,-5.935124,,bus,0,False,False,tanger
+10062719944,Hawmat Chok Chantara,,35.759795,-5.783675,L20;L20B;L30,bus,3,False,False,tanger
+10062719949,Jardin Benkirane,,35.755539,-5.789073,L20;L20B;L30,bus,3,False,False,tanger
+10062719972,CTM,,35.751398,-5.790997,L20;L20B;L30,bus,3,False,False,tanger
+10062719973,Pharmacie Mernissi,,35.749839,-5.794124,L20;L20B;L30,bus,3,False,False,tanger
+10062719981,Al Quds,القدس,35.743077,-5.799537,,bus,0,False,False,tanger
+10062720008,R. Point Hay Salam,,35.741522,-5.806499,L20;L20B,bus,2,False,False,tanger
+10062720009,Jardin Gourziana,,35.741624,-5.812609,L20;L20B,bus,2,False,False,tanger
+10062720011,Gourziana,,35.742325,-5.812785,L20;L20B,bus,2,False,False,tanger
+10064145989,Terminus Dradeb,,35.787125,-5.834818,L4B,bus,1,False,False,tanger
+10064147486,L4- École 9 Avril,,35.784539,-5.838704,L21;L4B,bus,2,False,False,tanger
+10064147488,Cimetière Chrétien,,35.780522,-5.842745,L21;L4B;L5,bus,3,False,False,tanger
+10064147695,Hôtel Andalucia,,35.778517,-5.848106,L21;L4;L4B,bus,3,False,False,tanger
+10064147696,Masjid Uhud,,35.777309,-5.851978,L21;L4B,bus,2,False,False,tanger
+10064147698,Rond Point Boubana,,35.776249,-5.858472,L21;L4B,bus,2,False,False,tanger
+10064147699,Stade Cricket,,35.772746,-5.857112,L21,bus,1,False,False,tanger
+10064147710,Entree Irfane,,35.737356,-5.878764,L21;L30,bus,2,False,False,tanger
+10064147712,Al Irfane,,35.737415,-5.883199,L20;L21;L30,bus,3,False,False,tanger
+10064147714,Pharmacie Cap Spartel,,35.73724,-5.887668,L21;L30,bus,2,False,False,tanger
+10064147715,Pharmacie Cap Spartel,,35.737398,-5.887611,L20;L21;L30,bus,3,False,False,tanger
+10064243500,Ecole Tanja Al Alia,,35.754073,-5.817852,L23,bus,1,False,False,tanger
+10064245635,LI24 Entrée Ain Mechlawa,,35.726093,-5.741678,L23;LI13;LI16;LI4;LI7,bus,5,False,False,tanger
+10064298150,Ahammar,,35.743788,-5.883235,L26;L2A,bus,2,False,False,tanger
+10064298151,Mghayer,,35.746448,-5.887216,L26;L2A,bus,2,False,False,tanger
+10064298153,Grottes d'Hercule,,35.759558,-5.937893,L26,bus,1,False,False,tanger
+10065043577,Hawmat Fatima,,35.735808,-5.796162,L27,bus,1,False,False,tanger
+10065043594,Dchar El Aouama,الدشر العوامة,35.722058,-5.794849,L27,bus,1,False,False,tanger
+10065366609,Gare Routiere,,35.729279,-5.860668,L30,bus,1,False,False,tanger
+10065371365,Complexe Nour,,35.728648,-5.851989,L30;L6,bus,2,False,False,tanger
+10065371366,Complexe Nour,,35.728923,-5.852178,L30;L6,bus,2,False,False,tanger
+10065371422,Complexe Bayti,,35.729243,-5.846656,L30;L6,bus,2,False,False,tanger
+10065371423,Complexe Bayti,,35.729504,-5.846694,L30;L6,bus,2,False,False,tanger
+10065371424,R.Point Alharrarine,,35.727412,-5.84459,L30;L6,bus,2,False,False,tanger
+10065371425,R.Point Alharrarine,,35.727632,-5.844349,L30;L6,bus,2,False,False,tanger
+10065371488,Entree El Harrarine,,35.723897,-5.835065,,bus,0,False,False,tanger
+10065371489,Entree El Harrarine,,35.723707,-5.834831,,bus,0,False,False,tanger
+10065371532,Mrabet,,35.721233,-5.813242,L30,bus,1,False,False,tanger
+10065371533,Mrabet,,35.720985,-5.813316,L30,bus,1,False,False,tanger
+10065466590,Ahlan,,35.746134,-5.836958,L20;L20B,bus,2,False,False,tanger
+10065466591,Ahlan,,35.745877,-5.836906,L20;L20B;L7,bus,3,False,False,tanger
+10065495011,Castilla CNSS,,35.767826,-5.814012,L8,bus,1,False,False,tanger
+10065550279,Hawmat Jbala Terminus,,35.769152,-5.867595,L4B,bus,1,False,False,tanger
+10067757913,Mrissate,,35.792478,-5.751182,L16;LI12;LI3;LI5,bus,4,False,False,tanger
+10067815361,Sidi Hssain Terminus,,35.688387,-5.84144,LI1;LI9,bus,2,False,False,tanger
+10068896370,LI24 Petrofib,,35.682573,-5.717036,LI16;LI4;LI7,bus,3,False,False,tanger
+10068896371,LI24 Petrofib,,35.682742,-5.716808,LI16;LI4;LI7,bus,3,False,False,tanger
+10068896380,Centre Archivage,,35.695712,-5.727089,LI13;LI16;LI4;LI7,bus,4,False,False,tanger
+10068896381,Centre Archivage,,35.695535,-5.727364,LI13;LI16;LI4;LI7,bus,4,False,False,tanger
+10069192526,Afriqua Sidi Hssain,,35.692702,-5.823845,LI1;LI14;LI24,bus,3,False,False,tanger
+10069192527,Afriqua Sidi Hssain,,35.692644,-5.823565,LI1;LI14;LI24,bus,3,False,False,tanger
+10123537240,Avenue Marrakech,,35.76905,-5.803552,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+10123537242,Entree Sania,,35.782555,-5.75944,L14;L16;LI12;LI3;LI5,bus,5,False,False,tanger
+10123537243,Haskouri,,35.768915,-5.762177,L14;L16;L8;LI12;LI3;LI5,bus,6,False,False,tanger
+10123951099,Hôtel Andalucia,,35.778412,-5.847938,L21;L4;L4B,bus,3,False,False,tanger
+10123955047,Gare Routiere,,35.729431,-5.860497,L30,bus,1,False,False,tanger
+10186278918,Maison des Jeunes,,35.781896,-5.817559,L14;L17;L18;L5,bus,4,False,False,tanger
+10186278919,Parc Mediouna,,35.783507,-5.889821,L5,bus,1,False,False,tanger
+10186279017,Parc Mediouna,,35.783545,-5.889907,L5,bus,1,False,False,tanger
+12254020309,Aswak Assalam,,35.738439,-5.875762,L1;L20;L30,bus,3,False,False,tanger
+12254020314,Stop Bni Makada,,35.763844,-5.813012,L1,bus,1,False,False,tanger
+12254020315,Banque Populaire,,35.759606,-5.812803,L1;L1B;L27;L3;LI24,bus,5,False,False,tanger
+12254020317,Cinema Tarik,,35.754306,-5.81041,L1;L1B;L3;LI24,bus,4,False,False,tanger
+12254020320,Cemetier Souani,,35.767239,-5.819249,L1B;L23;L26;L2A;L8;L9A;LI1;LI8,bus,8,False,False,tanger
+12254020322,LI11   Casabarata,,35.766451,-5.824123,L1B;L23;L26;L2A;L8;L9A;LI1;LI8,bus,8,False,False,tanger
+12254020323,Adoha Val Flueri,,35.766703,-5.829985,L1B;L26;L2A,bus,3,False,False,tanger
+12254020324,Adoha Val Flueri,,35.766915,-5.82999,L1B;L26;L2A,bus,3,False,False,tanger
+12254020334,Zemmori 3,,35.740429,-5.86954,L1B;L2;L21;L26;L2A,bus,5,False,False,tanger
+12254020335,Zemmori 3,,35.740658,-5.869678,L1B;L2;L21;L26;L2A,bus,5,False,False,tanger
+12254868496,L17 Consulat d'Espagne,,35.780365,-5.823937,L17;L2;L5,bus,3,False,False,tanger
+12254868497,L2 Hopital Mohammed V,,35.777848,-5.827121,L2,bus,1,False,False,tanger
+12254868499,Pharmacie Camilia,,35.773123,-5.829512,L2,bus,1,False,False,tanger
+12254868500,Arrondisment,,35.775561,-5.82861,L2,bus,1,False,False,tanger
+12254909501,Abre Val Fleuri,,35.770509,-5.831297,L2,bus,1,False,False,tanger
+12254909502,Traiteur Rahal,,35.768478,-5.832579,L2,bus,1,False,False,tanger
+12254976118,pharmacy,,35.740332,-5.877969,L26;L2A,bus,2,False,False,tanger
+12254976120,Ahammar,,35.743691,-5.8833,L26;L2A,bus,2,False,False,tanger
+12254976122,Mghayer,,35.746172,-5.887259,L26;L2A,bus,2,False,False,tanger
+12254976123,Mghayer2,,35.747997,-5.892701,L26;L2A,bus,2,False,False,tanger
+12254976124,Mghayer2,,35.747857,-5.892822,L26;L2A,bus,2,False,False,tanger
+12254976125,Sed,,35.750417,-5.898389,L26;L2A,bus,2,False,False,tanger
+12254976126,Sed,,35.750158,-5.898339,L26;L2A,bus,2,False,False,tanger
+12254976127,Lbarzakh,,35.754316,-5.909668,L26;L2A,bus,2,False,False,tanger
+12254976128,Lbarzakh,,35.754672,-5.909931,L26;L2A,bus,2,False,False,tanger
+12254976129,Khandaghour,,35.753528,-5.904328,L26;L2A,bus,2,False,False,tanger
+12254976130,Khandaghour,,35.753362,-5.904459,L26;L2A,bus,2,False,False,tanger
+12254976131,Lmers,,35.755619,-5.917363,L26;L2A,bus,2,False,False,tanger
+12254976132,Lmers,,35.755857,-5.917145,L26;L2A,bus,2,False,False,tanger
+12254976133,Lmers2,,35.755565,-5.924112,L26;L2A,bus,2,False,False,tanger
+12254976134,Lmers2,,35.75587,-5.923999,L26;L2A,bus,2,False,False,tanger
+12254976135,R. Point Jbila,,35.757072,-5.930221,L26;L2A,bus,2,False,False,tanger
+12254976136,R. Point Jbila,,35.757372,-5.930232,L26;L2A,bus,2,False,False,tanger
+12254976138,Palais Jbila,,35.754252,-5.932827,L2A,bus,1,False,False,tanger
+12254976139,Palais Jbila,,35.75432,-5.93307,L2A,bus,1,False,False,tanger
+12254976140,Dar Jbila,,35.751552,-5.930847,L2A,bus,1,False,False,tanger
+12254976141,Dar Jbila,,35.751481,-5.930956,L2A,bus,1,False,False,tanger
+12254976142,Jbila 2,,35.748861,-5.929241,L2A,bus,1,False,False,tanger
+12254976143,Jbila 2,,35.748972,-5.929195,L2A,bus,1,False,False,tanger
+12254976144,Jbila Terminus,,35.747521,-5.927283,L2A,bus,1,False,False,tanger
+12254976145,Jbila Terminus,,35.747489,-5.927449,L2A,bus,1,False,False,tanger
+12255127754,Centre Santé Saïd Noussairi,,35.769954,-5.814258,L11;L12;L3;L6;L7;L9A;LI10;LI11;LI18;LI9,bus,10,False,False,tanger
+12255247225,Centre Accuile Iberia,,35.782221,-5.818137,L4B,bus,1,False,False,tanger
+12255247227,Bmce,,35.784961,-5.824171,L10;L11;L4B;L9A,bus,4,False,False,tanger
+12255247228,Ain Hiyani,,35.785463,-5.828347,L10;L11;L4B;L9A,bus,4,False,False,tanger
+12255247230,Mosquée Mowahidin,,35.785516,-5.831093,L10;L11;L4B;L9A,bus,4,False,False,tanger
+12255247232,L4- École 9 Avril,,35.78448,-5.838618,L21;L4B,bus,2,False,False,tanger
+12255247234,Masjid Uhud,,35.777179,-5.85182,L21;L4B,bus,2,False,False,tanger
+12255247235,Rond Point Boubana,,35.776068,-5.858499,L21;L4B,bus,2,False,False,tanger
+12255247236,Pharmacie Al Boustane,,35.776555,-5.860943,L4B,bus,1,False,False,tanger
+12255247237,Pharmacie Al Boustane,,35.776627,-5.860911,L4B,bus,1,False,False,tanger
+12255247238,Pharmacie Boubana,,35.774384,-5.860849,L4B,bus,1,False,False,tanger
+12255247239,Pharmacie Boubana,,35.774369,-5.860991,L4B,bus,1,False,False,tanger
+12255247240,Mosquee Arrahman,,35.773934,-5.863047,L4B,bus,1,False,False,tanger
+12255247241,Mosquee Arrahman,,35.774019,-5.863007,L4B,bus,1,False,False,tanger
+12255247242,Boubana1,,35.773795,-5.865747,L4B,bus,1,False,False,tanger
+12255247243,Boubana1,,35.773865,-5.865826,L4B,bus,1,False,False,tanger
+12255247244,Boubana2,,35.772733,-5.866517,L4B,bus,1,False,False,tanger
+12255247245,Boubana2,,35.772776,-5.866596,L4B,bus,1,False,False,tanger
+12255247246,Hawmat Jbala Terminus,,35.769113,-5.867708,L4B,bus,1,False,False,tanger
+12255396161,Clinique Iberia,,35.779945,-5.827672,L17;L5,bus,2,False,False,tanger
+12255396162,Clinique Iberia,,35.780072,-5.82769,L17;L5,bus,2,False,False,tanger
+12255396163,Marstarkhouch,,35.778494,-5.832181,L17;L5,bus,2,False,False,tanger
+12255440983,Hawmat Dzairi,,35.782129,-5.845391,L5,bus,1,False,False,tanger
+12255440984,Jbel Lkbir,,35.785075,-5.843773,L5,bus,1,False,False,tanger
+12255440985,Jbel Lkbir,,35.785106,-5.843896,L5,bus,1,False,False,tanger
+12255440986,Mosquée Mokraa,,35.787962,-5.842721,L5,bus,1,False,False,tanger
+12255440987,Mosquée Mokraa,,35.788045,-5.842881,L5,bus,1,False,False,tanger
+12255440988,Palais Royal 1,,35.791091,-5.848651,L5,bus,1,False,False,tanger
+12255440989,Palais Royal 2,,35.789351,-5.85174,L5,bus,1,False,False,tanger
+12255440991,Foret Rmilate,,35.787452,-5.865399,L5,bus,1,False,False,tanger
+12255440992,Masjid Al-Saud,,35.787584,-5.871493,L5,bus,1,False,False,tanger
+12255440993,Masjid Al-Saud,,35.787755,-5.871608,L5,bus,1,False,False,tanger
+12255440994,Ksar,,35.787605,-5.873851,L5,bus,1,False,False,tanger
+12255440995,Ksar,,35.787747,-5.873804,L5,bus,1,False,False,tanger
+12255440996,Donabo Gardens 1,,35.787781,-5.879724,L5,bus,1,False,False,tanger
+12255440997,Donabo Gardens 1,,35.787892,-5.879722,L5,bus,1,False,False,tanger
+12255440998,Donabo Gardens 2,,35.787783,-5.882877,L5,bus,1,False,False,tanger
+12255440999,Donabo Gardens 2,,35.787878,-5.882987,L5,bus,1,False,False,tanger
+12255441000,Donabo Gardens 3,,35.784385,-5.886673,L5,bus,1,False,False,tanger
+12255441001,Donabo Gardens 3,,35.784577,-5.88672,L5,bus,1,False,False,tanger
+12255441002,Mediouna2,,35.777585,-5.901579,L5,bus,1,False,False,tanger
+12255441003,Mediouna2,,35.777703,-5.901622,L5,bus,1,False,False,tanger
+12255441004,Mediouna1,,35.780121,-5.896637,L5,bus,1,False,False,tanger
+12255441005,Mediouna1,,35.780258,-5.896656,L5,bus,1,False,False,tanger
+12255441006,Entree Mediouna,,35.773275,-5.908424,L5,bus,1,False,False,tanger
+12255441007,Entree Mediouna,,35.773298,-5.908559,L5,bus,1,False,False,tanger
+12255441015,Ecole Mediouna,,35.770472,-5.909997,L5,bus,1,False,False,tanger
+12255441016,Ecole Mediouna,,35.770416,-5.909845,L5,bus,1,False,False,tanger
+12255751131,Castilla 3,,35.766819,-5.815361,L6,bus,1,False,False,tanger
+12255751132,Castilla 3,,35.766756,-5.815163,L6,bus,1,False,False,tanger
+12255751135,Lycée M. ben Ab. al Khattabi,,35.76524,-5.817455,,bus,0,False,False,tanger
+12255751136,Lycée M. ben Ab. al Khattabi,,35.765153,-5.817348,,bus,0,False,False,tanger
+12255751138,Nakhil,,35.762229,-5.819586,L6,bus,1,False,False,tanger
+12255751139,Nakhil,,35.762352,-5.819732,L6,bus,1,False,False,tanger
+12255751140,Pont Ben Diban,,35.758623,-5.822685,L6,bus,1,False,False,tanger
+12255751141,Ecole Imam Boukhari,مدرسة الإمام البخاري,35.756743,-5.824799,L6,bus,1,False,False,tanger
+12255751142,Dar Mouigna,,35.753839,-5.828285,L6,bus,1,False,False,tanger
+12255751144,Ecole 18 Novembre,,35.745269,-5.830077,L6,bus,1,False,False,tanger
+12255751145,Pharmacie Makarim,,35.741114,-5.831333,L6,bus,1,False,False,tanger
+12255751146,Achnad,,35.739102,-5.831708,L6,bus,1,False,False,tanger
+12255751147,Lycee Hassan 2,,35.737341,-5.833021,L6,bus,1,False,False,tanger
+12255751148,Lycee Hassan 2,,35.737312,-5.832936,L6,bus,1,False,False,tanger
+12255751162,Police Sidi Driss,,35.734143,-5.834633,L6,bus,1,False,False,tanger
+12255751163,Police Sidi Driss,,35.734246,-5.834769,L6,bus,1,False,False,tanger
+12255751164,Alharrarine,,35.731434,-5.837311,L6,bus,1,False,False,tanger
+12255751165,Alharrarine,,35.731365,-5.837169,L6,bus,1,False,False,tanger
+12255751166,Alharrarine 2,,35.729208,-5.840703,L6,bus,1,False,False,tanger
+12255751167,Alharrarine 2,,35.729301,-5.840799,L6,bus,1,False,False,tanger
+12255751168,R. Point Gare Routier,,35.728184,-5.857463,L30;L6,bus,2,False,False,tanger
+12255751169,R. Point Gare Routier,,35.728446,-5.857511,L30;L6,bus,2,False,False,tanger
+12255751174,Mosquee Saada,,35.723257,-5.860219,L6,bus,1,False,False,tanger
+12255751175,Mosquee Saada,,35.723324,-5.86035,L6,bus,1,False,False,tanger
+12255751176,Marche de Gros,,35.715497,-5.863615,L6,bus,1,False,False,tanger
+12255751177,Marche de Gros,,35.715537,-5.86385,L6,bus,1,False,False,tanger
+12255751178,Badriwen Terminus,,35.707892,-5.865288,L6,bus,1,False,False,tanger
+12255751179,Badriwen Terminus,,35.707855,-5.865406,L6,bus,1,False,False,tanger
+12256176686,Moulay Ismail,,35.76786,-5.806867,AE;L11;L7;LI1;LI16;LI6;LI7,bus,7,False,False,tanger
+12256176687,Moulay Ismail,,35.767666,-5.806719,AE;L11;L7;LI1;LI16;LI6;LI7,bus,7,False,False,tanger
+12256176689,Souk Drissiya,سوق الإدريسية,35.762933,-5.803732,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+12256176691,Rue Fatima Zahra,,35.758192,-5.801779,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+12256176693,Pharmacie Ben Allal,,35.755566,-5.802169,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+12256176694,Entree Fatima Zahra,,35.753662,-5.807782,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+12256176695,Entree Fatima Zahra,,35.753533,-5.807713,L11;L12;L7;LI1;LI6,bus,5,False,False,tanger
+12256176696,Cinéma Tarik,,35.753202,-5.810021,L12;L7,bus,2,False,False,tanger
+12256199015,College Ibn Tabit,كلية ابن ثابت,35.749136,-5.81644,L7,bus,1,False,False,tanger
+12256199016,College Ibn Tabit,كلية ابن ثابت,35.749172,-5.816585,L7,bus,1,False,False,tanger
+12256199017,Souika,,35.742887,-5.824327,L20;L20B;L7,bus,3,False,False,tanger
+12256297104,Sania Wikaia,,35.767347,-5.752164,,bus,0,False,False,tanger
+12256297105,Sania Wikaia,,35.767227,-5.752155,,bus,0,False,False,tanger
+12256297107,Hawma El Oued,حومة الوادي,35.770756,-5.759214,L14;L16;L20;L8;LI12;LI3;LI5,bus,7,False,False,tanger
+12256297108,Pharmacie Oued Sania,صيدلية وادي السانية,35.768973,-5.757626,L8,bus,1,False,False,tanger
+12256297109,Pharmacie Oued Sania,صيدلية وادي السانية,35.769069,-5.757489,L8,bus,1,False,False,tanger
+12256297110,Oued Sania,وادي السانية,35.767883,-5.754992,L8,bus,1,False,False,tanger
+12256297111,Oued Sania,وادي السانية,35.768082,-5.754961,L8,bus,1,False,False,tanger
+12256297113,Tanja El Balia,,35.771656,-5.768478,L14;L16;L20;L28;L8;LI12;LI3;LI5,bus,8,False,False,tanger
+12256297115,Ksar Diyafa,,35.772553,-5.775371,L14;L16;L20;L28;L8;LI12;LI3;LI5,bus,8,False,False,tanger
+12256297116,Hotel Ibis,,35.771309,-5.782508,L14;L16;L20;L28;L8;LI12;LI5,bus,7,False,False,tanger
+12256297119,Castilla CNSS,,35.767747,-5.81394,L12;L16;L8,bus,3,False,False,tanger
+12256297120,Castilla Poste,,35.767417,-5.81546,L23;L8;L9A;LI8,bus,4,False,False,tanger
+12256297121,Castilla Poste,,35.767512,-5.815476,L23;L8;L9A;LI8,bus,4,False,False,tanger
+12256297123,Ecole Al Quds,,35.764444,-5.828825,L8;L9A;LI8,bus,3,False,False,tanger
+12256297125,Ecole Fatima Ezzahrae,,35.763048,-5.831271,L8;L9A;LI8,bus,3,False,False,tanger
+12256297126,Rue Ibn Ardoune,,35.761722,-5.832085,L8;L9A;LI8,bus,3,False,False,tanger
+12256297127,Branes,,35.758619,-5.83277,L8,bus,1,False,False,tanger
+12256297128,Branes,,35.758654,-5.832933,L8,bus,1,False,False,tanger
+12256297129,Masaha,,35.756438,-5.833931,L8,bus,1,False,False,tanger
+12256297130,Masaha,,35.756587,-5.834004,L8,bus,1,False,False,tanger
+12256297131,Jarcom,,35.756367,-5.83568,L8,bus,1,False,False,tanger
+12256297132,Jarcom,,35.756249,-5.835741,L8,bus,1,False,False,tanger
+12256297133,Hammadi ameziane,,35.756494,-5.838333,L8,bus,1,False,False,tanger
+12256297134,Hammadi Ameziane,,35.756616,-5.838528,L8,bus,1,False,False,tanger
+12256297135,Residence Al Hambra,,35.755055,-5.840321,L8,bus,1,False,False,tanger
+12256297136,Residence Al Hambra,,35.755596,-5.840052,L8,bus,1,False,False,tanger
+12256297171,L'Kharba,,35.752436,-5.84399,L8,bus,1,False,False,tanger
+12256297172,L'Kharba,,35.752532,-5.844082,L8,bus,1,False,False,tanger
+12256297173,Doha Wafaa,,35.749111,-5.84725,L8,bus,1,False,False,tanger
+12256297174,Doha Wafaa,,35.749345,-5.847551,L8,bus,1,False,False,tanger
+12256308606,Residence Vertes,,35.746895,-5.850233,L8,bus,1,False,False,tanger
+12256308607,Residence Vertes,,35.747085,-5.85039,L8,bus,1,False,False,tanger
+12260939232,Terminus Dradeb,,35.785716,-5.834736,L10;L11;L21;L9A,bus,4,False,False,tanger
+12260939233,Terminus Dradeb,,35.785624,-5.834927,L10;L11;L21;L9A,bus,4,False,False,tanger
+12260939280,La Zone Franche,,35.718038,-5.904018,L9A;LI10;LI11;LI17;LI18;LI19;LI8;LI9,bus,8,False,False,tanger
+12260939281,Gzenaya Atlas,,35.710568,-5.905043,L9A;LI10;LI11;LI17;LI18;LI19;LI2;LI8;LI9,bus,9,False,False,tanger
+12260939282,Gzenaya Atlas,,35.71075,-5.905224,L9A;LI10;LI11;LI17;LI18;LI19;LI2;LI8;LI9,bus,9,False,False,tanger
+12260939284,R.Point Gzenaya,,35.705728,-5.908661,L9A,bus,1,False,False,tanger
+12261011006,Plaza Toros بلاصة توروس,بلاصة توروس,35.763869,-5.797056,L10;L18;LI13;LI16;LI4;LI7,bus,6,False,False,tanger
+12261011009,Hawma Chok1,,35.761464,-5.794802,L10;L13;L18;LI13;LI16;LI4;LI7,bus,7,False,False,tanger
+12261011010,Hawma Chok1,,35.761178,-5.79495,L10;L13;L18;LI13;LI16;LI4;LI7,bus,7,False,False,tanger
+12261011014,Entree Mghoga,,35.748718,-5.787051,L10;L13;L18;L23;LI13;LI16;LI4;LI7,bus,8,False,False,tanger
+12261096576,Lycée Allal Al Fassi,,35.752366,-5.805255,L11;L23;L27;LI1;LI14;LI6,bus,6,False,False,tanger
+12261096579,Marché Centrale,,35.749024,-5.798868,L11;L20;L20B;L27;L30;LI1;LI14;LI6,bus,8,False,False,tanger
+12261096583,Zahra,,35.740711,-5.800251,L11;L27;L30;LI1;LI14;LI6,bus,6,False,False,tanger
+12261096584,Place Aouama,,35.737087,-5.801418,L11;L27;L30;LI1;LI14;LI6,bus,6,True,False,tanger
+12261096586,Hawmat Soussi,,35.731888,-5.802678,L11;L30;LI1;LI14;LI24;LI6,bus,6,False,False,tanger
+12261096588,Entrée de Bouhceine,,35.726259,-5.804113,L11;L30;LI1;LI14;LI24;LI6,bus,6,False,False,tanger
+12261096589,Doha,,35.724007,-5.804853,L11;L30;LI1;LI14;LI24;LI6,bus,6,False,False,tanger
+12261096590,Doha,,35.723951,-5.805107,L11;L30;LI1;LI14;LI24;LI6,bus,6,False,False,tanger
+12261096593,Residence Amrah,,35.719483,-5.804861,L11;LI1;LI14;LI24;LI6,bus,5,False,False,tanger
+12261096596,École L'Aouma,مدرسة العومة,35.714313,-5.804386,L11;LI1;LI14;LI24,bus,4,False,False,tanger
+12261096597,Bir El Ghazi,بئر الغازي,35.71685,-5.804582,L11;LI1;LI14;LI24;LI6,bus,5,False,False,tanger
+12261125052,Ganboria 1,الكنبورية 1,35.70969,-5.805091,L11;LI1;LI14;LI24;LI6,bus,5,False,False,tanger
+12261125053,Ganboria 1,الكنبورية 1,35.709778,-5.805186,L11;LI1;LI14;LI24;LI6,bus,5,False,False,tanger
+12261125054,Ganboria 2,,35.708786,-5.808019,L11;LI1;LI14;LI24;LI6,bus,5,False,False,tanger
+12261125055,Ganboria 2,,35.708633,-5.808047,L11;LI1;LI14;LI24;LI6,bus,5,False,False,tanger
+12261125056,R.Point Al Yacout,,35.706894,-5.813289,L11;LI1;LI14;LI24;LI6,bus,5,False,False,tanger
+12261125057,R.Point Al Yacout,,35.706972,-5.813393,L11;LI1;LI14;LI24;LI6,bus,5,False,False,tanger
+12261125058,R.Point Chiriaa,,35.701934,-5.805705,L11;LI6,bus,2,False,False,tanger
+12261125059,R.Point Chiriaa,,35.701814,-5.805561,L11;LI6,bus,2,False,False,tanger
+12261125060,Chiriaa 1,,35.704392,-5.805285,L11,bus,1,False,False,tanger
+12261125061,Chiriaa 1,,35.704398,-5.805113,L11,bus,1,False,False,tanger
+12264449626,Parc Villa Harris,,35.778528,-5.761755,L14;L16;LI12;LI3;LI5,bus,5,False,False,tanger
+12264449627,Parc Villa Harris,,35.778625,-5.761966,L14;L16;LI5,bus,3,False,False,tanger
+12264613868,Hay Al Haddad 2,حي الحداد 2,35.737343,-5.805442,L12;LI24,bus,2,False,False,tanger
+12264613869,Haoumat Zoutia,,35.730574,-5.806681,L12,bus,1,False,False,tanger
+12264613870,Haoumat Zoutia,,35.73075,-5.806769,L12,bus,1,False,False,tanger
+12264613871,Talaa Zoutia,,35.733292,-5.805613,L12,bus,1,False,False,tanger
+12264613872,Talaa Zoutia,,35.733312,-5.805798,L12,bus,1,False,False,tanger
+12264613877,Hay Al Haddad 1,حي الحداد 1,35.739584,-5.805664,L12;LI24,bus,2,False,False,tanger
+12264613878,Hay Al Haddad 1,حي الحداد 1,35.739542,-5.805779,L12;LI24,bus,2,False,False,tanger
+12264613887,Hanae 2,,35.727337,-5.808277,L12,bus,1,False,False,tanger
+12264613888,Hanae 2,,35.72741,-5.80844,L12,bus,1,False,False,tanger
+12264613889,Mrabet,,35.725398,-5.810487,L12,bus,1,False,False,tanger
+12264617005,lycée Mourabitine,,35.727217,-5.813389,L12,bus,1,False,False,tanger
+12264617011,lycée Mourabitine,,35.727179,-5.813489,L12,bus,1,False,False,tanger
+12264617012,Amendis Dhar Kanfod,,35.729676,-5.813964,L12,bus,1,False,False,tanger
+12264617013,Amendis Dhar Kanfod,,35.729714,-5.813845,L12,bus,1,False,False,tanger
+12264617028,Pharmacie Al Machkouri,,35.732732,-5.815118,L12,bus,1,False,False,tanger
+12264617029,Pharmacie Al Machkouri,,35.732946,-5.815487,L12,bus,1,False,False,tanger
+12264617030,Lycee Ibn Yassine,,35.734811,-5.817241,L12,bus,1,False,False,tanger
+12264617031,Lycee Ibn Yassine,,35.734685,-5.817271,L12,bus,1,False,False,tanger
+12264617042,Souk El Mers,,35.735463,-5.819301,L12,bus,1,False,False,tanger
+12264617043,Souk El Mers,,35.735385,-5.819296,L12,bus,1,False,False,tanger
+12264617046,Pharmacie Maha (Terminus),,35.736459,-5.821734,L12,bus,1,False,False,tanger
+12264617047,Pharmacie Maha (Terminus),,35.736426,-5.821814,L12,bus,1,False,False,tanger
+12264862404,Commune Charf,,35.767526,-5.793603,L13,bus,1,False,False,tanger
+12264862405,Commune Charf,,35.76753,-5.793406,L13,bus,1,False,False,tanger
+12264919730,Ras Msallah,,35.780958,-5.816201,L14;L18,bus,2,False,False,tanger
+12264919731,Hotel Rembrand,,35.779794,-5.808677,L14;L18,bus,2,False,False,tanger
+12264919733,Place des Nations,,35.77679,-5.803922,L14;L18,bus,2,False,False,tanger
+12264929907,Sania,,35.780209,-5.758515,L14,bus,1,False,False,tanger
+12264929908,École Cherif Moh. Ameziane,,35.779396,-5.755744,L14,bus,1,False,False,tanger
+12264929909,École Cherif Moh. Ameziane,,35.779515,-5.755793,L14,bus,1,False,False,tanger
+12264929910,Hrarech1,,35.777021,-5.753407,L14,bus,1,False,False,tanger
+12264929911,Commune Sania,,35.775158,-5.749983,L14,bus,1,False,False,tanger
+12264929912,Commune Sania,,35.775055,-5.750082,L14,bus,1,False,False,tanger
+12264929925,Hrarech2,,35.774192,-5.747358,L14,bus,1,False,False,tanger
+12264929926,Hrarech2,,35.77435,-5.747457,L14,bus,1,False,False,tanger
+12264929927,Hrarech3 Terminus,,35.774066,-5.742178,L14,bus,1,False,False,tanger
+12264929928,Hrarech3 Terminus,,35.774189,-5.742176,L14,bus,1,False,False,tanger
+12266024594,Ghandouri,,35.787987,-5.754715,L16;LI12;LI3;LI5,bus,4,False,False,tanger
+12266024595,Force Auxilieres,,35.796606,-5.746401,L16;LI12;LI3,bus,3,False,False,tanger
+12266024625,Entree M'nar,,35.809955,-5.737098,L16,bus,1,False,False,tanger
+12266024626,Centre M'nar,,35.808618,-5.735461,L16,bus,1,False,False,tanger
+12266024627,Centre M'nar,,35.808712,-5.735431,L16,bus,1,False,False,tanger
+12266024628,Dchar M'nar,,35.807903,-5.730383,L16,bus,1,False,False,tanger
+12266024629,Dchar M'nar1,,35.808323,-5.732344,L16,bus,1,False,False,tanger
+12266024630,Dchar M'nar1,,35.808478,-5.73242,L16,bus,1,False,False,tanger
+12267655235,Lamtafi,,35.788259,-5.82415,L17,bus,1,False,False,tanger
+12267655237,Palais des Institutions Italiennes,,35.786165,-5.820619,L17,bus,1,False,False,tanger
+12267655243,Entrée de Mojhidine,,35.778964,-5.834349,L17,bus,1,False,False,tanger
+12267655244,Pharmacie Al Moujahidine,,35.777793,-5.836694,L17,bus,1,False,False,tanger
+12267677058,Lycée Moulay Slimane,,35.775281,-5.83785,L17,bus,1,False,False,tanger
+12267677060,Cimitière Moujahidine,,35.773693,-5.841394,L17,bus,1,False,False,tanger
+12267677064,R.Point El Moujahidine,,35.76717,-5.846961,L17,bus,1,False,False,tanger
+12267677065,Ecole Alpha,,35.768935,-5.844432,L17,bus,1,False,False,tanger
+12267677066,Ecole Alpha,,35.769041,-5.844579,L17,bus,1,False,False,tanger
+12267677067,Entree Kwacim,,35.767983,-5.850666,L17,bus,1,False,False,tanger
+12267677068,Entree Kwasim,,35.768138,-5.85065,L17,bus,1,False,False,tanger
+12267677069,Pharmacie Al Madina,,35.767198,-5.853113,L17,bus,1,False,False,tanger
+12267677070,Pharmacie Al Madina,,35.767396,-5.853257,L17,bus,1,False,False,tanger
+12267677071,R.Point Kwacim,,35.76513,-5.857061,L21,bus,1,False,False,tanger
+12267677072,R.Point Kwacim,,35.765185,-5.856822,L21,bus,1,False,False,tanger
+12267677079,Mosquee Oum Al Moum,,35.766477,-5.855113,L17,bus,1,False,False,tanger
+12267677080,Mosquee Oum Al Moum,,35.766593,-5.855174,L17,bus,1,False,False,tanger
+12267677083,Mosquee Rahma,,35.756775,-5.852826,L17;L21,bus,2,False,False,tanger
+12267677084,Mesnana Terminus,,35.754103,-5.851491,L17,bus,1,False,False,tanger
+12267677085,Mesnana Golf,,35.762333,-5.855325,L17;L21,bus,2,False,False,tanger
+12267677086,Mesnana Golf,,35.762285,-5.855586,L17;L21,bus,2,False,False,tanger
+12269078088,Pharmacie Taissir,,35.751975,-5.787188,L18,bus,1,False,False,tanger
+12269078089,Pharmacie Taissir,,35.751542,-5.787394,L18,bus,1,False,False,tanger
+12269078090,Mghogha Sghira,,35.752487,-5.785762,L18,bus,1,False,False,tanger
+12269078091,Souk Mghogha,,35.753812,-5.783389,L18,bus,1,False,False,tanger
+12269281145,Circo Malabata,,35.777066,-5.762306,L20,bus,1,False,False,tanger
+12269281146,Circo Malabata,,35.777101,-5.762506,L20;LI12;LI3,bus,3,False,False,tanger
+12269281149,R. Point Hay Salam,,35.741668,-5.806534,L20;L20B,bus,2,False,False,tanger
+12269281151,Pharmacie Mernissi,,35.749638,-5.79407,L20;L20B;L30,bus,3,False,False,tanger
+12269281153,CTM,,35.751407,-5.791201,L20;L20B;L30,bus,3,False,False,tanger
+12269281155,Jardin Benkirane,,35.75541,-5.789024,L20;L20B;L30,bus,3,False,False,tanger
+12269325806,Hawmat Chok Chantara,,35.759811,-5.783807,L20;L20B;L30,bus,3,False,False,tanger
+12269325822,Mosquee El Fath,,35.764616,-5.783372,L20;L20B;L30,bus,3,False,False,tanger
+12269325824,Gare Train,,35.769123,-5.787217,L20;L20B;L30,bus,3,False,False,tanger
+12269325825,Centre Accueille,,35.771335,-5.79028,L20;L20B;L30,bus,3,False,False,tanger
+12269325826,Centre Accueille,,35.771392,-5.790096,L20;L20B;L30,bus,3,False,False,tanger
+12269325899,Dar Tounsi,,35.751505,-5.799705,L20;L20B;L30,bus,3,False,False,tanger
+12269326082,Bouhkalef,,35.734665,-5.889912,L20,bus,1,False,False,tanger
+12269888260,Stade Cricket,,35.772835,-5.857384,L21,bus,1,False,False,tanger
+12269888548,Entree Irfane,,35.737108,-5.878835,L21;L30,bus,2,False,False,tanger
+12269888549,Al Irfane,,35.73718,-5.88303,L21;L30,bus,2,False,False,tanger
+12270931444,Casabarata 2,,35.762014,-5.823622,L23,bus,1,False,False,tanger
+12270931445,LI11   Casabarata,,35.761826,-5.823749,L23,bus,1,False,False,tanger
+12270931467,Pont Ben Diban,,35.75821,-5.821793,L23,bus,1,False,False,tanger
+12270931468,Pont Ben Diban,,35.758273,-5.821647,L23,bus,1,False,False,tanger
+12270931469,Ben Diban 2,بن ديبن 2,35.75525,-5.820569,L23,bus,1,False,False,tanger
+12270931470,Ben Diban 2,بن ديبن 2,35.755238,-5.820669,L23,bus,1,False,False,tanger
+12270931475,Ecole Tanja Al Alia,,35.753897,-5.817987,L23,bus,1,False,False,tanger
+12270932918,Cafe Rihan,,35.75307,-5.798588,L23,bus,1,False,False,tanger
+12270932919,Cafe Rihan,,35.753211,-5.79877,L23,bus,1,False,False,tanger
+12270932920,Cafe Salima,,35.755083,-5.795116,L23,bus,1,False,False,tanger
+12270932921,Cafe Salima,,35.755227,-5.795212,L23,bus,1,False,False,tanger
+12270932922,Cafe Algeciras,,35.75648,-5.792529,L23,bus,1,False,False,tanger
+12270932923,Cafe Algeciras,,35.756649,-5.792704,L23,bus,1,False,False,tanger
+12270933022,Machlaoua Terminus,,35.722116,-5.729831,L23,bus,1,False,False,tanger
+12270933023,Ain Mechlawa,,35.723893,-5.736353,L23,bus,1,False,False,tanger
+12270933024,Ain Mechlawa,,35.723704,-5.736463,L23,bus,1,False,False,tanger
+12271060173,pharmacy,,35.740158,-5.878026,L26,bus,1,False,False,tanger
+12271060227,Grottes d'Hercule,,35.75939,-5.93837,L26,bus,1,False,False,tanger
+12271060328,Cafe Hossein,,35.762987,-5.934392,L26,bus,1,False,False,tanger
+12271060329,Cafe Hossein,,35.762981,-5.934575,L26,bus,1,False,False,tanger
+12271060330,Plage Achkar,,35.767926,-5.933609,L26,bus,1,False,False,tanger
+12271060331,Plage Achkar,,35.76802,-5.933815,L26,bus,1,False,False,tanger
+12271060429,Ba Kacem,,35.773321,-5.931411,L26,bus,1,False,False,tanger
+12271060430,Ba Kacem,,35.77351,-5.93143,L26,bus,1,False,False,tanger
+12271060528,Mediouna Soufla,,35.76975,-5.917633,L26,bus,1,False,False,tanger
+12271060529,Mediouna Soufla,,35.769713,-5.917792,L26,bus,1,False,False,tanger
+12271060530,Playa Sol,,35.775367,-5.927934,L26,bus,1,False,False,tanger
+12271060531,Playa Sol,,35.775236,-5.928015,L26,bus,1,False,False,tanger
+12272014894,Hawmat Fatima,,35.735804,-5.795896,L27,bus,1,False,False,tanger
+12272014896,Mrabet,,35.730086,-5.795928,L27,bus,1,False,False,tanger
+12272014897,Mrabet Salam,,35.729044,-5.7926,L27,bus,1,False,False,tanger
+12272014898,Mrabet Salam,,35.729132,-5.79245,L27,bus,1,False,False,tanger
+12272014899,Khandaq El Ward,,35.728901,-5.787365,L27,bus,1,False,False,tanger
+12272014900,Khandaq El Ward,,35.728946,-5.78752,L27,bus,1,False,False,tanger
+12272014911,Hjar Sfar,,35.726184,-5.788667,L27,bus,1,False,False,tanger
+12272014912,Hjar Sfar,,35.726179,-5.788765,L27,bus,1,False,False,tanger
+12272014913,Hjar Sfar 2,,35.72476,-5.789225,L27,bus,1,False,False,tanger
+12272014914,Hjar Sfar 2,,35.724814,-5.789407,L27,bus,1,False,False,tanger
+12272014918,Commune Aouama,,35.720058,-5.790868,L27,bus,1,False,False,tanger
+12272014920,Commune Aouama,,35.719975,-5.790846,L27,bus,1,False,False,tanger
+12272014950,Khandaq Eddir,,35.72204,-5.792476,L27,bus,1,False,False,tanger
+12272014951,Khandaq Eddir,,35.722,-5.792579,L27,bus,1,False,False,tanger
+12272014953,Dchar El Aouama,الدشر العوامة,35.721934,-5.794803,L27,bus,1,False,False,tanger
+12272014954,Pharmacie Azhar Chifae,,35.720329,-5.797819,L27,bus,1,False,False,tanger
+12272014955,Pharmacie Azhar Chifae,,35.720244,-5.797781,L27,bus,1,False,False,tanger
+12272014956,Pont Dchar El Aouama,,35.718093,-5.802974,L27,bus,1,False,False,tanger
+12272014957,Pont Dchar El Aouama,,35.717868,-5.803007,L27,bus,1,False,False,tanger
+12272084200,Mrabet 2,,35.722187,-5.809508,L30,bus,1,False,False,tanger
+12272094301,Mrabet 2,,35.722027,-5.809439,L30,bus,1,False,False,tanger
+12272094302,Sakan Salma,,35.722098,-5.821422,L30,bus,1,False,False,tanger
+12272094303,Sakan Salma,,35.722295,-5.821398,L30,bus,1,False,False,tanger
+12272094304,Residence Nakhil,,35.722162,-5.828265,L30,bus,1,False,False,tanger
+12272094305,Residence Nakhil,,35.722379,-5.828146,L30,bus,1,False,False,tanger
+12273634850,Gare Ferrovaire,,35.772249,-5.785354,AE;L13;L30;LI13;LI18;LI4;LI9,bus,7,False,False,tanger
+12273634854,Aeroport Ibn Batouta (Tanger),,35.72689,-5.910919,AE,bus,1,False,False,tanger
+12273634855,Aeroport Ibn Batouta (Tanger),,35.726972,-5.91093,AE,bus,1,False,False,tanger
+12277554924,Jardin Tanja El Balia,,35.768914,-5.76718,L28,bus,1,False,False,tanger
+12277554925,Jardin Tanja El Balia,,35.768983,-5.76708,L28,bus,1,False,False,tanger
+12277554926,Ecole Al Jahid,مدرسة الجاهد,35.770142,-5.766878,L28,bus,1,False,False,tanger
+12277554927,Ecole Al Jahid,مدرسة الجاهد,35.770153,-5.767013,L28,bus,1,False,False,tanger
+12277554934,Cafe Viennois,,35.767863,-5.765818,L28,bus,1,False,False,tanger
+12277554935,Cafe Viennois,,35.767701,-5.765964,L28,bus,1,False,False,tanger
+12277554936,Marche Tanja El Balia,,35.766337,-5.764744,L28,bus,1,False,False,tanger
+12277554937,Marche Tanja El Balia,,35.766441,-5.764617,L28,bus,1,False,False,tanger
+12277554938,Cafe Herbanista,,35.763723,-5.763048,L28,bus,1,False,False,tanger
+12277554939,Cafe Herbanista,,35.76373,-5.7632,L28,bus,1,False,False,tanger
+12277554940,Pharmacie Arreda,,35.762284,-5.76253,L28,bus,1,False,False,tanger
+12277554941,Pharmacie Arreda,,35.762371,-5.762424,L28,bus,1,False,False,tanger
+12277554942,Résidence Sbaï,,35.761374,-5.76063,L28,bus,1,False,False,tanger
+12277554943,Résidence Sbaï,,35.761491,-5.760576,L28,bus,1,False,False,tanger
+12277554944,Pharmacie Noran,,35.760315,-5.75823,L28,bus,1,False,False,tanger
+12277554945,Pharmacie Noran,,35.760501,-5.758187,L28,bus,1,False,False,tanger
+12277554946,R. Point Amendis,,35.760012,-5.755685,L28,bus,1,False,False,tanger
+12277554947,R. Point Amendis,,35.759985,-5.755973,L28,bus,1,False,False,tanger
+12277554958,Residence Ayoub,,35.756457,-5.755585,L28,bus,1,False,False,tanger
+12277554959,Residence Ayoub,,35.756434,-5.755731,L28,bus,1,False,False,tanger
+12277554960,Residence Eden,,35.753901,-5.755331,L28,bus,1,False,False,tanger
+12277554961,Residence Eden,,35.75365,-5.75539,L28,bus,1,False,False,tanger
+12277554978,Poteaux Reseau,,35.748053,-5.751694,L28,bus,1,False,False,tanger
+12277554979,Poteaux Reseau,,35.747995,-5.751939,,bus,0,False,False,tanger
+12277554997,Z.A.E. Tanja El Balia1,,35.743222,-5.750714,L28,bus,1,False,False,tanger
+12277554998,Z.A.E. Tanja El Balia1,,35.743238,-5.750891,L28,bus,1,False,False,tanger
+12277555006,Z.A.E. Tanja El Balia25,,35.738914,-5.751537,L28,bus,1,False,False,tanger
+12277555007,Z.A.E. Tanja El Balia2,,35.738929,-5.751728,L28,bus,1,False,False,tanger
+12277555122,Arrêt 12277555122,,35.73303,-5.752347,L28,bus,1,False,False,tanger
+12277555123,Hawma D'Zaidi,,35.733091,-5.752736,L28,bus,1,False,False,tanger
+12277555124,Marjane Ikhlass,,35.728779,-5.756466,L28,bus,1,False,False,tanger
+12277555125,Marjane Ikhlass,,35.728607,-5.756287,L28,bus,1,False,False,tanger
+12277569865,Al Irfane Boukhalef,,35.731986,-5.882138,,bus,0,False,False,tanger
+12277569866,Al Irfane Boukhalef,,35.732049,-5.88239,LI19,bus,1,False,False,tanger
+12277647330,R.Point Gzenaya,,35.706623,-5.910281,LI19,bus,1,False,False,tanger
+12277647331,R.Point Gzenaya,,35.706498,-5.910397,LI19,bus,1,False,False,tanger
+12277647332,Versailles,,35.708775,-5.914809,LI19,bus,1,False,False,tanger
+12277647333,Versailles,,35.708636,-5.914848,LI19,bus,1,False,False,tanger
+12277647334,Pharmacie Mayssine,,35.709198,-5.918329,LI19,bus,1,False,False,tanger
+12277647336,Pharmacie Mayssine,,35.709036,-5.918192,LI19,bus,1,False,False,tanger
+12277647337,Free Zone,,35.709637,-5.926462,LI19,bus,1,False,False,tanger
+12277647338,Free Zone,,35.709691,-5.926664,LI19,bus,1,False,False,tanger
+12277647388,Coca Cola,,35.713435,-5.928205,LI19,bus,1,False,False,tanger
+12277647389,Coca Cola,,35.713593,-5.928141,LI19,bus,1,False,False,tanger
+12277647394,IFMEREE Tanger,,35.716736,-5.932866,LI19,bus,1,False,False,tanger
+12277647395,IFMEREE Tanger,,35.716653,-5.933009,LI19,bus,1,False,False,tanger
+12277647406,El Hajriyine 2,,35.715713,-5.943822,LI19,bus,1,False,False,tanger
+12277647407,El Hajriyine 2,,35.715983,-5.943585,LI19,bus,1,False,False,tanger
+12277647408,Plage El Hajriyine,,35.720884,-5.947413,LI19,bus,1,False,False,tanger
+12277647409,Plage El Hajriyine,,35.720901,-5.947675,LI19,bus,1,False,False,tanger
+12277647410,Ecole El Hajriyine,,35.716633,-5.940584,,bus,0,False,False,tanger
+12277647411,Ecole El Hajriyine,,35.716875,-5.940524,LI19,bus,1,False,False,tanger
+12277647416,El Hajriyine,,35.717858,-5.93733,LI19,bus,1,False,False,tanger
+12277647417,El Hajriyine,,35.718116,-5.937375,LI19,bus,1,False,False,tanger
+12277647422,Plage El Hajriyine 2,,35.715729,-5.949283,,bus,0,False,False,tanger
+12277647423,Plage El Hajriyine 2,,35.715811,-5.949519,,bus,0,False,False,tanger
+12277647424,Zone Humide El Hajriyine,,35.710239,-5.947435,LI19,bus,1,False,False,tanger
+12277647425,Zone Humide El Hajriyine,,35.710221,-5.947726,LI19,bus,1,False,False,tanger
+12277647426,Iscane El Afif,,35.705906,-5.944458,LI19,bus,1,False,False,tanger
+12277647427,Iscane El Afif,,35.70571,-5.944688,LI19,bus,1,False,False,tanger
+12277647432,Ibn Khaldoun,,35.704225,-5.931256,,bus,0,False,False,tanger
+12277647433,Ibn Khaldoun,,35.704288,-5.931485,LI19,bus,1,False,False,tanger
+12277647434,Pharmacie de la Ville Nouvelle,,35.703678,-5.935649,LI19,bus,1,False,False,tanger
+12277647435,Pharmacie de la Ville Nouvelle,,35.703642,-5.935823,LI19,bus,1,False,False,tanger
+12277647436,Riad Al Andalous 2,,35.706865,-5.93718,LI19,bus,1,False,False,tanger
+12277647437,Riad Al Andalous 2,,35.706733,-5.937344,LI19,bus,1,False,False,tanger
+12277647438,Mosquee Riad Al Andalous,,35.706245,-5.939161,LI19,bus,1,False,False,tanger
+12277647439,Mosquee Riad Al Andalous,,35.706338,-5.939231,LI19,bus,1,False,False,tanger
+12277647444,Riad Al Andalous 1,,35.705433,-5.940412,LI19,bus,1,False,False,tanger
+12277647445,Riad Al Andalous 1,,35.705527,-5.940489,LI19,bus,1,False,False,tanger
+12279114930,Sidi Hssain Terminus,,35.688553,-5.841373,LI1;LI9,bus,2,False,False,tanger
+12279135311,Abbatoires,,35.69019,-5.839048,LI1,bus,1,False,False,tanger
+12279135312,Abbatoires,,35.690303,-5.839156,LI1,bus,1,False,False,tanger
+12279135313,Entree Fourriere,,35.690841,-5.835709,LI1,bus,1,False,False,tanger
+12279135314,Entree Fourriere,,35.690948,-5.83572,LI1,bus,1,False,False,tanger
+12279135339,Mazraa Dahabia,,35.692104,-5.831351,LI1,bus,1,False,False,tanger
+12279135340,Mazraa Dahabia,,35.692325,-5.831425,LI1,bus,1,False,False,tanger
+12279135360,Entree Sidi Hssain,,35.6914,-5.824782,LI1,bus,1,False,False,tanger
+12279135361,Entree Sidi Hssain,,35.691665,-5.824689,LI1,bus,1,False,False,tanger
+12279135385,Al Bohayera,,35.702025,-5.816104,LI1;LI14;LI24,bus,3,False,False,tanger
+12279135386,Al Bohayera,,35.702054,-5.816356,LI1;LI14;LI24,bus,3,False,False,tanger
+12280033982,R.Point Ibn Batouta,,35.696928,-5.916224,LI10;LI11;LI17;LI18;LI2;LI8,bus,6,False,False,tanger
+12280033983,R.Point Ibn Batouta,,35.696063,-5.916553,LI11;LI17;LI18;LI2;LI8,bus,5,False,False,tanger
+12280033994,Ennakhil,,35.691353,-5.916386,LI11;LI17;LI18;LI2;LI8,bus,5,False,False,tanger
+12280033995,Ennakhil,,35.691445,-5.916697,LI11;LI17;LI18;LI2;LI8,bus,5,False,False,tanger
+12280033996,Centre Oncologie,,35.682824,-5.920087,LI11;LI17;LI18;LI2;LI8,bus,5,False,False,tanger
+12280033997,Centre Oncologie,,35.682997,-5.920315,LI11;LI17;LI18;LI2;LI8,bus,5,False,False,tanger
+12280033998,CHU Tanger,,35.681786,-5.924079,LI2,bus,1,False,False,tanger
+12280034005,I.S.P.I.T.S. Tanger,,35.679497,-5.926521,LI2,bus,1,False,False,tanger
+12280034006,I.S.P.I.T.S. Tanger,,35.679551,-5.926594,LI2,bus,1,False,False,tanger
+12280034007,Club ar-Rimaja Tanger,,35.668397,-5.940647,LI2,bus,1,False,False,tanger
+12280034008,Club ar-Rimaja Tanger,,35.668256,-5.940439,LI2,bus,1,False,False,tanger
+12280034010,Entree Dayedaat,,35.665298,-5.944631,LI2,bus,1,False,False,tanger
+12280034011,Entree Dayedaat,,35.665227,-5.944504,LI2,bus,1,False,False,tanger
+12280034012,Hilton Club de Golf,,35.660621,-5.955265,LI2,bus,1,False,False,tanger
+12280034013,Hilton Club de Golf,,35.6605,-5.955146,LI2,bus,1,False,False,tanger
+12280034014,Doha Sable D'Or,,35.655647,-5.967127,LI2,bus,1,False,False,tanger
+12280034015,Doha Sable D'Or,,35.655747,-5.967224,LI2,bus,1,False,False,tanger
+12280357122,Bab Andalus,,35.812719,-5.733253,LI12;LI3,bus,2,False,False,tanger
+12280357123,Bab Andalus,,35.81287,-5.733394,LI12;LI3,bus,2,False,False,tanger
+12280357124,Playa Blanca,,35.81612,-5.722462,LI12;LI3,bus,2,False,False,tanger
+12280357125,Playa Blanca,,35.815902,-5.722535,LI12;LI3,bus,2,False,False,tanger
+12280357170,Talaa Lakrah,,35.817324,-5.710239,LI12;LI3,bus,2,False,False,tanger
+12280357171,Talaa Lakrah,,35.817237,-5.710481,LI12;LI3,bus,2,False,False,tanger
+12280357172,La Marée,,35.826656,-5.707628,LI12;LI3,bus,2,False,False,tanger
+12280357173,La Marée,,35.826787,-5.707854,LI12;LI3,bus,2,False,False,tanger
+12280357174,Sidi Kankouch,,35.828501,-5.704806,LI12;LI3,bus,2,False,False,tanger
+12280357175,Sidi Kankouch,,35.828749,-5.704858,LI12;LI3,bus,2,False,False,tanger
+12280357176,Sidi Kankouch 1,,35.828918,-5.699492,LI12;LI3,bus,2,False,False,tanger
+12280357177,Sidi Kankouch 1,,35.829169,-5.699479,LI12;LI3,bus,2,False,False,tanger
+12282189249,Mrissate 2,,35.7927,-5.746622,LI5,bus,1,False,False,tanger
+12282189250,Residence Bahia,,35.793312,-5.74259,LI5,bus,1,False,False,tanger
+12282189251,Entree Nouinouich,,35.794403,-5.737077,LI5,bus,1,False,False,tanger
+12282189252,Ecole Nouinouich,,35.795336,-5.731461,LI5,bus,1,False,False,tanger
+12282189253,Mosquee Nouinouich,,35.796533,-5.728146,LI5,bus,1,False,False,tanger
+12282189258,Nouinouich,,35.794012,-5.725205,LI5,bus,1,False,False,tanger
+12282189259,Centre de Formation,,35.791933,-5.72132,LI5,bus,1,False,False,tanger
+12282189260,Nouinouich Terminus,,35.789151,-5.718179,LI5,bus,1,False,False,tanger
+12282189261,Nouinouich Terminus,,35.789215,-5.718066,LI5,bus,1,False,False,tanger
+12282189262,Centre de Formation,,35.792151,-5.721294,LI5,bus,1,False,False,tanger
+12282189263,Nouinouich,,35.794286,-5.725181,LI5,bus,1,False,False,tanger
+12282189264,Mosquee Nouinouich,,35.796718,-5.72833,LI5,bus,1,False,False,tanger
+12282189265,Ecole Nouinouich,,35.795394,-5.731303,LI5,bus,1,False,False,tanger
+12282189266,Entree Nouinouich,,35.794471,-5.737357,LI5,bus,1,False,False,tanger
+12282189267,Residence Bahia,,35.793497,-5.742649,LI5,bus,1,False,False,tanger
+12282189268,Mrissate 2,,35.792853,-5.746677,LI5,bus,1,False,False,tanger
+12282754539,Entree Chriaa 2,,35.697018,-5.803513,LI6,bus,1,False,False,tanger
+12282754540,Entree Chriaa 2,,35.69702,-5.803333,LI6,bus,1,False,False,tanger
+12282754541,Entree Taoumi,,35.696553,-5.794626,LI6,bus,1,False,False,tanger
+12282754542,Entree Taoumi,,35.696663,-5.794722,LI6,bus,1,False,False,tanger
+12282754543,Chfaq Daimouss,,35.697412,-5.790691,LI6,bus,1,False,False,tanger
+12282754544,Chfaq Daimouss,,35.697643,-5.790508,LI6,bus,1,False,False,tanger
+12282754545,Ecole Daimouss,,35.693969,-5.789264,LI6,bus,1,False,False,tanger
+12282754546,Daimouss,,35.69186,-5.788309,LI6,bus,1,False,False,tanger
+12282754547,Mosquee El Menbar,,35.697057,-5.776371,LI6,bus,1,False,False,tanger
+12282754548,Mosquee El Menbar,,35.696939,-5.776242,LI6,bus,1,False,False,tanger
+12282754549,Zenqa Ferran,,35.696246,-5.777856,LI6,bus,1,False,False,tanger
+12282754550,Zenqa Ferran,,35.696345,-5.777899,LI6,bus,1,False,False,tanger
+12282754551,Mosquee Mouminine,,35.696205,-5.779605,LI6,bus,1,False,False,tanger
+12282754552,Mosquee Mouminine,,35.696111,-5.779564,LI6,bus,1,False,False,tanger
+12282754553,Dar Al Aouami,,35.695314,-5.782344,LI6,bus,1,False,False,tanger
+12282754554,Dar Al Aouami,,35.695433,-5.782422,LI6,bus,1,False,False,tanger
+12282754555,Haddad Daimouss,,35.695951,-5.784806,LI6,bus,1,False,False,tanger
+12282754556,Haddad Daimouss,,35.695874,-5.784863,LI6,bus,1,False,False,tanger
+12282873782,Ain Mechlawa 2,,35.723613,-5.738154,LI13;LI16;LI4;LI7,bus,4,False,False,tanger
+12282873783,Ain Mechlawa 2,,35.723475,-5.73836,LI13;LI16;LI4;LI7,bus,4,False,False,tanger
+12282884101,Bni Ouassine,,35.71462,-5.733711,LI13;LI16;LI4;LI7,bus,4,False,False,tanger
+12282884102,Bni Ouassine,,35.714665,-5.733385,LI13;LI16;LI4;LI7,bus,4,False,False,tanger
+12282884105,Nejme Chamal,,35.707081,-5.733265,LI13;LI16;LI4;LI7,bus,4,False,False,tanger
+12282884106,Nejma Chamal,,35.70714,-5.733019,LI13;LI16;LI4;LI7,bus,4,False,False,tanger
+12282884107,Entree Zinat,,35.691594,-5.724908,LI13;LI16;LI4;LI7,bus,4,False,False,tanger
+12282884108,Entree Zinat,,35.691442,-5.725276,LI13;LI16;LI4;LI7,bus,4,False,False,tanger
+12282884109,Usine Millefueille,,35.700359,-5.729171,LI13;LI16;LI4;LI7,bus,4,False,False,tanger
+12282884110,Usine Millefueille,,35.700245,-5.729399,LI13;LI16;LI4;LI7,bus,4,False,False,tanger
+12282884111,Akchab,,35.677934,-5.703114,LI16;LI7,bus,2,False,False,tanger
+12282884112,Akchab,,35.67816,-5.70328,LI16;LI7,bus,2,False,False,tanger
+12282884113,Pont Mellousa,,35.677532,-5.706284,LI16;LI7,bus,2,False,False,tanger
+12282884114,Pont Mellousa,,35.677864,-5.706064,LI16;LI7,bus,2,False,False,tanger
+12285194365,Chraka,,35.680387,-5.91712,LI11;LI17;LI8,bus,3,False,False,tanger
+12285194366,Chraka,,35.680347,-5.917291,LI11;LI17;LI8,bus,3,False,False,tanger
+12285194367,Dayedate,,35.665044,-5.919197,LI11;LI17;LI8,bus,3,False,False,tanger
+12285194368,Dayedate,,35.66507,-5.919358,LI11;LI17;LI8,bus,3,False,False,tanger
+12285194371,Kanouat,,35.658669,-5.915221,LI11;LI17;LI8,bus,3,False,False,tanger
+12285194372,Kanouat,,35.658672,-5.915412,LI11;LI17;LI8,bus,3,False,False,tanger
+12285888742,Place Medina,ساحة المدينة,35.774961,-5.810689,LI9,bus,1,False,False,tanger
+12285888744,Karaouia,,35.702338,-5.899538,LI9,bus,1,False,False,tanger
+12285888745,Karaouia,,35.702438,-5.899468,LI9,bus,1,False,False,tanger
+12285888746,Commune Gzenaya,,35.707761,-5.906706,LI9,bus,1,False,False,tanger
+12285888747,Commune Gzenaya,,35.707841,-5.906663,LI9,bus,1,False,False,tanger
+12285888748,Dar Gzenaya,,35.706594,-5.905373,LI9,bus,1,False,False,tanger
+12285888749,Dar Gzenaya,,35.706564,-5.905437,LI9,bus,1,False,False,tanger
+12285888751,Baqal Anas,,35.701786,-5.894511,LI9,bus,1,False,False,tanger
+12285888752,Baqal Anas,,35.701933,-5.894515,LI9,bus,1,False,False,tanger
+12285888754,Frahiyene,,35.703049,-5.887249,LI9,bus,1,False,False,tanger
+12285888755,Frahiyene,,35.70294,-5.887039,LI9,bus,1,False,False,tanger
+12285888756,Ecole Oumouna Amina,,35.70182,-5.890712,LI9,bus,1,False,False,tanger
+12285888757,Ecole Oumouna Amina,,35.702027,-5.890835,LI9,bus,1,False,False,tanger
+12285888758,Chouaikhraich,,35.704073,-5.883506,LI9,bus,1,False,False,tanger
+12285888759,Chouaikhraich,,35.704056,-5.88368,LI9,bus,1,False,False,tanger
+12285888767,Cafe Bruxxelles,,35.708001,-5.881396,LI9,bus,1,False,False,tanger
+12285888768,Cafe Bruxxelles,,35.708129,-5.881462,LI9,bus,1,False,False,tanger
+12285888769,Souk Badriwen,,35.709568,-5.877707,LI9,bus,1,False,False,tanger
+12285888770,Souk Badriwen,,35.709694,-5.877803,LI9,bus,1,False,False,tanger
+12285888779,Cafe London,,35.710591,-5.874321,LI9,bus,1,False,False,tanger
+12285888780,Cafe London,,35.71076,-5.874361,LI9,bus,1,False,False,tanger
+12285888781,Ecole Badriwen,,35.70997,-5.871234,LI9,bus,1,False,False,tanger
+12285888782,Ecole Badriwen,,35.710155,-5.871072,LI9,bus,1,False,False,tanger
+12285888787,Pharmacie Mohib,,35.708774,-5.867809,LI9,bus,1,False,False,tanger
+12285888788,Pharmacie Mohib,,35.708911,-5.867654,LI9,bus,1,False,False,tanger
+12285888789,R. Point Badriwen,,35.707306,-5.865503,LI9,bus,1,False,False,tanger
+12285888790,R. Point Badriwen,,35.707514,-5.865529,LI9,bus,1,False,False,tanger
+12285888797,Fhafeh,,35.705935,-5.863771,LI9,bus,1,False,False,tanger
+12285888798,Fhafeh,,35.705989,-5.863658,LI9,bus,1,False,False,tanger
+12285888799,Bni Said,,35.700667,-5.86188,LI9,bus,1,False,False,tanger
+12285888800,Bni Said,,35.700608,-5.862056,LI9,bus,1,False,False,tanger
+12285899706,Talaa Fransawi,,35.698655,-5.859699,LI9,bus,1,False,False,tanger
+12285899707,Talaa Fransawi,,35.698829,-5.859511,LI9,bus,1,False,False,tanger
+12285899708,Benjalaat,,35.696226,-5.85405,LI9,bus,1,False,False,tanger
+12285899709,Arrêt 12285899709,,35.696152,-5.854222,LI9,bus,1,False,False,tanger
+12285899710,Benjalaat 2,,35.694794,-5.850735,LI9,bus,1,False,False,tanger
+12285899711,Benjalaat 2,,35.695051,-5.850642,LI9,bus,1,False,False,tanger
+12285899712,Pharmacie Ain Assel,,35.694795,-5.846606,LI9,bus,1,False,False,tanger
+12285899713,Arrêt 12285899713,,35.694543,-5.846945,LI9,bus,1,False,False,tanger
+12285899715,Cafe Ain Assel,,35.693217,-5.844112,LI9,bus,1,False,False,tanger
+12285899716,Cafe Ain Assel,,35.693092,-5.84443,LI9,bus,1,False,False,tanger
+12285899717,Sidi Hssain,,35.69096,-5.843614,LI9,bus,1,False,False,tanger
+12285899718,Sidi Hssain,,35.691071,-5.843477,LI9,bus,1,False,False,tanger
+12285954736,Tayfi,,35.674089,-5.700459,LI4,bus,1,False,False,tanger
+12285954737,Tayfi,,35.673988,-5.700677,LI4,bus,1,False,False,tanger
+12285954738,Sayoufa,,35.661856,-5.697381,LI4,bus,1,False,False,tanger
+12285954739,Sayoufa,,35.661965,-5.697134,LI4,bus,1,False,False,tanger
+12290141651,R.Point Ibn Batouta,,35.696489,-5.916082,LI10,bus,1,False,False,tanger
+12290141652,Chraka,,35.69563,-5.914653,LI10,bus,1,False,False,tanger
+12290141653,Chraka,,35.69562,-5.914536,LI10,bus,1,False,False,tanger
+12290141655,Ecole Chraka,,35.680515,-5.911764,LI10,bus,1,False,False,tanger
+12290141656,Ecole Chraka,,35.680631,-5.911683,LI10,bus,1,False,False,tanger
+12290141657,Lavage Chraka,,35.681527,-5.910163,LI10,bus,1,False,False,tanger
+12290141658,Lavage Chraka,,35.681638,-5.910225,LI10,bus,1,False,False,tanger
+12290141659,Bakkal Soussi,,35.683189,-5.9066,LI10,bus,1,False,False,tanger
+12290141660,Bakkal Soussi,,35.683216,-5.906802,LI10,bus,1,False,False,tanger
+12290141661,Souq Chraka,,35.684324,-5.905372,LI10,bus,1,False,False,tanger
+12290141662,Souq Chraka,,35.684395,-5.905428,LI10,bus,1,False,False,tanger
+12290141663,Mosquee Chraka,,35.685614,-5.903621,LI10,bus,1,False,False,tanger
+12290141664,Mosquee Chraka,,35.685655,-5.903742,LI10,bus,1,False,False,tanger
+12290141665,Chraka Souflia,,35.686478,-5.903039,LI10,bus,1,False,False,tanger
+12290141666,Chraka Souflia,,35.6864,-5.903078,LI10,bus,1,False,False,tanger
+12290141667,Moulin Baraka,,35.687679,-5.907784,LI10,bus,1,False,False,tanger
+12290141668,Moulin Baraka,,35.687838,-5.907683,LI10,bus,1,False,False,tanger
+12290141669,Sabilaat Laaroubi,,35.688443,-5.910028,LI10,bus,1,False,False,tanger
+12290141670,Sabilaat Laaroubi,,35.688612,-5.910017,LI10,bus,1,False,False,tanger
+12290141671,Souahla,,35.690263,-5.912982,LI10,bus,1,False,False,tanger
+12290141672,Souahla,,35.690386,-5.912945,LI10,bus,1,False,False,tanger
+12290211869,Hofra Chraka,,35.675669,-5.899897,LI10,bus,1,False,False,tanger
+12290211870,Hofra Chraka,,35.675827,-5.899738,LI10,bus,1,False,False,tanger
+12290211873,Mrina,,35.66831,-5.890416,LI10,bus,1,False,False,tanger
+12290211874,Mrina,,35.668527,-5.890322,LI10,bus,1,False,False,tanger
+12290211875,Station Zehirou,,35.664848,-5.88504,LI10,bus,1,False,False,tanger
+12290211876,Station Zehirou,,35.665034,-5.884904,LI10,bus,1,False,False,tanger
+12290211877,Douar Zehirou,,35.666545,-5.888783,LI10,bus,1,False,False,tanger
+12290211878,Douar Zehirou,,35.666676,-5.888637,LI10,bus,1,False,False,tanger
+12290211879,Douar Zehirou 2,,35.664124,-5.879932,LI10,bus,1,False,False,tanger
+12290211880,Douar Zehirou 2,,35.663977,-5.879846,LI10,bus,1,False,False,tanger
+12290211881,Nakhla,,35.663297,-5.872307,LI10,bus,1,False,False,tanger
+12290211882,Nakhla,,35.663201,-5.872298,LI10,bus,1,False,False,tanger
+12290211895,Agence Bougdour,,35.662678,-5.864643,LI10,bus,1,False,False,tanger
+12290211896,Agence Bougdour,,35.662584,-5.864746,LI10,bus,1,False,False,tanger
+12290211897,Salle de foot Marca,,35.662983,-5.86855,LI10,bus,1,False,False,tanger
+12290211898,Salle de foot Marca,,35.662866,-5.868641,LI10,bus,1,False,False,tanger
+12290211899,Salle de Fete Bougdour,,35.662928,-5.860662,LI10,bus,1,False,False,tanger
+12290211900,Salle de Fete Bougdour,,35.663026,-5.860754,LI10,bus,1,False,False,tanger
+12290223647,Mosquee Bougdour,,35.65952,-5.854218,LI10,bus,1,False,False,tanger
+12290223648,Mosquee Bougdour,,35.659775,-5.854199,LI10,bus,1,False,False,tanger
+12290223649,Ain Dalia,,35.656081,-5.840011,LI10,bus,1,False,False,tanger
+12290223650,Ain Dalia,,35.656212,-5.839988,LI10,bus,1,False,False,tanger
+12290223656,Ahidar Bougdour,,35.656989,-5.846607,LI10,bus,1,False,False,tanger
+12290223657,Ahidar Bougdour,,35.657161,-5.84659,LI10,bus,1,False,False,tanger
+12290693679,Entree Sidi Hssain,,35.690868,-5.82394,LI14;LI24,bus,2,False,False,tanger
+12290693680,Entree Sidi Hssain,,35.690817,-5.82416,LI14;LI24,bus,2,False,False,tanger
+12290693697,Ain Dalia,,35.684879,-5.82113,LI14;LI24,bus,2,False,False,tanger
+12290693698,Ain Dalia,,35.684939,-5.820938,LI14;LI24,bus,2,False,False,tanger
+12290693699,Ain Dalia 2,,35.677374,-5.820213,LI14;LI24,bus,2,False,False,tanger
+12290693700,Ain Dalia 2,,35.677317,-5.820463,LI14;LI24,bus,2,False,False,tanger
+12290693709,R. Point Ain Dalia,,35.672963,-5.820791,LI14;LI24,bus,2,False,False,tanger
+12290693710,R. Point Ain Dalia,,35.672446,-5.820455,LI14;LI24,bus,2,False,False,tanger
+12290693733,Gouaret Meharza,,35.662807,-5.809995,LI14;LI24,bus,2,False,False,tanger
+12290693734,Gouaret Meharza,,35.662714,-5.810077,LI14;LI24,bus,2,False,False,tanger
+12290693747,Gouaret Meharza 2,,35.661428,-5.808059,LI14;LI24,bus,2,False,False,tanger
+12290693748,Gouaret Meharza 2,,35.6615,-5.807964,LI14;LI24,bus,2,False,False,tanger
+12290693754,Gouaret Meharza 3,,35.661155,-5.805638,LI14;LI24,bus,2,False,False,tanger
+12290693755,Gouaret Meharza 3,,35.661048,-5.805638,LI14;LI24,bus,2,False,False,tanger
+12290693758,Gouaret Mechahia,,35.660373,-5.801498,LI14;LI24,bus,2,False,False,tanger
+12290693759,Gouaret Mechahia,,35.6605,-5.801582,LI14;LI24,bus,2,False,False,tanger
+12290693760,Gouaret,,35.658447,-5.793687,LI14;LI24,bus,2,False,False,tanger
+12290693761,Gouaret,,35.658593,-5.793554,LI14;LI24,bus,2,False,False,tanger
+12290693781,Slaouiyine 2,,35.661026,-5.779563,LI14;LI24,bus,2,False,False,tanger
+12290693782,Slaouiyine 2,,35.660864,-5.779549,LI14;LI24,bus,2,False,False,tanger
+12290693783,Slaouiyine,,35.659789,-5.782247,LI14;LI24,bus,2,False,False,tanger
+12290693784,Slaouiyine,,35.659945,-5.782322,LI14;LI24,bus,2,False,False,tanger
+12290693785,Slaouiyine 3,,35.660801,-5.777529,LI14;LI24,bus,2,False,False,tanger
+12290693786,Slaouiyine 3,,35.660664,-5.777616,LI14;LI24,bus,2,False,False,tanger
+12290693791,Ecole Slaouiyine,,35.660771,-5.773387,LI14;LI24,bus,2,False,False,tanger
+12290693792,Ecole Slaouiyine,,35.660849,-5.77349,LI14;LI24,bus,2,False,False,tanger
+12290693793,Chaouia,,35.663239,-5.768073,LI14;LI24,bus,2,False,False,tanger
+12290693794,Chaouia,,35.663123,-5.768045,LI14;LI24,bus,2,False,False,tanger
+12290693795,Chaouia 2,,35.663086,-5.766219,LI14;LI24,bus,2,False,False,tanger
+12290693796,Chaouia 2,,35.663011,-5.766322,LI14;LI24,bus,2,False,False,tanger
+12290693803,Chaouia 3,,35.662519,-5.76365,LI14;LI24,bus,2,False,False,tanger
+12290693804,Chaouia 3,,35.662677,-5.763776,LI14;LI24,bus,2,False,False,tanger
+12290693805,Baqal Chaouia,,35.663554,-5.760704,LI14;LI24,bus,2,False,False,tanger
+12290693806,Baqal Chaouia,,35.663647,-5.760776,LI14;LI24,bus,2,False,False,tanger
+12290693807,Entree Chaouia,,35.665455,-5.750029,LI14;LI24,bus,2,False,False,tanger
+12290693808,Entree Chaouia,,35.665281,-5.750118,LI14;LI24,bus,2,False,False,tanger
+12290798421,Cherarba,,35.687027,-5.724543,LI13,bus,1,False,False,tanger
+12290798422,Cherarba,,35.687102,-5.72469,LI13,bus,1,False,False,tanger
+12290798423,Cherarba 2,,35.680765,-5.724732,LI13,bus,1,False,False,tanger
+12290798424,Cherarba 2,,35.680809,-5.7249,LI13,bus,1,False,False,tanger
+12290798425,Cherarba 3,,35.678442,-5.730644,LI13,bus,1,False,False,tanger
+12290798426,Cherarba 3,,35.678612,-5.730868,LI13,bus,1,False,False,tanger
+12290798438,Cherarba 4,,35.678711,-5.734407,LI13,bus,1,False,False,tanger
+12290798439,Cherarba 4,,35.678879,-5.734469,LI13,bus,1,False,False,tanger
+12290798440,Laqueleya,,35.678252,-5.736196,LI13,bus,1,False,False,tanger
+12290798441,Laqueleya,,35.678315,-5.736286,LI13,bus,1,False,False,tanger
+12290798442,Laqueleya 2,,35.677396,-5.738703,LI13,bus,1,False,False,tanger
+12290798443,Laqueleya 2,,35.677323,-5.738618,LI13,bus,1,False,False,tanger
+12290798444,Laqueleya 3,,35.675257,-5.740889,LI13,bus,1,False,False,tanger
+12290798445,Laqueleya 3,,35.675297,-5.740992,LI13,bus,1,False,False,tanger
+12290798452,Ecole Laqueleya,مدرسة القليعة,35.672409,-5.743253,LI13,bus,1,False,False,tanger
+12290798453,Ecole Laqueleya,مدرسة القليعة,35.672529,-5.74329,LI13,bus,1,False,False,tanger
+12290798454,Laqueleya 4,القليعة 4,35.671041,-5.745989,LI13,bus,1,False,False,tanger
+12290798455,Laqueleya 4,القليعة 4,35.671135,-5.746087,LI13,bus,1,False,False,tanger
+12290798456,Entree Chaouia,,35.665612,-5.749504,LI13,bus,1,False,False,tanger
+12290798457,Entree Chaouia,,35.665148,-5.749872,LI13,bus,1,False,False,tanger
+12290798458,La Ferraille,,35.659441,-5.751618,LI13;LI24,bus,2,False,False,tanger
+12290798459,La Ferraille,,35.659529,-5.75176,LI13;LI24,bus,2,False,False,tanger
+12290798460,Zinat 1,,35.655278,-5.754056,LI13;LI24,bus,2,False,False,tanger
+12290798461,Zinat 1,,35.655382,-5.754157,LI13;LI24,bus,2,False,False,tanger
+12292861698,CHU TTA,,35.68355,-5.9286,LI18,bus,1,False,False,tanger
+12292861699,CHU TTA,,35.683477,-5.928707,LI18,bus,1,False,False,tanger
+12293784789,Place Aouama,ساحة العوامة,35.73644,-5.802042,LI24,bus,1,False,False,tanger
+12293784790,Place Aouama,ساحة العوامة,35.735894,-5.801812,LI1;LI14;LI24;LI6,bus,4,False,False,tanger
+12293784791,Place Aouama,ساحة العوامة,35.735944,-5.800987,L27,bus,1,False,False,tanger
+14242368201,Arrêt 14242368201,,35.743713,-5.844167,,bus,0,False,False,tanger
+12280084947,Arrêt 12280084947,,35.463545,-6.03054,LI2,bus,1,False,False,tanger
+12280084948,Arrêt 12280084948,,35.463556,-6.030738,LI2,bus,1,False,False,tanger
+12280084950,Arrêt 12280084950,,35.461461,-6.029817,LI2,bus,1,False,False,tanger
+12280084951,Arrêt 12280084951,,35.461599,-6.029734,LI2,bus,1,False,False,tanger
+12280084936,Arrêt 12280084936,,35.469638,-6.030191,LI2,bus,1,False,False,tanger
+12280084941,Arrêt 12280084941,,35.465992,-6.030601,LI2,bus,1,False,False,tanger
+12280084942,Arrêt 12280084942,,35.465967,-6.030342,LI2,bus,1,False,False,tanger
+12280084931,Arrêt 12280084931,,35.47735,-6.025678,LI2,bus,1,False,False,tanger
+12280084932,Arrêt 12280084932,,35.477424,-6.02592,LI2,bus,1,False,False,tanger
+12280084911,Arrêt 12280084911,,35.482683,-6.024017,LI2,bus,1,False,False,tanger
+12280084912,Arrêt 12280084912,,35.482627,-6.023849,LI2,bus,1,False,False,tanger
+12280084909,Arrêt 12280084909,,35.495648,-6.015302,LI2,bus,1,False,False,tanger
+12280084910,Arrêt 12280084910,,35.495836,-6.015462,LI2,bus,1,False,False,tanger
+12280084907,Arrêt 12280084907,,35.51329,-5.997832,LI2,bus,1,False,False,tanger
+12280084908,Arrêt 12280084908,,35.513271,-5.998072,LI2,bus,1,False,False,tanger
+12280084905,Arrêt 12280084905,,35.522224,-5.9968,LI2,bus,1,False,False,tanger
+12280084906,Arrêt 12280084906,,35.522213,-5.996566,LI2,bus,1,False,False,tanger
+12280084903,Arrêt 12280084903,,35.528295,-5.998669,LI2,bus,1,False,False,tanger
+12280084904,Arrêt 12280084904,,35.528318,-5.99893,LI2,bus,1,False,False,tanger
+12280074862,Arrêt 12280074862,,35.534078,-5.998524,LI2,bus,1,False,False,tanger
+12280074863,Arrêt 12280074863,,35.53412,-5.998656,LI2,bus,1,False,False,tanger
+12280074860,Arrêt 12280074860,,35.539737,-5.995679,LI2,bus,1,False,False,tanger
+12280074861,Arrêt 12280074861,,35.53978,-5.995882,LI2,bus,1,False,False,tanger
+12280034075,Arrêt 12280034075,,35.546281,-5.994695,LI2,bus,1,False,False,tanger
+12280034076,Arrêt 12280034076,,35.546258,-5.994879,LI2,bus,1,False,False,tanger
+12280034073,Arrêt 12280034073,,35.552277,-5.995579,LI2,bus,1,False,False,tanger
+12280034074,Arrêt 12280034074,,35.552281,-5.995731,LI2,bus,1,False,False,tanger
+12280034067,Arrêt 12280034067,,35.558714,-5.994549,LI2,bus,1,False,False,tanger
+12280034068,Arrêt 12280034068,,35.558757,-5.994748,LI2,bus,1,False,False,tanger
+12290346797,Arrêt 12290346797,,35.512904,-5.958853,LI11,bus,1,False,False,tanger
+12290346798,Arrêt 12290346798,,35.513001,-5.958778,LI11,bus,1,False,False,tanger
+12290346786,Arrêt 12290346786,,35.514623,-5.944677,LI11,bus,1,False,False,tanger
+12290346787,Arrêt 12290346787,,35.514826,-5.944715,LI11,bus,1,False,False,tanger
+12290346777,Arrêt 12290346777,,35.51477,-5.933078,LI11,bus,1,False,False,tanger
+12290346778,Arrêt 12290346778,,35.514897,-5.93326,LI11,bus,1,False,False,tanger
+12290346784,Arrêt 12290346784,,35.51364,-5.93566,LI11,bus,1,False,False,tanger
+12290346785,Arrêt 12290346785,,35.513798,-5.935684,LI11,bus,1,False,False,tanger
+12290346775,Arrêt 12290346775,,35.51537,-5.929624,LI11,bus,1,False,False,tanger
+12290346776,Arrêt 12290346776,,35.515379,-5.929885,LI11,bus,1,False,False,tanger
+12290346773,Arrêt 12290346773,,35.51739,-5.931319,LI11,bus,1,False,False,tanger
+12290346774,Arrêt 12290346774,,35.51736,-5.931511,LI11,bus,1,False,False,tanger
+12290346771,Arrêt 12290346771,,35.528112,-5.931009,LI11,bus,1,False,False,tanger
+12290346772,Arrêt 12290346772,,35.528164,-5.931186,LI11,bus,1,False,False,tanger
+12290346769,Arrêt 12290346769,,35.530894,-5.929224,LI11,bus,1,False,False,tanger
+12290346770,Arrêt 12290346770,,35.530961,-5.929315,LI11,bus,1,False,False,tanger
+12290346763,Arrêt 12290346763,,35.562804,-5.91556,LI11,bus,1,False,False,tanger
+12290346764,Arrêt 12290346764,,35.562877,-5.91546,LI11,bus,1,False,False,tanger
+12290905225,Arrêt 12290905225,,35.561767,-5.909458,LI17,bus,1,False,False,tanger
+12290905226,Arrêt 12290905226,,35.561886,-5.909462,LI17,bus,1,False,False,tanger
+12290905300,Arrêt 12290905300,,35.560274,-5.90361,LI17,bus,1,False,False,tanger
+12290927701,Arrêt 12290927701,,35.560515,-5.903594,LI17,bus,1,False,False,tanger
+12290927806,Arrêt 12290927806,,35.547674,-5.874363,LI17,bus,1,False,False,tanger
+12290927807,Arrêt 12290927807,,35.547827,-5.874426,LI17,bus,1,False,False,tanger
+12290927784,Arrêt 12290927784,,35.552532,-5.890843,LI17,bus,1,False,False,tanger
+12290927785,Arrêt 12290927785,,35.55238,-5.890843,LI17,bus,1,False,False,tanger
+12280034059,Arrêt 12280034059,,35.568431,-5.991608,LI2,bus,1,False,False,tanger
+12280034060,Arrêt 12280034060,,35.568443,-5.991911,LI2,bus,1,False,False,tanger
+12280034065,Arrêt 12280034065,,35.56541,-5.993006,LI2,bus,1,False,False,tanger
+12280034066,Arrêt 12280034066,,35.565494,-5.993283,LI2,bus,1,False,False,tanger
+12280034057,Arrêt 12280034057,,35.583575,-5.987683,LI2,bus,1,False,False,tanger
+12280034058,Arrêt 12280034058,,35.583453,-5.987998,LI2,bus,1,False,False,tanger
+12280034033,Arrêt 12280034033,,35.590413,-5.988808,LI2,bus,1,False,False,tanger
+12280034034,Arrêt 12280034034,,35.590457,-5.989047,LI2,bus,1,False,False,tanger
+12290346755,Arrêt 12290346755,,35.587196,-5.927572,LI11;LI17,bus,2,False,False,tanger
+12290346756,Arrêt 12290346756,,35.587282,-5.927456,LI11;LI17,bus,2,False,False,tanger
+12290346718,Arrêt 12290346718,,35.60208,-5.930295,LI11;LI17,bus,2,False,False,tanger
+12290346719,Arrêt 12290346719,,35.602259,-5.930378,LI11;LI17,bus,2,False,False,tanger
+12290346761,Arrêt 12290346761,,35.566492,-5.922206,LI11;LI17,bus,2,False,False,tanger
+12290346762,Arrêt 12290346762,,35.566419,-5.922358,LI11;LI17,bus,2,False,False,tanger
+12290346759,Arrêt 12290346759,,35.572595,-5.922839,LI11;LI17,bus,2,False,False,tanger
+12290346760,Arrêt 12290346760,,35.572653,-5.923019,LI11;LI17,bus,2,False,False,tanger
+12290346757,Arrêt 12290346757,,35.58186,-5.92284,LI11;LI17,bus,2,False,False,tanger
+12290346758,Arrêt 12290346758,,35.581886,-5.923072,LI11;LI17,bus,2,False,False,tanger
+12290346714,Arrêt 12290346714,,35.607806,-5.92164,LI11;LI17,bus,2,False,False,tanger
+12290346715,Arrêt 12290346715,,35.608001,-5.921784,LI11;LI17,bus,2,False,False,tanger
+12290346716,Arrêt 12290346716,,35.604793,-5.923548,LI11;LI17,bus,2,False,False,tanger
+12290346717,Arrêt 12290346717,,35.604793,-5.923794,LI11;LI17,bus,2,False,False,tanger
+12285194376,Arrêt 12285194376,,35.611389,-5.918621,LI11;LI17;LI8,bus,3,False,False,tanger
+12285194377,Arrêt 12285194377,,35.611442,-5.918758,LI11;LI17;LI8,bus,3,False,False,tanger
+12285194378,Arrêt 12285194378,,35.612101,-5.915773,LI8,bus,1,False,False,tanger
+12285194379,Arrêt 12285194379,,35.612246,-5.915676,LI8,bus,1,False,False,tanger
+12285194384,Arrêt 12285194384,,35.612195,-5.912922,LI8,bus,1,False,False,tanger
+12285194385,Arrêt 12285194385,,35.612402,-5.912709,LI8,bus,1,False,False,tanger
+12285194386,Arrêt 12285194386,,35.612156,-5.908774,LI8,bus,1,False,False,tanger
+12285194387,Arrêt 12285194387,,35.612362,-5.908848,LI8,bus,1,False,False,tanger
+12285196940,Arrêt 12285196940,,35.608753,-5.892958,LI8,bus,1,False,False,tanger
+12285196941,Arrêt 12285196941,,35.608959,-5.89313,LI8,bus,1,False,False,tanger
+12280034031,Arrêt 12280034031,,35.628808,-5.973583,LI2,bus,1,False,False,tanger
+12280034032,Arrêt 12280034032,,35.628936,-5.973846,LI2,bus,1,False,False,tanger
+12280034029,Arrêt 12280034029,,35.635282,-5.972153,LI2,bus,1,False,False,tanger
+12280034030,Arrêt 12280034030,,35.635382,-5.972304,LI2,bus,1,False,False,tanger
+12280034027,Arrêt 12280034027,,35.648484,-5.970985,LI2,bus,1,False,False,tanger
+12280034028,Arrêt 12280034028,,35.64849,-5.971231,LI2,bus,1,False,False,tanger
+12280034025,Arrêt 12280034025,,35.653383,-5.9695,LI2,bus,1,False,False,tanger
+12280034026,Arrêt 12280034026,,35.653492,-5.969635,LI2,bus,1,False,False,tanger
+12285196950,Arrêt 12285196950,,35.619444,-5.877061,LI8,bus,1,False,False,tanger
+12285196951,Arrêt 12285196951,,35.619437,-5.877274,LI8,bus,1,False,False,tanger
+12285196948,Arrêt 12285196948,,35.623003,-5.874744,LI8,bus,1,False,False,tanger
+12285196949,Arrêt 12285196949,,35.623113,-5.874842,LI8,bus,1,False,False,tanger
+12285194374,Arrêt 12285194374,,35.651657,-5.914551,LI11;LI17;LI8,bus,3,False,False,tanger
+12285194375,Arrêt 12285194375,,35.651674,-5.914793,LI11;LI17;LI8,bus,3,False,False,tanger
+12290927841,Arrêt 12290927841,,35.470636,-5.804101,LI17,bus,1,False,False,tanger
+12290927842,Arrêt 12290927842,,35.470631,-5.804004,LI17,bus,1,False,False,tanger
+12290927845,Arrêt 12290927845,,35.482652,-5.807985,LI17,bus,1,False,False,tanger
+12290927839,Arrêt 12290927839,,35.476613,-5.799996,LI17,bus,1,False,False,tanger
+12290927840,Arrêt 12290927840,,35.473545,-5.800212,LI17,bus,1,False,False,tanger
+12290927843,Arrêt 12290927843,,35.473466,-5.79998,LI17,bus,1,False,False,tanger
+12290927844,Arrêt 12290927844,,35.4763,-5.799614,LI17,bus,1,False,False,tanger
+12290927846,Arrêt 12290927846,,35.488167,-5.812973,LI17,bus,1,False,False,tanger
+12290927847,Arrêt 12290927847,,35.49148,-5.815966,LI17,bus,1,False,False,tanger
+12290927853,Arrêt 12290927853,,35.49483,-5.817854,LI17,bus,1,False,False,tanger
+12290927854,Arrêt 12290927854,,35.498818,-5.818962,LI17,bus,1,False,False,tanger
+12290927825,Arrêt 12290927825,,35.502851,-5.79534,LI17,bus,1,False,False,tanger
+12290927827,Arrêt 12290927827,,35.507277,-5.800228,LI17,bus,1,False,False,tanger
+12290927828,Arrêt 12290927828,,35.509247,-5.802547,LI17,bus,1,False,False,tanger
+12290927826,Arrêt 12290927826,,35.504408,-5.797801,LI17,bus,1,False,False,tanger
+12290927838,Arrêt 12290927838,,35.484738,-5.790827,LI17,bus,1,False,False,tanger
+12290927837,Arrêt 12290927837,,35.489885,-5.785708,LI17,bus,1,False,False,tanger
+12290927824,Arrêt 12290927824,,35.500554,-5.782278,LI17,bus,1,False,False,tanger
+12290927816,Arrêt 12290927816,,35.536129,-5.856365,LI17,bus,1,False,False,tanger
+12290927817,Arrêt 12290927817,,35.536022,-5.856393,LI17,bus,1,False,False,tanger
+12290927818,Arrêt 12290927818,,35.532609,-5.851653,LI17,bus,1,False,False,tanger
+12290927819,Arrêt 12290927819,,35.532715,-5.851484,LI17,bus,1,False,False,tanger
+12290927855,Arrêt 12290927855,,35.517879,-5.834336,LI17,bus,1,False,False,tanger
+12290927823,Arrêt 12290927823,,35.521927,-5.824052,LI17,bus,1,False,False,tanger
+12290927820,Arrêt 12290927820,,35.527196,-5.840182,LI17,bus,1,False,False,tanger
+12290927821,Arrêt 12290927821,,35.527332,-5.840093,LI17,bus,1,False,False,tanger
+12290927822,Arrêt 12290927822,,35.524548,-5.834349,LI17,bus,1,False,False,tanger
+12290927808,Arrêt 12290927808,,35.544014,-5.866854,LI17,bus,1,False,False,tanger
+12290927809,Arrêt 12290927809,,35.543922,-5.867005,LI17,bus,1,False,False,tanger
+12290927831,Arrêt 12290927831,,35.516823,-5.810725,LI17,bus,1,False,False,tanger
+12290927836,Arrêt 12290927836,,35.519139,-5.815601,LI17,bus,1,False,False,tanger
+12290927829,Arrêt 12290927829,,35.512176,-5.803566,LI17,bus,1,False,False,tanger
+12290927830,Arrêt 12290927830,,35.514039,-5.80576,LI17,bus,1,False,False,tanger
+12293778041,Arrêt 12293778041,,35.536846,-5.746727,LI24,bus,1,False,False,tanger
+12293778042,Arrêt 12293778042,,35.536756,-5.746392,LI24,bus,1,False,False,tanger
+12286288203,Arrêt 12286288203,,35.532224,-5.71529,LI4,bus,1,False,False,tanger
+12286288204,Arrêt 12286288204,,35.532129,-5.715236,LI4,bus,1,False,False,tanger
+12286288206,Arrêt 12286288206,,35.530999,-5.717503,LI4,bus,1,False,False,tanger
+12286288207,Arrêt 12286288207,,35.531101,-5.717592,LI4,bus,1,False,False,tanger
+12286288208,Arrêt 12286288208,,35.530556,-5.718648,LI24;LI4,bus,2,False,False,tanger
+12286288209,Arrêt 12286288209,,35.530455,-5.718555,LI24;LI4,bus,2,False,False,tanger
+12293778068,Arrêt 12293778068,,35.5499,-5.750253,LI24,bus,1,False,False,tanger
+12293778069,Arrêt 12293778069,,35.549866,-5.750361,LI24,bus,1,False,False,tanger
+12293778071,Arrêt 12293778071,,35.557887,-5.753636,LI24,bus,1,False,False,tanger
+12293778072,Arrêt 12293778072,,35.557988,-5.753895,LI24,bus,1,False,False,tanger
+12293778073,Arrêt 12293778073,,35.561396,-5.750614,LI24,bus,1,False,False,tanger
+12293778074,Arrêt 12293778074,,35.561451,-5.750837,LI24,bus,1,False,False,tanger
+12286288199,Arrêt 12286288199,,35.530517,-5.709855,LI4,bus,1,False,False,tanger
+12286288200,Arrêt 12286288200,,35.530495,-5.709993,LI4,bus,1,False,False,tanger
+12286288201,Arrêt 12286288201,,35.532116,-5.7118,LI4,bus,1,False,False,tanger
+12286288202,Arrêt 12286288202,,35.532229,-5.711832,LI4,bus,1,False,False,tanger
+12286288195,Arrêt 12286288195,,35.533115,-5.70645,LI4,bus,1,False,False,tanger
+12286288196,Arrêt 12286288196,,35.533217,-5.70654,LI4,bus,1,False,False,tanger
+12286288187,Arrêt 12286288187,,35.540112,-5.69581,LI4,bus,1,False,False,tanger
+12286288188,Arrêt 12286288188,,35.54016,-5.69607,LI4,bus,1,False,False,tanger
+12286288189,Arrêt 12286288189,,35.538306,-5.69956,LI4,bus,1,False,False,tanger
+12286288190,Arrêt 12286288190,,35.538378,-5.699654,LI4,bus,1,False,False,tanger
+12286288185,Arrêt 12286288185,,35.546132,-5.689816,LI4,bus,1,False,False,tanger
+12286288186,Arrêt 12286288186,,35.546241,-5.690025,LI4,bus,1,False,False,tanger
+12286288183,Arrêt 12286288183,,35.558902,-5.684105,LI4,bus,1,False,False,tanger
+12286288184,Arrêt 12286288184,,35.558935,-5.68427,LI4,bus,1,False,False,tanger
+12286288181,Arrêt 12286288181,,35.562742,-5.681345,LI4,bus,1,False,False,tanger
+12286288182,Arrêt 12286288182,,35.562676,-5.681182,LI4,bus,1,False,False,tanger
+12285196944,Arrêt 12285196944,,35.628343,-5.865813,LI8,bus,1,False,False,tanger
+12285196945,Arrêt 12285196945,,35.62845,-5.866043,LI8,bus,1,False,False,tanger
+12285196946,Arrêt 12285196946,,35.624479,-5.871496,LI8,bus,1,False,False,tanger
+12285196947,Arrêt 12285196947,,35.624688,-5.871496,LI8,bus,1,False,False,tanger
+12285196942,Arrêt 12285196942,,35.629114,-5.864185,LI8,bus,1,False,False,tanger
+12285196943,Arrêt 12285196943,,35.629191,-5.864325,LI8,bus,1,False,False,tanger
+12293778075,Arrêt 12293778075,,35.5666,-5.751747,LI24,bus,1,False,False,tanger
+12293778076,Arrêt 12293778076,,35.566566,-5.751986,LI24,bus,1,False,False,tanger
+12293778077,Arrêt 12293778077,,35.568892,-5.749542,LI24,bus,1,False,False,tanger
+12293778078,Arrêt 12293778078,,35.568782,-5.749472,LI24,bus,1,False,False,tanger
+12293778079,Arrêt 12293778079,,35.573824,-5.746812,LI24,bus,1,False,False,tanger
+12293778080,Arrêt 12293778080,,35.573968,-5.746925,LI24,bus,1,False,False,tanger
+12293778081,Arrêt 12293778081,,35.577732,-5.74532,LI24,bus,1,False,False,tanger
+12293778082,Arrêt 12293778082,,35.577625,-5.7455,LI24,bus,1,False,False,tanger
+12293778084,Arrêt 12293778084,,35.588517,-5.744085,LI24,bus,1,False,False,tanger
+12293778085,Arrêt 12293778085,,35.58847,-5.744377,LI24,bus,1,False,False,tanger
+12293782703,Arrêt 12293782703,,35.608067,-5.755786,LI24,bus,1,False,False,tanger
+12293782704,Arrêt 12293782704,,35.607946,-5.755966,LI24,bus,1,False,False,tanger
+12293778087,Arrêt 12293778087,,35.615194,-5.762745,LI24,bus,1,False,False,tanger
+12293778088,Arrêt 12293778088,,35.615184,-5.76313,LI24,bus,1,False,False,tanger
+12286288179,Arrêt 12286288179,,35.565429,-5.678046,LI4,bus,1,False,False,tanger
+12286288180,Arrêt 12286288180,,35.565337,-5.677886,LI4,bus,1,False,False,tanger
+12286288177,Arrêt 12286288177,,35.573465,-5.66856,LI4,bus,1,False,False,tanger
+12286288178,Arrêt 12286288178,,35.573304,-5.668389,LI4,bus,1,False,False,tanger
+12286288119,Arrêt 12286288119,,35.612902,-5.664043,LI4,bus,1,False,False,tanger
+12286288120,Arrêt 12286288120,,35.612873,-5.664351,LI4,bus,1,False,False,tanger
+12293782705,Arrêt 12293782705,,35.623768,-5.762392,LI24,bus,1,False,False,tanger
+12293782706,Arrêt 12293782706,,35.623716,-5.762726,LI24,bus,1,False,False,tanger
+12293782707,Arrêt 12293782707,,35.635637,-5.750214,LI24,bus,1,False,False,tanger
+12293782708,Arrêt 12293782708,,35.635764,-5.750489,LI24,bus,1,False,False,tanger
+12290798464,Arrêt 12290798464,,35.648241,-5.75297,LI13;LI24,bus,2,False,False,tanger
+12290798465,Arrêt 12290798465,,35.648175,-5.753122,LI13;LI24,bus,2,False,False,tanger
+12290835005,Arrêt 12290835005,,35.644478,-5.749137,LI13;LI24,bus,2,False,False,tanger
+12290835006,Arrêt 12290835006,,35.644396,-5.749203,LI13;LI24,bus,2,False,False,tanger
+12290835007,Arrêt 12290835007,,35.645625,-5.747109,LI13,bus,1,False,False,tanger
+12290835008,Arrêt 12290835008,,35.645697,-5.747157,LI13,bus,1,False,False,tanger
+12290835012,Arrêt 12290835012,,35.649528,-5.741771,LI13,bus,1,False,False,tanger
+12290835013,Arrêt 12290835013,,35.649643,-5.741851,LI13,bus,1,False,False,tanger
+12290835014,Arrêt 12290835014,,35.65005,-5.738791,LI13,bus,1,False,False,tanger
+12290835015,Arrêt 12290835015,,35.650154,-5.738871,LI13,bus,1,False,False,tanger
+12290835046,Arrêt 12290835046,,35.651129,-5.733316,LI13,bus,1,False,False,tanger
+12290835047,Arrêt 12290835047,,35.650997,-5.733241,LI13,bus,1,False,False,tanger
+12286285299,Arrêt 12286285299,,35.621045,-5.669033,LI4,bus,1,False,False,tanger
+12286285300,Arrêt 12286285300,,35.621001,-5.669316,LI4,bus,1,False,False,tanger
+12285954773,Arrêt 12285954773,,35.637651,-5.683657,LI4,bus,1,False,False,tanger
+12285954774,Arrêt 12285954774,,35.637494,-5.683971,LI4,bus,1,False,False,tanger
+12285954769,Arrêt 12285954769,,35.656267,-5.690639,LI4,bus,1,False,False,tanger
+12285954770,Arrêt 12285954770,,35.656057,-5.690844,LI4,bus,1,False,False,tanger
+12285954771,Arrêt 12285954771,,35.648817,-5.687418,LI4,bus,1,False,False,tanger
+12285954772,Arrêt 12285954772,,35.648804,-5.68766,LI4,bus,1,False,False,tanger
+12282884452,Arrêt 12282884452,,35.653987,-5.664443,LI7,bus,1,False,False,tanger
+12282884450,Arrêt 12282884450,,35.657094,-5.665282,LI7,bus,1,False,False,tanger
+12282884451,Arrêt 12282884451,,35.657765,-5.665204,LI7,bus,1,False,False,tanger
+12282884447,Arrêt 12282884447,,35.665146,-5.665565,LI7,bus,1,False,False,tanger
+12282884448,Arrêt 12282884448,,35.661726,-5.665633,LI7,bus,1,False,False,tanger
+12282884449,Arrêt 12282884449,,35.661756,-5.666032,LI7,bus,1,False,False,tanger
+12286288175,Arrêt 12286288175,,35.574121,-5.661038,LI4,bus,1,False,False,tanger
+12286288176,Arrêt 12286288176,,35.57432,-5.661006,LI4,bus,1,False,False,tanger
+12286288173,Arrêt 12286288173,,35.575095,-5.655245,LI4,bus,1,False,False,tanger
+12286288174,Arrêt 12286288174,,35.575244,-5.655316,LI4,bus,1,False,False,tanger
+12286288171,Arrêt 12286288171,,35.578594,-5.651046,LI4,bus,1,False,False,tanger
+12286288172,Arrêt 12286288172,,35.578421,-5.650797,LI4,bus,1,False,False,tanger
+12286288155,Arrêt 12286288155,,35.584862,-5.640263,LI4,bus,1,False,False,tanger
+12286288156,Arrêt 12286288156,,35.584773,-5.640639,LI4,bus,1,False,False,tanger
+12286288128,Arrêt 12286288128,,35.604818,-5.656372,LI4,bus,1,False,False,tanger
+12286288129,Arrêt 12286288129,,35.604678,-5.656807,LI4,bus,1,False,False,tanger
+12282880963,Arrêt 12282880963,,35.651568,-5.659882,LI7,bus,1,False,False,tanger
+12282880964,Arrêt 12282880964,,35.651708,-5.660029,LI7,bus,1,False,False,tanger
+12282884528,Arrêt 12282884528,,35.651201,-5.661871,LI7,bus,1,False,False,tanger
+12282884529,Arrêt 12282884529,,35.651398,-5.661788,LI7,bus,1,False,False,tanger
+10053300133,Arrêt 10053300133,,35.706698,-5.8137,,bus,0,False,False,tanger
+4997670899,Arrêt 4997670899,,35.743762,-5.799081,L11;L20;L20B;L27;L30;LI1;LI14;LI6,bus,8,False,False,tanger
+12261096581,Arrêt 12261096581,,35.742644,-5.799409,L11;L27;L30;LI1;LI14;LI6,bus,6,False,False,tanger
+12269281150,Arrêt 12269281150,,35.743155,-5.799857,L20;L20B,bus,2,False,False,tanger
+10053310180,Arrêt 10053310180,,35.748289,-5.798624,,bus,0,False,False,tanger
+12261096580,Arrêt 12261096580,,35.747591,-5.798763,L11;L20;L27;L30;LI1;LI14;LI6,bus,7,False,False,tanger
+10052523956,Arrêt 10052523956,,35.753599,-5.805551,,bus,0,False,False,tanger
+10052469383,Arrêt 10052469383,,35.769345,-5.803597,,bus,0,False,False,tanger
+12282884121,Arrêt 12282884121,,35.680752,-5.694647,LI16;LI7,bus,2,False,False,tanger
+12282884122,Arrêt 12282884122,,35.680544,-5.694619,LI16;LI7,bus,2,False,False,tanger
+12282884123,Arrêt 12282884123,,35.676401,-5.69292,LI7,bus,1,False,False,tanger
+12282884124,Arrêt 12282884124,,35.676601,-5.692754,LI7,bus,1,False,False,tanger
+12290766617,Arrêt 12290766617,,35.682114,-5.690746,LI16,bus,1,False,False,tanger
+12290766618,Arrêt 12290766618,,35.682304,-5.690824,LI16,bus,1,False,False,tanger
+12282884125,Arrêt 12282884125,,35.675925,-5.684757,LI7,bus,1,False,False,tanger
+12282884126,Arrêt 12282884126,,35.676135,-5.684644,LI7,bus,1,False,False,tanger
+12282884127,Arrêt 12282884127,,35.674892,-5.679545,LI7,bus,1,False,False,tanger
+12282884128,Arrêt 12282884128,,35.675078,-5.67938,LI7,bus,1,False,False,tanger
+12282884326,Arrêt 12282884326,,35.673797,-5.666229,LI7,bus,1,False,False,tanger
+12282884327,Arrêt 12282884327,,35.674313,-5.666233,LI7,bus,1,False,False,tanger
+12290766619,Arrêt 12290766619,,35.683623,-5.687784,LI16,bus,1,False,False,tanger
+12290766620,Arrêt 12290766620,,35.683789,-5.687877,LI16,bus,1,False,False,tanger
+12290766621,Arrêt 12290766621,,35.686918,-5.68051,LI16,bus,1,False,False,tanger
+12290766622,Arrêt 12290766622,,35.68706,-5.6805,LI16,bus,1,False,False,tanger
+12280396802,Arrêt 12280396802,,35.824581,-5.673388,LI12;LI3,bus,2,False,False,tanger
+12280396803,Arrêt 12280396803,,35.824455,-5.673634,LI12;LI3,bus,2,False,False,tanger
+12280357178,Arrêt 12280357178,,35.827208,-5.682048,LI12;LI3,bus,2,False,False,tanger
+12280357179,Arrêt 12280357179,,35.827027,-5.681992,LI12;LI3,bus,2,False,False,tanger
+12280396801,Arrêt 12280396801,,35.827481,-5.67545,LI12,bus,1,False,False,tanger
+12280396804,Arrêt 12280396804,,35.82606,-5.668018,LI12;LI3,bus,2,False,False,tanger
+12280396805,Arrêt 12280396805,,35.826296,-5.667974,LI12;LI3,bus,2,False,False,tanger
+12290766691,Arrêt 12290766691,,35.693998,-5.655928,LI16,bus,1,False,False,tanger
+12290766692,Arrêt 12290766692,,35.694139,-5.656069,LI16,bus,1,False,False,tanger
+12290771801,Arrêt 12290771801,,35.699269,-5.655868,LI16,bus,1,False,False,tanger
+12290766700,Arrêt 12290766700,,35.699269,-5.655612,LI16,bus,1,False,False,tanger
+12290771802,Arrêt 12290771802,,35.702719,-5.655614,LI16,bus,1,False,False,tanger
+12290771803,Arrêt 12290771803,,35.702619,-5.655742,LI16,bus,1,False,False,tanger
+12290771804,Arrêt 12290771804,,35.714166,-5.652266,LI16,bus,1,False,False,tanger
+12290771805,Arrêt 12290771805,,35.714224,-5.652371,LI16,bus,1,False,False,tanger
+12290771807,Arrêt 12290771807,,35.717072,-5.648354,LI16,bus,1,False,False,tanger
+12290771808,Arrêt 12290771808,,35.717058,-5.648485,LI16,bus,1,False,False,tanger
+12290771809,Arrêt 12290771809,,35.722396,-5.644046,LI16,bus,1,False,False,tanger
+12290771810,Arrêt 12290771810,,35.722516,-5.644074,LI16,bus,1,False,False,tanger
+12290771811,Arrêt 12290771811,,35.720938,-5.636729,LI16,bus,1,False,False,tanger
+12290771812,Arrêt 12290771812,,35.721181,-5.636679,LI16,bus,1,False,False,tanger
+12290771813,Arrêt 12290771813,,35.724236,-5.632596,LI16,bus,1,False,False,tanger
+12290771814,Arrêt 12290771814,,35.724256,-5.632829,LI16,bus,1,False,False,tanger
+12290771819,Arrêt 12290771819,,35.725829,-5.632477,LI16,bus,1,False,False,tanger
+12290771820,Arrêt 12290771820,,35.725855,-5.632711,LI16,bus,1,False,False,tanger
+12290771815,Arrêt 12290771815,,35.730832,-5.632638,LI16,bus,1,False,False,tanger
+12290771816,Arrêt 12290771816,,35.730837,-5.632895,LI16,bus,1,False,False,tanger
+12290771817,Arrêt 12290771817,,35.732485,-5.633434,LI16,bus,1,False,False,tanger
+12290771818,Arrêt 12290771818,,35.732439,-5.633653,LI16,bus,1,False,False,tanger
+12290771835,Arrêt 12290771835,,35.738258,-5.631137,LI16,bus,1,False,False,tanger
+12290771836,Arrêt 12290771836,,35.738281,-5.631321,LI16,bus,1,False,False,tanger
+12280396808,Arrêt 12280396808,,35.822885,-5.653522,LI12;LI3,bus,2,False,False,tanger
+12280396809,Arrêt 12280396809,,35.823066,-5.653425,LI12;LI3,bus,2,False,False,tanger
+12280396814,Arrêt 12280396814,,35.817127,-5.637348,LI12;LI3,bus,2,False,False,tanger
+12280396815,Arrêt 12280396815,,35.817105,-5.637044,LI12;LI3,bus,2,False,False,tanger
+12280396810,Arrêt 12280396810,,35.819756,-5.647136,LI12;LI3,bus,2,False,False,tanger
+12280396811,Arrêt 12280396811,,35.819915,-5.647186,LI12;LI3,bus,2,False,False,tanger
+12280396812,Arrêt 12280396812,,35.819922,-5.641274,LI12;LI3,bus,2,False,False,tanger
+12280396813,Arrêt 12280396813,,35.819755,-5.641248,LI12,bus,1,False,False,tanger
+12280396837,Arrêt 12280396837,,35.812078,-5.616453,LI12;LI3,bus,2,False,False,tanger
+12280396839,Arrêt 12280396839,,35.810889,-5.614786,LI12;LI3,bus,2,False,False,tanger
+12280396840,Arrêt 12280396840,,35.811107,-5.614705,LI12;LI3,bus,2,False,False,tanger
+12280396833,Arrêt 12280396833,,35.822875,-5.6322,LI12;LI3,bus,2,False,False,tanger
+12280396834,Arrêt 12280396834,,35.823318,-5.634259,LI12;LI3,bus,2,False,False,tanger
+12280396838,Arrêt 12280396838,,35.812242,-5.616324,LI12;LI3,bus,2,False,False,tanger
+12280396835,Arrêt 12280396835,,35.819165,-5.621827,LI12;LI3,bus,2,False,False,tanger
+12280396836,Arrêt 12280396836,,35.819116,-5.621954,LI12;LI3,bus,2,False,False,tanger
+12280396841,Arrêt 12280396841,,35.818803,-5.612401,LI12;LI3,bus,2,False,False,tanger
+12280396842,Arrêt 12280396842,,35.818821,-5.612606,LI12;LI3,bus,2,False,False,tanger
+12280396806,Arrêt 12280396806,,35.825743,-5.66066,LI12;LI3,bus,2,False,False,tanger
+12280396807,Arrêt 12280396807,,35.825846,-5.660786,LI12;LI3,bus,2,False,False,tanger
+12280396843,Arrêt 12280396843,,35.827078,-5.610985,LI12;LI3,bus,2,False,False,tanger
+12280396844,Arrêt 12280396844,,35.827147,-5.611108,LI12;LI3,bus,2,False,False,tanger
+12280396845,Arrêt 12280396845,,35.826545,-5.601929,LI12;LI3,bus,2,False,False,tanger
+12280396846,Arrêt 12280396846,,35.826758,-5.601951,LI12;LI3,bus,2,False,False,tanger
+12280396847,Arrêt 12280396847,,35.828917,-5.598747,LI12;LI3,bus,2,False,False,tanger
+12280396848,Arrêt 12280396848,,35.829326,-5.598349,LI12;LI3,bus,2,False,False,tanger
+12280396849,Arrêt 12280396849,,35.831096,-5.593266,LI12;LI3,bus,2,False,False,tanger
+12280396850,Arrêt 12280396850,,35.831275,-5.593369,LI12;LI3,bus,2,False,False,tanger
+12280396883,Arrêt 12280396883,,35.830326,-5.584411,LI12;LI3,bus,2,False,False,tanger
+12280396884,Arrêt 12280396884,,35.831508,-5.584181,LI12;LI3,bus,2,False,False,tanger
+12280396885,Arrêt 12280396885,,35.835441,-5.572907,LI12;LI3,bus,2,False,False,tanger
+12280396886,Arrêt 12280396886,,35.835284,-5.572594,LI12;LI3,bus,2,False,False,tanger
+12280396887,Arrêt 12280396887,,35.839235,-5.566301,LI12;LI3,bus,2,False,False,tanger
+12280396888,Arrêt 12280396888,,35.839389,-5.566365,LI12;LI3,bus,2,False,False,tanger
+12280396889,Arrêt 12280396889,,35.844777,-5.561531,LI12;LI3,bus,2,False,False,tanger
+12280396890,Arrêt 12280396890,,35.84404,-5.561521,LI12;LI3,bus,2,False,False,tanger
+12280396891,Arrêt 12280396891,,35.840886,-5.557988,LI3,bus,1,False,False,tanger
+12280396892,Arrêt 12280396892,,35.840945,-5.55641,LI3,bus,1,False,False,tanger
+12280396893,Arrêt 12280396893,,35.843322,-5.552409,LI3,bus,1,False,False,tanger
+12280396894,Arrêt 12280396894,,35.843438,-5.552465,LI3,bus,1,False,False,tanger
+12280396895,Arrêt 12280396895,,35.845215,-5.551022,LI3,bus,1,False,False,tanger
+12280396896,Arrêt 12280396896,,35.846485,-5.549456,LI3,bus,1,False,False,tanger
+12280396897,Arrêt 12280396897,,35.84659,-5.549522,LI3,bus,1,False,False,tanger
+12280396902,Arrêt 12280396902,,35.85079,-5.543868,LI3,bus,1,False,False,tanger
+12280396903,Arrêt 12280396903,,35.850958,-5.544036,LI3,bus,1,False,False,tanger
+12280396904,Arrêt 12280396904,,35.852118,-5.541289,LI3,bus,1,False,False,tanger
+12280396905,Arrêt 12280396905,,35.852219,-5.541364,LI3,bus,1,False,False,tanger
+12280396907,Arrêt 12280396907,,35.856891,-5.534163,LI3,bus,1,False,False,tanger
+12280396908,Arrêt 12280396908,,35.856983,-5.53459,LI3,bus,1,False,False,tanger
+5048242221,Arrêt 5048242221,,35.859383,-5.532497,LI3,bus,1,False,False,tanger
+12280396909,Arrêt 12280396909,,35.859526,-5.532772,LI3,bus,1,False,False,tanger
+12280396910,Arrêt 12280396910,,35.865407,-5.527507,LI3,bus,1,False,False,tanger
+12280396911,Arrêt 12280396911,,35.865596,-5.527704,LI3,bus,1,False,False,tanger
+12280396913,Arrêt 12280396913,,35.86852,-5.523268,LI3,bus,1,False,False,tanger
+12280396914,Arrêt 12280396914,,35.868718,-5.523324,LI3,bus,1,False,False,tanger
+12280396915,Arrêt 12280396915,,35.875077,-5.513313,LI3,bus,1,False,False,tanger
+6944382786,Arrêt 6944382786,,35.878519,-5.508914,LI3,bus,1,False,False,tanger
+8795056036,Arrêt 8795056036,,35.878621,-5.508571,LI3,bus,1,False,False,tanger
+5498327222,Arrêt 5498327222,,35.882722,-5.502558,LI3,bus,1,False,False,tanger
+6944385486,Arrêt 6944385486,,35.88299,-5.502548,LI3,bus,1,False,False,tanger
+12280396917,Arrêt 12280396917,,35.882368,-5.499073,LI3,bus,1,False,False,tanger
+12280396918,Arrêt 12280396918,,35.882602,-5.49903,LI3,bus,1,False,False,tanger

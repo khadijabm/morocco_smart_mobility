@@ -1,0 +1,152 @@
+route_id,line_ref,stop_id,stop_sequence,stop_name,stop_name_ar,lat,lon,city
+BW1,BW1,121,1,Salmia 2 Terminus,,33.53715,-7.55083,casablanca
+BW1,BW1,119,2,Sbata,,33.53858,-7.554767,casablanca
+BW1,BW1,108,3,Stade Tessema,,33.5410958,-7.558728,casablanca
+BW1,BW1,110,4,Al Joulane,,33.54396,-7.56217,casablanca
+BW1,BW1,118,5,Lahrizi,,33.540042,-7.56847,casablanca
+BW1,BW1,114,6,Jardin Sunday,,33.536585,-7.574147,casablanca
+BW1,BW1,104,7,Amgala,,33.539913,-7.57905,casablanca
+BW1,BW1,117,8,Al Qods,,33.54384,-7.5819,casablanca
+BW1,BW1,122,9,Sefrou,,33.54242,-7.58852,casablanca
+BW1,BW1,124,10,Taza,,33.54206,-7.58992,casablanca
+BW1,BW1,103,11,Al Inara,,33.53964,-7.59923,casablanca
+BW1,BW1,116,12,Oulad Haddou,,33.53723,-7.60522,casablanca
+BW1,BW1,113,13,Hay Chrifa,,33.53509,-7.60989,casablanca
+BW1,BW1,123,14,Taddart,,33.53233,-7.61663,casablanca
+BW1,BW1,105,15,Azzohour,,33.53062,-7.62292,casablanca
+BW1,BW1,109,16,Californie,,33.53131,-7.63056,casablanca
+BW1,BW1,106,17,Casa Nearshore,,33.53023,-7.63878,casablanca
+BW1,BW1,115,18,Al Moustakbal,,33.53159,-7.64672,casablanca
+BW1,BW1,125,19,Sidi Maarouf,,33.53292,-7.65121,casablanca
+BW1,BW1,111,20,Omar El Khayam Terminus,,33.54028,-7.66692,casablanca
+BW2,BW2,136,1,Ouled Azzouz Terminus,,33.5185278,-7.7576399,casablanca
+BW2,BW2,131,2,La Ferme,,33.5225031,-7.7511903,casablanca
+BW2,BW2,132,3,Ouled Ahmed,,33.5248475,-7.7461298,casablanca
+BW2,BW2,133,4,Les Ecoles,,33.5265765,-7.7398515,casablanca
+BW2,BW2,134,5,Oued Sbou,,33.5285408,-7.7338312,casablanca
+BW2,BW2,130,6,Errahma,,33.5315,-7.72876,casablanca
+BW2,BW2,138,7,Les Jardins D'Errahma,,33.534479,-7.723952,casablanca
+BW2,BW2,129,8,La Perception,,33.5379146,-7.7186159,casablanca
+BW2,BW2,145,9,La Rocade,,33.543832,-7.7092051,casablanca
+BW2,BW2,146,10,Abouab Oulfa,,33.5462543,-7.704934,casablanca
+BW2,BW2,149,11,Moulay Thami,,33.548468,-7.70109,casablanca
+BW2,BW2,140,12,Essafa,,33.5509075,-7.6962079,casablanca
+BW2,BW2,137,13,Haj Fateh,,33.55332,-7.68989,casablanca
+BW2,BW2,139,14,Moulouya,,33.5563254,-7.6835188,casablanca
+BW2,BW2,141,15,Oued Beht,,33.5583564,-7.6794476,casablanca
+BW2,BW2,142,16,Oued Laou,,33.5599378,-7.6746676,casablanca
+BW2,BW2,148,17,Oued Oum Rabia,,33.56148,-7.66949,casablanca
+BW2,BW2,126,18,Les Musées,,33.56335,-7.6638,casablanca
+BW2,BW2,127,19,Aéropostale,,33.5650805,-7.6605004,casablanca
+BW2,BW2,147,20,C.i.l.,,33.5673403,-7.6562375,casablanca
+BW2,BW2,150,21,Yaacoub Al Mansour,,33.56944,-7.65272,casablanca
+BW2,BW2,143,22,Oulmes Terminus,,33.57153,-7.64869,casablanca
+T1,T1,66,1,Sidi Moumen Terminus,,33.586647,-7.501958,casablanca
+T1,T1,43,2,Ennassim,,33.584639,-7.504737,casablanca
+T1,T1,58,3,Mohammed Zefzaf,,33.582128,-7.509011,casablanca
+T1,T1,40,4,Centre De Maintenance,,33.579344,-7.513379,casablanca
+T1,T1,29,5,Hôpital Sidi Moumen,,33.576404,-7.517978,casablanca
+T1,T1,34,6,Attacharouk,,33.574052,-7.524465,casablanca
+T1,T1,59,7,Okba Ibn Nafii,,33.573007,-7.532854,casablanca
+T1,T1,45,8,Forces Auxiliaires,,33.5748,-7.539628,casablanca
+T1,T1,53,9,Hay Raja,,33.576612,-7.548226,casablanca
+T1,T1,71,10,Ibn Tachfine,,33.580715,-7.562997,casablanca
+T1,T1,57,11,Hay Mohammadi,,33.585144,-7.566664,casablanca
+T1,T1,33,12,Achouhada,,33.588742,-7.56782,casablanca
+T1,T1,35,13,Ali Yaata,,33.591476,-7.569933,casablanca
+T1,T1,46,14,Grande Ceinture,,33.590609,-7.572976,casablanca
+T1,T1,30,15,Anciens Abattoirs,,33.591181,-7.579402,casablanca
+T1,T1,37,16,Bahmad,,33.59408,-7.587257,casablanca
+T1,T1,22,17,Casa Voyageurs,,33.59062,-7.592358,casablanca
+T1,T1,73,18,Place Al Yassir,,33.592837,-7.596692,casablanca
+T1,T1,64,19,La Résistance,,33.593433,-7.602797,casablanca
+T1,T1,42,20,Mohamed Diouri,,33.593613,-7.607416,casablanca
+T1,T1,55,21,Marché Central,,33.594459,-7.612105,casablanca
+T1,T1,63,22,Place Des Nations Unies,,33.594889,-7.618149,casablanca
+T1,T1,62,23,Place Mohammed V,,33.589746,-7.619919,casablanca
+T1,T1,50,24,Avenue Hassan Ii,,33.584151,-7.623075,casablanca
+T1,T1,52,25,Les Hôpitaux,,33.579969,-7.624865,casablanca
+T1,T1,44,26,Faculté De Médecine,,33.574639,-7.625807,casablanca
+T1,T1,31,27,Abdelmoumen,,33.570892,-7.62597,casablanca
+T1,T1,61,28,Croisement Abd El Moumen,,33.56967,-7.62602,casablanca
+T1,T1,36,29,Bachkou,,33.564119,-7.627425,casablanca
+T1,T1,56,30,Mekka,,33.558359,-7.629648,casablanca
+T1,T1,49,31,Gare Oasis,,33.55497,-7.631016,casablanca
+T1,T1,60,32,Panoramique,,33.547339,-7.631964,casablanca
+T1,T1,72,33,Technopark,,33.544749,-7.63806,casablanca
+T1,T1,74,34,Zenith,,33.540917,-7.643435,casablanca
+T1,T1,47,35,Gare Casa Sud,,33.542217,-7.6511,casablanca
+T1,T1,17,36,Facultés,,33.54573,-7.65761,casablanca
+T1,T1,100,37,Laymoune,,33.540164,-7.666361,casablanca
+T1,T1,99,38,Lissasfa Terminus,,33.535258,-7.669981,casablanca
+T2,T2,78,1,Sidi Bernoussi Terminus,,33.610125,-7.509822,casablanca
+T2,T2,80,2,Abi Dar El Ghafari,,33.606614,-7.518053,casablanca
+T2,T2,81,3,Gare De Ain Sbaa,,33.607444,-7.524403,casablanca
+T2,T2,82,4,Préfecture Ain Sbaa,,33.602133,-7.530003,casablanca
+T2,T2,83,5,Al Amane,,33.599183,-7.532944,casablanca
+T2,T2,84,6,Al Wifaq,,33.595686,-7.538122,casablanca
+T2,T2,85,7,Dar Laman,,33.593836,-7.557414,casablanca
+T2,T2,86,8,Carrières Centrales,,33.592719,-7.564481,casablanca
+T2,T2,87,9,Kissariat Hay Mohammadi,,33.587125,-7.563622,casablanca
+T2,T2,88,10,Mdakra,,33.581275,-7.563372,casablanca
+T2,T2,89,11,Hay Adil,,33.579272,-7.568178,casablanca
+T2,T2,91,12,Derb Milan,,33.57205,-7.580811,casablanca
+T2,T2,92,13,Hay El Farah,,33.571639,-7.586414,casablanca
+T2,T2,93,14,Derb Sultan,,33.572092,-7.595917,casablanca
+T2,T2,94,15,Place Sraghna,,33.569625,-7.602231,casablanca
+T2,T2,95,16,El Fida,,33.566475,-7.607325,casablanca
+T2,T2,96,17,2 Mars,,33.569097,-7.612592,casablanca
+T2,T2,97,18,Hermitage,,33.569186,-7.617908,casablanca
+T2,T2,98,19,Anoual,,33.569419,-7.625025,casablanca
+T2,T2,61,20,Croisement Abd El Moumen,,33.56967,-7.62602,casablanca
+T2,T2,41,21,Derb Ghalef,,33.570059,-7.631693,casablanca
+T2,T2,65,22,Riviera,,33.570943,-7.636231,casablanca
+T2,T2,48,23,Ghandi,,33.56855,-7.64492,casablanca
+T2,T2,38,24,Beauséjour,,33.564245,-7.648021,casablanca
+T2,T2,70,25,Anfa Clubs,,33.561018,-7.653188,casablanca
+T2,T2,68,26,Place Financière,,33.562307,-7.660902,casablanca
+T2,T2,67,27,Abdellah Ben Cherif,,33.565833,-7.660272,casablanca
+T2,T2,39,28,Cité De L'Air,,33.568323,-7.664376,casablanca
+T2,T2,32,29,Sidi Abderrahmane,,33.572274,-7.669556,casablanca
+T2,T2,51,30,Hay Hassani,,33.576567,-7.672932,casablanca
+T2,T2,54,31,Littoral,,33.580927,-7.674802,casablanca
+T2,T2,5,32,Ain Diab Plage Terminus,,33.587608,-7.68095,casablanca
+T3,T3,163,1,Casa Port Terminus,,33.597952,-7.610986,casablanca
+T3,T3,183,2,Mohammed Smiha,,33.592676,-7.608677,casablanca
+T3,T3,189,3,Place De La Victoire,,33.587849,-7.608287,casablanca
+T3,T3,184,4,Mohammed Zerktouni,,33.58502,-7.606005,casablanca
+T3,T3,171,5,Habous,,33.578545,-7.600534,casablanca
+T3,T3,168,6,Garage Allal,,33.575684,-7.598978,casablanca
+T3,T3,166,7,Derb Tolba,,33.571003,-7.596705,casablanca
+T3,T3,165,8,Derb Chorfa,,33.566441,-7.595613,casablanca
+T3,T3,155,9,Abou Chouaïb Doukali,,33.561543,-7.594757,casablanca
+T3,T3,158,10,Afriquia,,33.554642,-7.592333,casablanca
+T3,T3,164,11,Dar Attouzani,,33.548915,-7.586522,casablanca
+T3,T3,161,12,Bd Mohammed Vi,,33.543522,-7.581526,casablanca
+T3,T3,154,13,6 Novembre,,33.546616,-7.575662,casablanca
+T3,T3,156,14,Abdessalam Ennaciri,,33.548512,-7.572505,casablanca
+T3,T3,180,15,Jardin Alesco,,33.550819,-7.568671,casablanca
+T3,T3,173,16,Hay Lalla Meriem,,33.557262,-7.558001,casablanca
+T3,T3,177,17,Idriss El Allam,,33.559666,-7.55089,casablanca
+T3,T3,157,18,Abdelkader Essahraoui,,33.555759,-7.547525,casablanca
+T3,T3,153,19,10-Mars,,33.55182,-7.550986,casablanca
+T3,T3,175,20,Hay Al Wahda Terminus,,33.545766,-7.547381,casablanca
+T4,T4,190,1,Parc De La Ligue Arabe Terminus,,33.587935,-7.621748,casablanca
+T4,T4,188,2,Mers Sultan,,33.587665,-7.615892,casablanca
+T4,T4,181,3,Jaber Ibn Hayane,,33.588753,-7.607661,casablanca
+T4,T4,169,4,La Gironde,,33.58736,-7.60094,casablanca
+T4,T4,179,5,Ifni,,33.584669,-7.598034,casablanca
+T4,T4,159,6,Ain Borja,,33.580251,-7.591795,casablanca
+T4,T4,170,7,Gare Oulad Ziane,,33.575891,-7.585624,casablanca
+T4,T4,174,8,Hay Tissir,,33.572387,-7.580565,casablanca
+T4,T4,162,9,Chtaiba,,33.565173,-7.570755,casablanca
+T4,T4,160,10,Boulevard Du Nil,,33.566439,-7.564725,casablanca
+T4,T4,176,11,Hay Assalama,,33.567682,-7.558374,casablanca
+T4,T4,182,12,Mohammed Bouziane,,33.563561,-7.554288,casablanca
+T4,T4,178,13,Idriss El Harti,,33.561418,-7.550958,casablanca
+T4,T4,172,14,Hay El Falah,,33.563379,-7.547674,casablanca
+T4,T4,167,15,Faculté Ben Msik,,33.566084,-7.542985,casablanca
+T4,T4,185,16,Mohammed Jaudar,,33.568404,-7.536147,casablanca
+T4,T4,186,17,Moulay Rachid,,33.571491,-7.531256,casablanca
+T4,T4,191,18,Zone Industrielle,,33.570725,-7.52395,casablanca
+T4,T4,187,19,Mohammed Erradi Terminus,,33.5691,-7.517936,casablanca

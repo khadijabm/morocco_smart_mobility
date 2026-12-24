@@ -1,0 +1,189 @@
+stop_id,stop_name,stop_name_ar,lat,lon,lines,modes,routes_count,has_shelter,has_bench,city
+1242056085,Palais de Justice,,32.887795,-6.915802,L2;L6,bus,2,False,False,Khouribga
+1242057161,L4 Incia,,32.888404,-6.919088,L6,bus,1,False,False,Khouribga
+1242098174,Arrêt 1242098174,,32.867497,-6.87849,L11;L9,bus,2,False,False,Khouribga
+1242098252,Portail de la Liberte,,32.877014,-6.898619,L2,bus,1,False,False,Khouribga
+1952747296,Ezzahraoui,,32.872315,-6.903613,L1;L11;L7,bus,3,False,False,Khouribga
+1952747305,Université Hassan 1,,32.870365,-6.905621,L1;L11;L7,bus,3,False,False,Khouribga
+2140233161,Arrêt 2140233161,,32.868844,-6.892436,L11,bus,1,False,False,Khouribga
+2994962505,La Province,,32.895538,-6.909909,L1;L5;L6;L7,bus,4,False,False,Khouribga
+3170850778,Lycee Badr,,32.87141,-6.89497,L1;L2;L7,bus,3,False,False,Khouribga
+4033980474,Palais de Justice,,32.887609,-6.915864,L2;L6,bus,2,False,False,Khouribga
+4033980475,L4 Pharmacie Al Massira,,32.887703,-6.897325,L10;L5S,bus,2,False,False,Khouribga
+4033980476,Marjane,,32.885931,-6.907961,L10;L11;L2;L3;L5;L5S;L9,bus,7,False,False,Khouribga
+4033980477,L4 Takaddoum,,32.890397,-6.927769,,bus,0,False,False,Khouribga
+4033980479,L4 Ariha,,32.892854,-6.938712,L4,bus,1,False,False,Khouribga
+4033980480,L4 Ecole Morabitine,,32.889207,-6.890436,,bus,0,False,False,Khouribga
+4033980484,L4 Ariha,,32.89305,-6.93874,L4,bus,1,False,False,Khouribga
+4033980485,L4 Ecole Al Amal,,32.892231,-6.935142,L5S,bus,1,False,False,Khouribga
+4033980486,L4 Cheikh Ahmed Hiba,,32.889763,-6.888668,L4,bus,1,False,False,Khouribga
+4033980487,Cadastre,,32.887272,-6.913332,L2;L6,bus,2,False,False,Khouribga
+4033980488,L4 Pharmacie Al Massira,,32.88758,-6.8973,L10;L5S,bus,2,False,False,Khouribga
+4033982489,Cadastre,,32.887093,-6.913401,L2;L6,bus,2,False,False,Khouribga
+4033982490,Marjane,,32.88615,-6.907917,L10;L11;L2;L3;L5;L5S;L9,bus,7,False,False,Khouribga
+4033982491,L4 Incia,,32.888199,-6.919024,L6,bus,1,False,False,Khouribga
+4033982492,Ecole Al Amal,,32.891899,-6.935253,L5S,bus,1,False,False,Khouribga
+4033982493,L4 Ecole Morabitine,,32.889317,-6.890465,,bus,0,False,False,Khouribga
+4033982494,Patisserie La Shope,,32.886133,-6.904262,L10;L2;L3;L5S,bus,4,False,False,Khouribga
+4033982495,L4 Takaddoum,,32.890254,-6.92783,,bus,0,False,False,Khouribga
+4033982496,Al Massira,,32.887276,-6.899454,L10;L2;L5S,bus,3,False,False,Khouribga
+4033982497,Ensemble Artisanal,,32.886739,-6.910893,L10;L11;L1A;L2;L3;L3S;L5;L5S;L6;L7;L9,bus,11,False,False,Khouribga
+4033982498,L4 Arrondissement Police,,32.888733,-6.892926,,bus,0,False,False,Khouribga
+4033982499,L4 Cheikh Ahmed Hiba,,32.889655,-6.888646,L4,bus,1,False,False,Khouribga
+4033982500,Patisserie Idrissi,,32.889472,-6.924124,,bus,0,False,False,Khouribga
+4033982501,Al Massira,,32.88701,-6.899417,L10;L2;L5S,bus,3,False,False,Khouribga
+4033982502,Ensemble Artisanal,,32.88656,-6.910909,L10;L11;L1A;L2;L3;L3S;L5;L5S;L6;L7;L9,bus,11,False,False,Khouribga
+4033982503,L4 Al Fath,,32.891294,-6.931419,,bus,0,False,False,Khouribga
+4033982505,Patisserie Idrissi,,32.889338,-6.924192,,bus,0,False,False,Khouribga
+4033982509,Patisserie La Shope,,32.885929,-6.904252,L10;L2;L3;L5S,bus,4,False,False,Khouribga
+4033982512,L4 Arrondissement Police,,32.888613,-6.892912,,bus,0,False,False,Khouribga
+4033982513,L4 Al Fath,,32.891151,-6.931617,,bus,0,False,False,Khouribga
+4033991269,La Grande Poste,,32.881548,-6.911396,L11;L3;L3S;L5S;L7;L9,bus,6,False,False,Khouribga
+4033991270,Institute de promotion Khouribga,,32.871083,-6.906647,L1;L11;L7,bus,3,False,False,Khouribga
+4033991273,Complexe Sportif OCP,,32.875304,-6.905653,L1;L11;L7,bus,3,False,False,Khouribga
+4033991274,Labyoute,,32.874178,-6.900199,L2;L7,bus,2,False,False,Khouribga
+4033991276,Parc de La Fontaine OCP,,32.877803,-6.910648,L5;L5S;L7,bus,3,False,False,Khouribga
+4033991278,Mosquée Al Mohammadi,,32.873678,-6.901869,L1;L7,bus,2,False,False,Khouribga
+4033991280,Alfred Beauge,,32.876523,-6.908183,L1;L7,bus,2,False,False,Khouribga
+4033991282,Parc de Milan,,32.879772,-6.905061,L11;L9,bus,2,False,False,Khouribga
+4033991283,Ecole Yacoub Al Mansour,,32.872734,-6.898104,L1;L2;L7,bus,3,False,False,Khouribga
+4033991284,Quartier Benjeloune,,32.874456,-6.891385,L1;L1A;L2;L7,bus,4,False,False,Khouribga
+4033991285,Parc Hassan 2,,32.878581,-6.899089,L2,bus,1,False,False,Khouribga
+4033998100,La Province,,32.895513,-6.909449,L1;L5;L6;L7,bus,4,False,False,Khouribga
+4033998105,Siège Cnss,,32.887423,-6.911039,L1;L10;L11;L1A;L3;L3S;L5S;L6;L7;L9,bus,10,False,False,Khouribga
+4033998108,Siège Cnss,,32.887448,-6.91141,L1;L10;L11;L1A;L3;L3S;L5S;L6;L7;L9,bus,10,False,False,Khouribga
+4033999047,Lycée Des Phosphates,,32.884089,-6.932005,L2;L5,bus,2,False,False,Khouribga
+4033999048,Quartier Industriele,,32.881823,-6.935657,L2,bus,1,False,False,Khouribga
+4033999049,Lycée Des Phosphates,,32.884188,-6.931793,L2;L5,bus,2,False,False,Khouribga
+4540334892,المكي الناصري,المكي الناصري,32.867118,-6.896822,,bus,0,False,False,Khouribga
+5148284216,Rue Nahda,,32.893182,-6.899684,L3S,bus,1,False,False,Khouribga
+5148286558,L3S Lycée Youssef Ibn Tachfine,,32.894242,-6.895258,L3S,bus,1,False,False,Khouribga
+6817533963,L3 Pharmacie Assouna,,32.877305,-6.928668,L3;L3S,bus,2,False,False,Khouribga
+6916289855,Quartier Orange.,,32.898085,-6.90249,L1,bus,1,False,False,Khouribga
+6917186367,Hôpital Hassan II,,32.890628,-6.906201,L10;L3;L3S;L5,bus,4,False,False,Khouribga
+6917186369,L3 Sempione,,32.875889,-6.925025,L3;L3S;L6,bus,3,False,False,Khouribga
+6917186370,L3-L3S-L5S Bvd Marrakech,,32.880395,-6.91956,L3;L3S;L5S;L6,bus,4,False,False,Khouribga
+6917186371,L3 Bvd.Ariha,,32.872376,-6.932,L3;L3S,bus,2,False,False,Khouribga
+6917186372,Parc Yasmina,,32.89112,-6.895213,L10,bus,1,False,False,Khouribga
+6917186373,L3 Cimetière Hamo,,32.875276,-6.923124,L3;L3S;L6,bus,3,False,False,Khouribga
+6917186374,L3 Ofptt,,32.877205,-6.921809,L3;L3S;L6,bus,3,False,False,Khouribga
+6917186375,L3-L3S-L5S Bvd Marrakech,,32.880555,-6.919577,L3;L3S;L5S;L6,bus,4,False,False,Khouribga
+6917186378,L3 Ofptt,,32.877241,-6.92201,L3;L3S;L6,bus,3,False,False,Khouribga
+6917186380,L3-L3S Massira,,32.888116,-6.897846,L10;L5S,bus,2,False,False,Khouribga
+6917186381,Parc Yasmina,,32.891183,-6.895473,L10;L5S,bus,2,False,False,Khouribga
+6917186383,Angle Bvd. Hana,,32.875786,-6.929627,L3;L3S,bus,2,False,False,Khouribga
+6917186384,L3 Pharmacie Assouna,,32.877214,-6.92878,L3;L3S,bus,2,False,False,Khouribga
+6917210985,Place Al Moujahidin,,32.885229,-6.911594,L1;L11;L3;L3S;L5;L7;L9,bus,7,False,False,Khouribga
+6917210991,L3 Sempione,,32.875732,-6.925034,L3;L3S;L6,bus,3,False,False,Khouribga
+6917210992,L3 Cimetière Hamo,,32.87538,-6.923285,L3;L3S;L6,bus,3,False,False,Khouribga
+6917210994,L3 Hay Ryad,,32.870984,-6.928369,L3;L3S,bus,2,False,False,Khouribga
+6917210996,Entrée Hay Ryad,,32.869368,-6.927625,L3;L3S,bus,2,False,False,Khouribga
+6917211000,L3S Boulevard Du 16 Novembre,,32.892013,-6.904524,L3S,bus,1,False,False,Khouribga
+6917211002,L3 Angle Bvd. Hana,,32.87592,-6.92976,L3;L3S,bus,2,False,False,Khouribga
+6917211004,Hôpital Hassan II,,32.890515,-6.90616,L10;L3;L3S;L5,bus,4,False,False,Khouribga
+6917211006,Entrée Hay Ryad,,32.869222,-6.927432,L3;L3S,bus,2,False,False,Khouribga
+6917211008,Massira,,32.888282,-6.898069,L10;L5S,bus,2,False,False,Khouribga
+6917211011,L3 Bvd.Ariha,,32.872626,-6.931776,L3;L3S,bus,2,False,False,Khouribga
+6917211015,L3 Hay Faraj,,32.86513,-6.930275,L3;L3S,bus,2,False,False,Khouribga
+6917211019,Hay Ryad,,32.871231,-6.928185,L3;L3S,bus,2,False,False,Khouribga
+6917235786,Médiathèque,,32.88198,-6.899939,L2,bus,1,False,False,Khouribga
+6917235787,Médiathèque,,32.881989,-6.900212,L2,bus,1,False,False,Khouribga
+6917235788,Ouardigha,,32.88648,-6.932435,L2;L5;L5S,bus,3,False,False,Khouribga
+6917235789,Bvd Maghreb Arabi,,32.884127,-6.926975,L2;L5S,bus,2,False,False,Khouribga
+6917235797,Bvd Maghreb Arabi,,32.883946,-6.927125,L2;L5S,bus,2,False,False,Khouribga
+6917235798,Ouardigha,,32.886301,-6.932663,L2;L5;L5S,bus,3,False,False,Khouribga
+6917235800,Boulevard De Palestine,,32.883606,-6.921833,L2;L3S;L5S;L6,bus,4,False,False,Khouribga
+6917254202,Hay Zaitouna II,,32.88175,-6.934357,,bus,0,False,False,Khouribga
+6917254207,Pharmacie Al Chaabia,,32.896498,-6.933045,L5;L5S,bus,2,False,False,Khouribga
+6917254209,L06 College El Massira,,32.87895,-6.925779,L6,bus,1,False,False,Khouribga
+6917254210,L06 College El Massira,,32.878905,-6.925951,L6,bus,1,False,False,Khouribga
+6917254211,L6 Marjane,,32.886953,-6.908905,L10;L11;L3;L5S;L6;L9,bus,6,False,False,Khouribga
+6917254213,Bvd. 16 Novembre,,32.887274,-6.905283,L3;L5,bus,2,False,False,Khouribga
+6917254216,Ofppt,,32.893787,-6.910268,L1;L5;L6;L7,bus,4,False,False,Khouribga
+6917254223,École Al Amal,,32.890813,-6.933775,L5;L5S,bus,2,False,False,Khouribga
+6917254225,Bvd. 16 Novembre,,32.887438,-6.905421,L3;L5,bus,2,False,False,Khouribga
+6917254226,Ofppt,,32.893654,-6.909822,L1;L5;L6;L7,bus,4,False,False,Khouribga
+6917254233,Pharmacie Al Chaabia,,32.896579,-6.933313,L5;L5S,bus,2,False,False,Khouribga
+6917254245,École Al Amal,,32.890923,-6.934061,L5;L5S,bus,2,False,False,Khouribga
+6917254247,Quartier Erac,,32.882419,-6.931559,L2;L5,bus,2,False,False,Khouribga
+10040850641,Quartier Erac,,32.882486,-6.931267,L2;L5,bus,2,False,False,Khouribga
+10040850642,Parc De Jérusalem,,32.885692,-6.9305,L2;L5S,bus,2,False,False,Khouribga
+10040850643,Parc De Jérusalem,,32.885842,-6.930339,L2;L5S,bus,2,False,False,Khouribga
+10040850644,Hay Badr,,32.871806,-6.89308,L1;L2;L7,bus,3,False,False,Khouribga
+10040850645,Boulevard Mohammed V,,32.880183,-6.911797,L1;L5;L5S;L7,bus,4,False,False,Khouribga
+10040850648,Lycee Ibn Yassine,,32.871758,-6.912858,L5;L5S,bus,2,False,False,Khouribga
+10040850649,Quartier El Hanaa,,32.86873,-6.91421,L5;L5S,bus,2,False,False,Khouribga
+10040850650,Quartier El Hanaa,,32.868705,-6.914059,L5;L5S,bus,2,False,False,Khouribga
+10040880622,Place Al Firdaws,,32.890241,-6.90789,L10;L3;L3S;L6;L9,bus,5,False,False,Khouribga
+10040880623,Complexe Culturel,,32.890518,-6.910564,L1;L10;L3;L3S;L6;L7,bus,6,False,False,Khouribga
+10040880626,L06 Residence Far,,32.875072,-6.943344,L6,bus,1,False,False,Khouribga
+10040880627,L6 Pharmacie Al Hayat,,32.880007,-6.929988,L6,bus,1,False,False,Khouribga
+10040880628,Boulevard Brahim Roudan,,32.885231,-6.920578,L2;L6,bus,2,False,False,Khouribga
+10040960512,Place Al Moujahidin,,32.885206,-6.911762,L1;L11;L3;L3S;L5;L7;L9,bus,7,False,False,Khouribga
+10042756078,Complexe Culturel,,32.890585,-6.910863,L1;L10;L3;L3S;L6;L7,bus,6,False,False,Khouribga
+10042756079,Alfred Beauge,,32.876665,-6.908059,L1;L7,bus,2,False,False,Khouribga
+10042756097,Quartier Benjeloune,,32.874353,-6.891258,L1;L1A;L2;L7,bus,4,False,False,Khouribga
+10042756098,Hay Badr,,32.871741,-6.892947,L1;L2;L7,bus,3,False,False,Khouribga
+10042756099,Lycee Badr,,32.871311,-6.895196,L1;L2;L7,bus,3,False,False,Khouribga
+10042756100,Ecole Yacoub Al Mansour,,32.872581,-6.898195,L1;L2;L7,bus,3,False,False,Khouribga
+10042756101,Mosquée Al Mohammadi,,32.873835,-6.901878,L1;L7,bus,2,False,False,Khouribga
+10042756102,Ezzahraoui,,32.872391,-6.903793,L1;L11;L7,bus,3,False,False,Khouribga
+10042756103,Université Hassan 1,,32.870191,-6.905607,L1;L11;L7,bus,3,False,False,Khouribga
+10042756104,Complexe Sportif OCP,,32.875311,-6.905487,L1;L11;L7,bus,3,False,False,Khouribga
+10042756105,Boulevard Mohammed V,,32.880187,-6.911954,L1;L5;L5S;L7,bus,4,False,False,Khouribga
+10042948242,Boulevard Brahim Roudan,,32.885252,-6.920443,L2;L6,bus,2,False,False,Khouribga
+10042948243,Boulevard De Palestine,,32.883406,-6.921932,L2;L5S;L6,bus,3,False,False,Khouribga
+10042948245,Hay Zaitouna II,,32.881597,-6.9344,,bus,0,False,False,Khouribga
+10042948247,Quartier Industriele,,32.88163,-6.935576,L2,bus,1,False,False,Khouribga
+10042948248,Parc Hassan 2,,32.878565,-6.899268,L2,bus,1,False,False,Khouribga
+10042948250,Portail de la Liberte,,32.877023,-6.898815,L2,bus,1,False,False,Khouribga
+10042948251,Labyoute,,32.874258,-6.900449,L2;L7,bus,2,False,False,Khouribga
+10043201604,L3 Hay Faraj,,32.865229,-6.930458,L3;L3S,bus,2,False,False,Khouribga
+10043201605,Cafe Viterbo,,32.874751,-6.933636,L3;L3S,bus,2,False,False,Khouribga
+10043201606,Cafe Viterbo,,32.874767,-6.933962,L3;L3S,bus,2,False,False,Khouribga
+10043201607,L3 Mosquee Bilal,,32.876066,-6.932192,L3;L3S,bus,2,False,False,Khouribga
+10043201608,L3 Mosquee Bilal,,32.8767,-6.931884,L3;L3S,bus,2,False,False,Khouribga
+10043746187,Q. Zitouna,,32.868701,-6.892792,L11;L5,bus,2,False,False,Khouribga
+10043746189,Complexe Sportif Zaitouna,,32.867674,-6.894648,L5,bus,1,False,False,Khouribga
+10043746190,Mosquee Amr Ben Khetab,,32.866977,-6.897958,L5,bus,1,False,False,Khouribga
+10043746191,Bvd. Zerktouni,,32.865937,-6.901471,L5,bus,1,False,False,Khouribga
+10043746192,Bvd. Zerktouni,,32.865798,-6.901384,L5,bus,1,False,False,Khouribga
+10043746194,المكي الناصري,المكي الناصري,32.867088,-6.896916,,bus,0,False,False,Khouribga
+10043746195,Quartier Zaitoun,,32.864866,-6.905139,L5,bus,1,False,False,Khouribga
+10043746196,Quartier Zaitoun,,32.864731,-6.905035,L5,bus,1,False,False,Khouribga
+10043746197,Ecole Imam Khazali,,32.865587,-6.908306,L5,bus,1,False,False,Khouribga
+10043746198,Ecole Imam Khazali,,32.865403,-6.908385,L5,bus,1,False,False,Khouribga
+10043746203,Bd 9 Avril Coll Al Khanssa,,32.865684,-6.910705,L5;L5S,bus,2,False,False,Khouribga
+10043746204,Bd 9 Avril Coll Al Khanssa,,32.865667,-6.910973,L5;L5S,bus,2,False,False,Khouribga
+10043746206,Lycee Ibn Yassine,,32.871837,-6.913017,L5;L5S,bus,2,False,False,Khouribga
+10043746208,Parc de La Fontaine OCP,,32.877817,-6.91054,L5;L5S;L7,bus,3,False,False,Khouribga
+10043746213,lycee el mouahidine,,32.893067,-6.915737,L5,bus,1,False,False,Khouribga
+10043746214,lycee el mouahidine,,32.893125,-6.91536,L5,bus,1,False,False,Khouribga
+10043746215,Bvd Mouqaouama,,32.89228,-6.917441,L5;L5S,bus,2,False,False,Khouribga
+10043746216,Bvd Mouqaouama,,32.89241,-6.91751,L5;L5S,bus,2,False,False,Khouribga
+10043750417,Pharmacie De La Resistence,,32.89187,-6.91995,L5;L5S,bus,2,False,False,Khouribga
+10043750418,Pharmacie De La Resistence,,32.892047,-6.919962,L5;L5S,bus,2,False,False,Khouribga
+10043750419,Bvd 11 Janvier Bab Swiqa,,32.894663,-6.919888,L5;L5S,bus,2,False,False,Khouribga
+10043750420,Bvd 11 Janvier Bab Swiqa,,32.894741,-6.920093,L5;L5S,bus,2,False,False,Khouribga
+10043750421,Arrêt 10043750421,,32.896705,-6.922333,L5;L5S,bus,2,False,False,Khouribga
+10043750422,Ecole Anas Ibn Malik,,32.896971,-6.922364,L5;L5S,bus,2,False,False,Khouribga
+10043750423,Bvd Marche Verte,,32.897495,-6.925478,L5;L5S,bus,2,False,False,Khouribga
+10043750424,Bvd Marche Verte,,32.897712,-6.925509,L5;L5S,bus,2,False,False,Khouribga
+10043750425,Avola,,32.897884,-6.930685,L5;L5S,bus,2,False,False,Khouribga
+10043750426,Avola,,32.898115,-6.930645,L5;L5S,bus,2,False,False,Khouribga
+10043750427,Hay Fath,,32.894551,-6.933453,L5;L5S,bus,2,False,False,Khouribga
+10043750428,Hay Fath,,32.894559,-6.933801,L5;L5S,bus,2,False,False,Khouribga
+10043781411,L9-L11 Cheikh Zaid,,32.880359,-6.907141,L11;L9,bus,2,False,False,Khouribga
+10043781412,L9-L11 OCP,,32.879594,-6.903409,L11;L9,bus,2,False,False,Khouribga
+10043781413,L9 Cafe Ok,,32.880137,-6.900617,L9,bus,1,False,False,Khouribga
+10043781414,L9 Tir Aux Pegeons,,32.877523,-6.886228,L9,bus,1,False,False,Khouribga
+10043851652,L10 Lafarge,,32.898117,-6.876417,L10,bus,1,False,False,Khouribga
+10043851653,Cadi Ayyad,,32.893632,-6.893355,L10;L3S,bus,2,False,False,Khouribga
+10043851654,Cadi Ayyad,,32.893442,-6.893061,L10;L3S,bus,2,False,False,Khouribga
+10045360745,Souk Al Had D Khouribga,,32.851102,-6.918563,L3S;L5S,bus,2,False,False,Khouribga
+11928188963,Arrêt 11928188963,,32.886016,-6.908087,L10;L11;L3;L5S;L9,bus,5,False,False,Khouribga
+12306004917,Institute de promotion Khouribga,,32.871138,-6.906422,L1;L11;L7,bus,3,False,False,Khouribga
+12306007059,Mosquee Amr Ben Khetab,,32.866857,-6.897918,L5,bus,1,False,False,Khouribga
+12306007060,Complexe Sportif Zaitouna,,32.867505,-6.894474,L5,bus,1,False,False,Khouribga
+12306007061,Q. Zitouna,,32.86852,-6.892628,L11;L5,bus,2,False,False,Khouribga
+12852175201,حافلات,,32.884323,-6.909402,,bus,0,False,False,Khouribga

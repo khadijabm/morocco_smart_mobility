@@ -1,0 +1,131 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+5762251,L6,bus,L6 Place Maréchal - Mekanssa,Place Maréchal_,_Mekanssa,Casabus,14.24,33,#E63946,casabus
+6256526,L7,bus,L7 Place Maréchal - Sidi Maârouf,Place Maréchal,Sidi Maârouf,Casabus,20.84,25,#E63946,casabus
+6256719,L9E,bus,L9E BD. Houphouët Boigny - Ennassim,BD. Houphouët Boigny,Ennassim,Casabus,16.74,34,#E63946,casabus
+6262065,L62,bus,L62 Moulay Youssef(Hôpital Sofi) - Lahraouienne,Moulay Youssef(Hôpital Sofi),Lahraouienne,Casabus,29.37,27,#E63946,casabus
+6262402,L40,bus,L40 Place Oued Al Makhazine - Tacharouk,Place Oued Al Makhazine,Tacharouk,Casabus,22.92,27,#E63946,casabus
+6262519,L11,bus,L11 Daouliz - Mosquée Salmia,Daouliz,Mosquée Salmia,Casabus,17.62,35,#E63946,casabus
+6268217,L5,bus,L5 Gare Casa Port-Terminus Riad El Oulfa 3,Gare Casa Port,Terminus Riad El Oulfa 3,Casabus,26.73,21,#E63946,casabus
+6268421,L20,bus,L20 Gare Routiere - Riad Oulfa,Gare Routiere,Riad Oulfa,Casabus,13.99,25,#E63946,casabus
+6268493,L43,bus,L43 Hôpital Sofi - Doha,Hôpital Sofi,Doha,Casabus,28.54,29,#E63946,casabus
+6269903,L312,bus,L 312:Nouaceur-Sbata Jamila,Nouaceur,Sbata Jamila,Casabus,60.71,31,#E63946,casabus
+6270288,L306,bus,L306 Mâarif-Lakhiaita,Mâarif,Lakhiaita,Casabus,41.44,27,#E63946,casabus
+6270382,L72,bus,L72 Salmia 2 Terminus - Sidi Al Khadir,Salmia 2 Terminus,Sidi Al Khadir,Casabus,17.36,36,#E63946,casabus
+6278180,L67,bus,L67 Moulay Youssef(Hôpital Sofi) - Ouad Dahab,Moulay Youssef(Hôpital Sofi),Ouad Dahab,Casabus,14.03,32,#E63946,casabus
+6278181,L64,bus,L64 Ouad Dahab - Bernoussi,Ouad Dahab,Bernoussi,Casabus,17.93,29,#E63946,casabus
+6278470,L65,bus,L65 Harbili - Hay El Fadl,Harbili,Hay El Fadl,Casabus,35.72,29,#E63946,casabus
+6278575,2,bus,Ligne 2: Place Concorde - Noor City,,,Casabus,0.01,0,#E63946,casabus
+6278638,L82,bus,L82 Sakani - Place Concorde,Sakani,Place Concorde,Casabus,16.12,27,#E63946,casabus
+6281535,L60,bus,L60 Moulay Youssef(Hôpital Sofi) - Jamila,Moulay Youssef(Hôpital Sofi),Jamila,Casabus,12.76,28,#E63946,casabus
+6281643,L33,bus,L33 Place Concorde - Anassi,Place Concorde,Anassi,Casabus,14.54,21,#E63946,casabus
+6281772,L56,bus,L56 Oliverie - Tacharouk,Oliverie,Tacharouk,Casabus,23.24,41,#E63946,casabus
+6281796,L63,bus,L63 Salmia 2 Terminus - Sidi Al Khadir,Salmia 2 Terminus,Sidi Al Khadir,Casabus,18.45,41,#E63946,casabus
+6283392,L22,bus,L22 Place Maréchal - Mandarouna,Place Marechal,Mandarouna,Casabus,11.94,24,#E63946,casabus
+6283432,L606,bus,L606 Sidi Hajjaj-Bernoussi,Sidi Hajjaj,Bernoussi,Casabus,41.1,30,#E63946,casabus
+6287029,L23,bus,L23 Cinéma Rif - Mansouria,Cinéma Rif,Mansouria,Casabus,19.01,40,#E63946,casabus
+6287182,L97,bus,L97 Anassi - Mâarif,Anassi,Mâarif,Casabus,33.67,39,#E63946,casabus
+6287399,L97B,bus,L97B Faculté Ben M'Sick - Lissasfa,Faculté Ben M'Sick,Lissasfa,Casabus,36.0,47,#E63946,casabus
+6287663,L904,bus,L904 Tit Mellil - ISTAHT Mohammedia,Tit Mellil,ISTAHT Mohammedia,Casabus,46.16,29,#E63946,casabus
+6288826,L900,bus,L900 Sidi Belyout - Rachidia,Sidi Belyout,Rachidia,Casabus,28.51,26,#E63946,casabus
+6288951,L800,bus,L800 Tariq - Faculté (Mohammedia),Tariq,Faculté (Mohammedia),Casabus,45.47,28,#E63946,casabus
+6289070,L301,bus,L301 Hay Hassani-Fouala,T. Hay Hassani,T. Fouala,Casabus,48.95,24,#E63946,casabus
+6289768,25,bus,Ligne 25 : Mansouria - Place Maréchal,,,Casabus,0.01,3,#E63946,casabus
+6292188,L300,bus,L300 Quartier Hôpitaux - Bouskoura,Quartier Hôpitaux,Bouskoura,Casabus,21.13,37,#E63946,casabus
+6292331,L143,bus,L143 Ferara - Tacharouk,Ferara,Tacharouk,Casabus,35.6,45,#E63946,casabus
+6292387,L107,bus,L107 Tacharouk - Lissasfa,Tacharouk,Lissasfa,Casabus,22.19,44,#E63946,casabus
+6294647,24,bus,Ligne 24: Place Sraghna - Anassi,,,Casabus,0.01,2,#E63946,casabus
+6294756,L32D,bus,L32D Faculté de Ben M'Sick-Facultés de Mohammedia,Faculté de Ben M'Sick,Facultés de Mohammedia,Casabus,67.73,17,#E63946,casabus
+6294768,150,bus,Ligne 150: Moulay Thami - Hay Hassani T2,,,Casabus,0.01,5,#E63946,casabus
+6294875,87,bus,Ligne 87: Kodia - Pasteur,,,Casabus,0.01,1,#E63946,casabus
+6294886,L139,bus,L139 Marjane Aïn Sbaâ - Hôpital Sofi,Marjane Aïn Sbaâ,Hôpital Sofi,Casabus,21.56,23,#E63946,casabus
+6296033,L38,bus,L38 Hay El Falah - El Hank,Hay El Falah,El Hank,Casabus,15.14,35,#E63946,casabus
+6296908,L84,bus,L84 Farah Salam - BD. Houphouët Boigny,Farah Salam,BD. Houphouët Boigny,Casabus,23.51,27,#E63946,casabus
+6297007,L90,bus,L90 Bernoussi - Musée Alsa,Bernoussi,Musée Alsa,Casabus,30.61,37,#E63946,casabus
+7431685,L64,bus,L64 Bernoussi - Ouad Dahab,Bernoussi,Ouad Dahab,Casabus,23.84,30,#E63946,casabus
+7431788,24,bus,Ligne 24: Anassi - Place Sraghna,,,Casabus,0.01,2,#E63946,casabus
+7432339,L65,bus,L65 Hay El Fadl-Harbili,Hay El Fadl,Harbili,Casabus,35.7,29,#E63946,casabus
+7432397,L72,bus,L72 Sidi Al Khadir - Salmia 2 Terminus,Sidi Al Khadir,Salmia 2 Terminus,Casabus,17.14,37,#E63946,casabus
+7433132,L67,bus,L67 Ouad Dahab - Moulay Youssef(Hôpital Sofi),Ouad Dahab,Moulay Youssef(Hôpital Sofi),Casabus,22.81,32,#E63946,casabus
+7433169,L97B,bus,L97B Lissasfa - Faculté Ben M'Sick,Lissasfa,Faculté Ben M'Sick,Casabus,35.65,44,#E63946,casabus
+7433257,L97,bus,L97 Mâarif - Anassi,Mâarif,Anassi,Casabus,33.65,39,#E63946,casabus
+7433385,L63,bus,L63 Sidi Al Khadir - Salmia 2 Terminus,Sidi Al Khadir,Salmia 2 Terminus,Casabus,29.05,39,#E63946,casabus
+7433635,L6,bus,L6 Mekanssa - Place Maréchal,Mekanssa,Place Maréchal,Casabus,13.63,30,#E63946,casabus
+7434554,L904,bus,L904 ISTAHT Mohammedia - Tit Mellil,ISTAHT Mohammedia,Tit Mellil,Casabus,54.18,28,#E63946,casabus
+7440698,L20,bus,L20 Riad Oulfa - Gare Routiere,Riad Oulfa,Gare Routiere,Casabus,14.16,28,#E63946,casabus
+7440789,L40,bus,L40 Tacharouk - Place Oued Al Makhazine,Tacharouk,Place Oued Al Makhazine,Casabus,12.94,22,#E63946,casabus
+7441424,L90,bus,L90 Musée Alsa - Bernoussi,Musée Alsa,Bernoussi,Casabus,30.17,34,#E63946,casabus
+7441933,L312,bus,L 312 Sbata Jamila-Nouaceur,,,Casabus,66.86,31,#E63946,casabus
+7455587,L7,bus,L7 Sidi Maârouf - Place Maréchal,Sidi Maârouf,Place Maréchal,Casabus,17.45,25,#E63946,casabus
+7458098,L9E,bus,L9E Nassim - BD. Houphouët Boigny,Ennassim,BD. Houphouët Boigny,Casabus,26.48,34,#E63946,casabus
+7458143,L62,bus,L62 Lahraouienne - Moulay Youssef(Hôpital Sofi),Lahraouienne,Moulay Youssef(Hôpital Sofi),Casabus,30.18,27,#E63946,casabus
+7458168,L11,bus,L11 Mosquée Salmia - Daouliz,Mosquée Salmia,Daouliz,Casabus,29.95,34,#E63946,casabus
+7459596,L5,bus,L5 Terminus Riad El Oulfa 3-Gare Casa Port,Terminus Riad El Oulfa 3,Gare Casa Port,Casabus,25.32,22,#E63946,casabus
+7460155,L22,bus,L22 Mandarouna - Place Maréchal,Mandarouna,Place Marechal,Casabus,11.52,26,#E63946,casabus
+7460897,L23,bus,L23 Mansouria - Cinéma Rif,Mansouria,Cinéma Rif,Casabus,30.27,38,#E63946,casabus
+7461025,L32D,bus,L32D Facultés de Mohammedia-Faculté de Ben M'Sick,Facultés de Mohammedia,Faculté de Ben M'Sick,Casabus,55.98,17,#E63946,casabus
+7461109,L33,bus,L33 Anassi - Place Concorde,Anassi,Place Concorde,Casabus,14.39,18,#E63946,casabus
+7461278,L38,bus,L38 El Hank - Hay El Falah,El Hank,Hay El Falah,Casabus,15.07,33,#E63946,casabus
+7461643,L43,bus,L43 Doha - Hôpital Sofi,Doha,Hôpital Sofi,Casabus,33.79,29,#E63946,casabus
+7464856,L56,bus,L56 Tacharouk - Oliverie,Tacharouk,Oliverie,Casabus,22.7,40,#E63946,casabus
+7465467,L60,bus,L60 Jamila - Moulay Youssef(Hôpital Sofi),Jamila,Moulay Youssef(Hôpital Sofi),Casabus,12.74,29,#E63946,casabus
+7465664,L82,bus,L82 Place Concorde - Sakani,Place Concorde,Sakani,Casabus,19.07,28,#E63946,casabus
+7467231,87,bus,Ligne 87: Pasteur - Kodia,,,Casabus,0.01,1,#E63946,casabus
+7467650,L306,bus,L306 Lakhiaita-Mâarif,Lakhiaita,Mâarif,Casabus,46.63,27,#E63946,casabus
+7468727,L107,bus,L107 Lissasfa - Tacharouk,Lissasfa,Tacharouk,Casabus,36.26,45,#E63946,casabus
+7468990,139,bus,L139 Hôpital Sofi - Marjane Aïn Sbaâ,Hôpital Sofi,Marjane Aïn Sbaâ,Casabus,12.14,24,#E63946,casabus
+7469243,L300,bus,L300 Bouskoura - Quartier Hôpitaux,Bouskoura,Quartier Hôpitaux,Casabus,21.82,38,#E63946,casabus
+7469597,L301,bus,L301 Fouala - Hay Hassani,Fouala,Hay Hassani T2,Casabus,55.28,24,#E63946,casabus
+7469682,L800,bus,L800 Faculté (Mohammedia) - Tariq,Faculté (Mohammedia),Tariq,Casabus,28.03,28,#E63946,casabus
+7469987,L606,bus,L606 Bernoussi - Sidi Hajjaj,Bernoussi,Sidi Hajjaj,Casabus,17.93,31,#E63946,casabus
+7471480,86,bus,Ligne 86: Place Sraghna - Sakani,,,Casabus,0.01,0,#E63946,casabus
+7471481,86,bus,Ligne 86: Sakani - Place Sraghna,,,Casabus,0.02,0,#E63946,casabus
+7472663,169,bus,Ligne 169: Tariq - Salam 2,,,Casabus,13.36,17,#E63946,casabus
+7472664,169,bus,Ligne 169: Salam 2 - Tariq,,,Casabus,8.71,16,#E63946,casabus
+7869341,88,bus,Ligne 88: Al Yassir - Mansouria,,,Casabus,32.79,16,#E63946,casabus
+7869563,88,bus,Ligne 88: Mansouria - Al Yassir,,,Casabus,35.74,18,#E63946,casabus
+7873503,L120,bus,L120 Oued Al Makhazine - Mediouna,Oued Al Makhazine,Mediouna,Casabus,29.5,39,#E63946,casabus
+7873504,L120,bus,L120 Mediouna - Oued Al Makhazine,Mediouna,Oued Al Makhazine,Casabus,29.92,37,#E63946,casabus
+8122214,49,bus,049 ::: Facultés route d'El Jadida - Place de Sidi Maarouf,,,Casabus,0.01,0,#E63946,casabus
+8137224,L55,bus,L55 Ouled Mellouk - Moulay-Youssef,L55 Ouled-Mellouk,Moulay-Youssef - Renault,Casabus,29.33,31,#E63946,casabus
+8137225,L55,bus,L55 Moulay-Youssef - Ouled Mellouk,Moulay-Youssef - Renault,Ouled Mellouk,Casabus,28.75,29,#E63946,casabus
+14780325,L19,bus,L19 Place Maréchal - Terminus Riad El Oulfa 3,Place Maréchal,Terminus Riad El Oulfa 3,Casabus,22.4,29,#E63946,casabus
+14780326,L19,bus,L19 Terminus Riad El Oulfa 3 - Place Maréchal,Terminus Riad El Oulfa 3,Place Marechal,Casabus,17.7,25,#E63946,casabus
+14784754,L31,bus,L31 Place Sraghna - Sidi Maârouf(Ouled Haddou),Place Sraghna,Sidi Maârouf(Ouled Haddou),Casabus,23.68,23,#E63946,casabus
+14784755,L31,bus,L31 Sidi Maârouf(Ouled Haddou)-Place Sraghna,Sidi Maârouf(Ouled Haddou),Place Sraghna,Casabus,15.17,24,#E63946,casabus
+14785414,L35,bus,L35 Place Maréchal - Oulfa,Place Maréchal,Oulfa,Casabus,0.01,2,#E63946,casabus
+14785415,L35,bus,L35 Oulfa-Place Maréchal,Oulfa,Place Maréchal,Casabus,0.02,3,#E63946,casabus
+14785884,L39,bus,L39 El Mzabiyne - G.R. Ouled Ziane,El Mzabiyne,G.R. Ouled Ziane,Casabus,26.25,37,#E63946,casabus
+14785885,L39,bus,L39 G.R. Ouled Ziane-El Mzabiyne,G.R. Ouled Ziane,El Mzabiyne,Casabus,24.39,36,#E63946,casabus
+14785923,L50,bus,L50 Errahma - C. Sidi Belyout,Errahma,C. Sidi Belyout,Casabus,13.38,27,#E63946,casabus
+14785924,L50,bus,L50 C. Sidi Belyout-Errahma,C. Sidi Belyout,Errahma,Casabus,13.24,27,#E63946,casabus
+14786084,L51,bus,L51 G. R. Ouled Ziane-Errahma,G. R. Ouled Ziane,Errahma,Casabus,35.63,34,#E63946,casabus
+14786085,L51,bus,L51 Errahma-G. R. Ouled Ziane,Errahma,G. R. Ouled Ziane,Casabus,34.02,34,#E63946,casabus
+14862298,L900,bus,L900 Rachidia-Sidi Belyout,Rachidia,Sidi Belyout,Casabus,28.43,28,#E63946,casabus
+14863133,L902,bus,L902 :Sidi Moumen- Mohammédia Gare ONCF,Sidi Moumen,Mohammédia Gare ONCF,Casabus,19.0,22,#E63946,casabus
+14863134,L902,bus,L902 :Mohammédia Gare ONCF-Sidi Moumen,Mohammédia Gare ONCF,Sidi Moumen,Casabus,19.1,22,#E63946,casabus
+14866094,L608,bus,L608 Zi Bernoussi- Tit Mellil,Zi Bernoussi,Tit Mellil,Casabus,27.64,25,#E63946,casabus
+14866095,L608,bus,L608 Tit Mellil-Zi Bernoussi,Tit Mellil,Zi Bernoussi,Casabus,19.31,25,#E63946,casabus
+14866500,L604,bus,L604 Place Sraghna-Al Hamd,Place Sraghna,Al Hamd,Casabus,24.28,28,#E63946,casabus
+14866501,L604,bus,L604 Al Hamd-Place Sraghna,Al Hamd,Place Sraghna,Casabus,26.97,30,#E63946,casabus
+14867026,L600,bus,L600 Place Sidi Maarouf -Place Al Hamed,Place Sidi Maarouf,Place Al Hamed,Casabus,32.76,25,#E63946,casabus
+14867027,L600,bus,L600 Place Al Hamed-Place Sidi Maarouf,Place Sidi Maarouf,Place Al Hamed,Casabus,38.88,25,#E63946,casabus
+14873787,L143,bus,L143 Tacharouk-Ferara,Tacharouk,Ferara,Casabus,23.15,48,#E63946,casabus
+14885633,L68,bus,L68 Ouled Mellouk-Hay Salam,Ouled Mellouk,Hay Salam,Casabus,27.74,51,#E63946,casabus
+14885634,L68,bus,L68 Hay Salam-Ouled Mellouk,Hay Salam,Ouled Mellouk,Casabus,46.66,53,#E63946,casabus
+14885803,L79,bus,L79 Place Sraghna-Sidi Moumen,Place Sraghna,Sidi Moumen,Casabus,26.88,34,#E63946,casabus
+14885804,L79,bus,L79 Sidi Moumen-Place Sraghna,Sidi Moumen,Place Sraghna,Casabus,25.33,34,#E63946,casabus
+14889095,L84,bus,L84 BD. Houphouët Boigny-Farah Salam,Bv. Houphouët Boigny,Farah Salam,Casabus,24.1,27,#E63946,casabus
+14935305,L307,bus,L307 Lissasfa - Victoria,Lissasfa,Victoria,Casabus,46.25,22,#E63946,casabus
+14935306,L307,bus,L307 Victoria-Lissasfa,Victoria,Lissasfa,Casabus,38.74,22,#E63946,casabus
+14935993,L309,bus,L309 Mâarif (Bachkou) - Bouskoura (Andalous),Mâarif,Bouskoura,Casabus,20.57,22,#E63946,casabus
+14935994,L309,bus,L309 Bouskoura (Andalous)-Mâarif (Bachkou),Bouskoura,Mâarif,Casabus,20.59,22,#E63946,casabus
+14940037,L109,bus,L109 Gare Routière Ouled Ziane-Hay Zoubir,Gare Routière Ouled Ziane,Hay Zoubir,Casabus,17.17,33,#E63946,casabus
+14940038,L109,bus,L109 Hay Zoubir-Gare Routière Ouled Ziane,Hay Zoubir,Gare Routière Ouled Ziane,Casabus,26.51,34,#E63946,casabus
+14942770,L13,bus,L13 Sidi Belyout (Bd d'Anfa)-Terminus Kasbat Al amine,Sidi Belyout (Bd d'Anfa),Terminus Kasbat Al amine,Casabus,20.53,24,#E63946,casabus
+14942771,L13,bus,L13 Terminus Kasbat Al amine-Sidi Belyout (Bd d'Anfa),Terminus Kasbat Al amine,Sidi Belyout (Bd d'Anfa),Casabus,12.31,23,#E63946,casabus
+18041838,BW1,bus,BW1 Salmia 2-Omar Al Khayam,Salmia 2(Terminus),Omar Al Khayam(Terminus),CasaBusway,12.88,20,#E63946,casabus
+18041839,BW1,bus,BW1 Omar Al Khayam-Salmia 2,Omar Al Khayam(Terminus),Salmia 2(Terminus),CasaBusway,12.53,20,#E63946,casabus
+18056193,BW2,bus,BW2 Ouled Azzouz-Oulmès,Ouled Azzouz(Terminus),Oulmès(Terminus),CasaBusway,11.89,22,#E63946,casabus
+18056194,BW2,bus,BW2 Oulmès-Ouled Azzouz,Oulmès(Terminus),Ouled Azzouz(Terminus),CasaBusway,11.89,22,#E63946,casabus
+18093849,L310,bus,L310 Place Sraghna - Oulad Salah,Place Sraghna,Oulad Salah,Casabus,27.36,33,#E63946,casabus
+18093850,L310,bus,L310 Oulad Salah-Place Sraghna,Oulad Salah,Place Sraghna,Casabus,27.35,33,#E63946,casabus

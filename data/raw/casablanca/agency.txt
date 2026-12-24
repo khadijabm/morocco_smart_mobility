@@ -1,0 +1,3 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang
+3,Casatramway,https://www.casatramway.ma,Africa/Casablanca,fr
+1,Casabusway,https://www.casatramway.ma,Africa/Casablanca,fr

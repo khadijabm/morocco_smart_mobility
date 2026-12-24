@@ -1,0 +1,9 @@
+from_stop_id,to_stop_id,distance_m,duration_s,city
+31,61,136.0,97.1,casablanca
+61,31,136.0,97.1,casablanca
+31,98,185.7,132.7,casablanca
+98,31,185.7,132.7,casablanca
+61,98,96.3,68.8,casablanca
+98,61,96.3,68.8,casablanca
+71,88,71.3,50.9,casablanca
+88,71,71.3,50.9,casablanca

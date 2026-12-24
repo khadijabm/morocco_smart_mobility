@@ -1,0 +1,53 @@
+route_id,line_ref,mode,route_name,origin,destination,zone,length_km,stops_count,color,city
+6361809,2,bus,Ligne 2: Bab Jiaf - Aouinat el Hajjaj,,,City Bus Fès,17.73,1,#E63946,meknes
+6361810,3,bus,Ligne 3: Av d'Egypte - Complexe Ain Noqbi,,,City Bus Fès,9.25,2,#E63946,meknes
+7415904,2,bus,Ligne 2: Aouinat el Hajjaj - Bab Jiaf,,,City Bus Fès,15.75,1,#E63946,meknes
+7415983,3,bus,Ligne 3: Complexe Ain Noqbi - Av d'Egypte,,,City Bus Fès,12.98,2,#E63946,meknes
+7427562,N10,bus,Bus N10 Terminus Ouislane → Terminus Lahdim,Terminus Ouislane,Terminus Lahdim,City Bus Meknès,92.78,29,#E63946,meknes
+11321587,N3,bus,Bus N3 Sbata Mosquée Hassan II → Anciens Combattants,Sbata Mosquée Hassan II,Anciens Combattants,City Bus Meknès,37.25,17,#ff0011,meknes
+11322389,N3,bus,Bus N3 Anciens Combattants → Sbata Mosquée Hassan II,Anciens Combattants,Sbata Mosquée Hassan II,City Bus Meknès,33.74,19,#ff0011,meknes
+11326153,N10,bus,Bus N10 Terminus Lahdim → Terminus Ouislane,Terminus Lahdim,Terminus Ouislane,City Bus Meknès,59.22,27,#E63946,meknes
+11332446,N14,bus,Bus N14 Terminus Sidi Bouzekri → Terminus Bassatine,Terminus Sidi Bouzekri,Terminus Bassatine,City Bus Meknès,60.5,29,#E63946,meknes
+11333183,N14,bus,Bus N14 Terminus Bassatine → Teminus Sidi Bouzekri,Terminus Bassatine,Teminus Sidi Bouzekri,City Bus Meknès,61.04,31,#E63946,meknes
+11340546,N20,bus,Bus N20 Marché Central → Terminus EST Marjane,Marché Central,Terminus EST Marjane,City Bus Meknès,44.17,21,#E63946,meknes
+11340908,N20,bus,Bus N20 Terminus EST Marjane → Marché Central,Terminus EST Marjane,Marché Central,City Bus Meknès,48.82,23,#E63946,meknes
+11340975,N26,bus,Bus N26 Terminus Bassatine → Terminus EST Marjane,Terminus Bassatine,Terminus EST Marjane,City Bus Meknès,87.64,40,#E63946,meknes
+11343147,N26,bus,Bus N26 Terminus EST Marjane → Terminus Bassatine,Terminus EST Marjane,Terminus Bassatine,City Bus Meknès,60.42,3,#E63946,meknes
+11344560,N5,bus,Bus N5 Terminus Lahdim → Terminus Boustane Ouislane,Terminus Lahdim,Terminus Boustane Ouislane,City Bus Meknès,71.34,20,#E63946,meknes
+11344617,N5,bus,Bus N5 Terminus Boustane Ouislane → Terminus Lahdim,Terminus Boustane Ouislane,Terminus Lahdim,City Bus Meknès,46.1,2,#E63946,meknes
+11347421,N6,bus,Bus N6 Terminus Lahdim → Terminus Ain Taoujdate,Terminus Lahdim,Terminus Ain Taoujdate,City Bus Meknès,237.39,44,#E63946,meknes
+11349912,N6,bus,Bus N6 Terminus Ain Taoujdate → Terminus Lahdim,Terminus Ain Taoujdate,Terminus Lahdim,City Bus Meknès,234.18,45,#E63946,meknes
+11351129,N7,bus,Bus N7 Riad → Terminus Bougaraà,Riad,Terminus Bougaraà,City Bus Meknès,34.44,19,#E63946,meknes
+11351224,N7,bus,Bus N7 Terminus Bougaraà → Riad,Terminus Bougaraà,Riad,City Bus Meknès,43.6,21,#E63946,meknes
+11362333,N9,bus,Bus N9 Terminus Lahdim → Terminus Zouitina,Terminus Lahdim,Terminus Zouitina,City Bus Meknès,50.16,21,#E63946,meknes
+11362510,N9,bus,Bus N9 Terminus Zouitina → Terminus Lahdim,Terminus Zouitina,Terminus Lahdim,City Bus Meknès,49.17,22,#E63946,meknes
+11363644,N11,bus,Bus N11 Terminus Lahdim → Acima,Terminus Lahdim,Terminus Acima,City Bus Meknès,12.48,19,#E63946,meknes
+11363847,N11,bus,Bus N11 Acima → Terminus Lahdim,Terminus Acima,Terminus Lahdim,City Bus Meknès,20.79,19,#E63946,meknes
+11366193,RN12,bus,Bus RN12 Hôpital Mohamed V → Terminus Baramila,Hôpital Mohamed V,Terminus Baramila,City Bus Meknès,51.25,33,#E63946,meknes
+11369145,RN12,bus,Bus RN12 Terminus Baramila → Hôpital Mohamed V,Terminus Baramila,Hôpital Mohamed V,City Bus Meknès,53.72,32,#E63946,meknes
+11372027,N17,bus,Bus N17 Terminus Toulal → Terminus Hay Mly Ismail (Mosquée Anouar),Terminus Toulal,Terminus Hay Mly Ismail (Mosquée Anouar),City Bus Meknès,50.01,25,#E63946,meknes
+11375264,N17,bus,Bus N17 Terminus Hay Mly Ismail (Mosquée Anouar) → Terminus Toulal,Terminus Hay Mly Ismail (Mosquée Anouar),Terminus Toulal,City Bus Meknès,48.43,27,#E63946,meknes
+11490023,N19,bus,Bus N19 Terminus Borj Machkok → Terminus Bougaraà,Terminus Borj Machkok,Terminus Bougaraà,City Bus Meknès,60.92,39,#E63946,meknes
+11491029,N19,bus,Bus N19 Terminus Bougaraà → Terminus Borj Machkok,Terminus Bougaraà,Terminus Borj Machkok,City Bus Meknès,52.23,37,#E63946,meknes
+11494020,N21,bus,Bus N21 Carly → Terminus Hay Naim,Carly,Terminus Hay Naim,City Bus Meknès,38.49,27,#E63946,meknes
+11501632,N22,bus,Bus N22 Terminus Lahdim → Terminus Haj Kaddour,Terminus Lahdim,Terminus Haj Kaddour,City Bus Meknès,92.37,26,#E63946,meknes
+11503395,N23,bus,Bus N23 Terminus Lahdim → Marjane Supermarché,Terminus Lahdim,Marjane Supermarché,City Bus Meknès,20.87,21,#E63946,meknes
+11505289,N24,bus,Bus N24 Terminus Lahdim → Terminus Sébaàyoune,Terminus Lahdim,Terminus Sébaàyoune,City Bus Meknès,114.26,33,#E63946,meknes
+12448871,4,bus,Ligne 4:Lotissement My Driss II-Oued fes,,,City Bus Fès,10.93,12,#E63946,meknes
+12448872,4,bus,Ligne 4:Oued fes-Lotissement My Driss II,,,City Bus Fès,14.53,12,#E63946,meknes
+12459692,19,bus,Ligne 19 :Rcif-La gare ONCF,,,City Bus Fès,10.57,9,#E63946,meknes
+12459693,19,bus,Ligne 19 :La gare ONCF-Rcif,,,City Bus Fès,5.02,9,#E63946,meknes
+12459894,16,bus,Ligne 16 :La gare ONCF-Aeroport Saiss,,,City Bus Fès,38.11,10,#E63946,meknes
+12459895,16,bus,Ligne 16:Aeroport Saiss-La gare ONCF Fes,,,City Bus Fès,38.36,11,#E63946,meknes
+12467453,43,bus,Ligne 43: Ain Allah-La Gare ONCF,,,City Bus Fès,16.36,6,#E63946,meknes
+12467454,43,bus,Ligne 43: La Gare ONCF-Ain Allah,,,City Bus Fès,34.24,6,#E63946,meknes
+12471548,17,bus,Ligne 17 : Place Jbari <> Ain Chkef,,,City Bus Fès,11.36,9,#E63946,meknes
+12471549,17,bus,Ligne 17 : Ain Chkef <> Place Jbari,,,City Bus Fès,28.8,9,#E63946,meknes
+14706498,N15,bus,Bus N15:Zine Al abidine (AL HOFRA)- My Idriss,,,City Bus Meknès,62.09,9,#E63946,meknes
+14706499,N15,bus,Bus N15:My Idriss-Zine Al Abidine,,,City Bus Meknès,61.11,11,#E63946,meknes
+14706547,N28,bus,Bus N28:Ain Karma-Zine Al Abidine,,,City Bus Meknès,34.08,11,#E63946,meknes
+14706548,N28,bus,Bus N28:Zine Al Abidine-Ain Karma,,,City Bus Meknès,19.58,11,#E63946,meknes
+14708272,N16,bus,Bus N16:Zine Al Abidine-Usine El kharroube,,,City Bus Meknès,22.88,20,#E63946,meknes
+14708273,N16,bus,Bus N16:Usine El kharroube-Zine Al Abidine,,,City Bus Meknès,13.83,16,#E63946,meknes
+14708274,N18,bus,Bus N18:Usine El kharroube-Zine Al Abidine,,,City Bus Meknès,13.83,17,#E63946,meknes
+14708275,N18,bus,Bus N18:Zine Al Abidine-Usine El kharroube,,,City Bus Meknès,22.88,19,#E63946,meknes

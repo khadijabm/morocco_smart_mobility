@@ -1,0 +1,794 @@
+stop_id,stop_name,stop_name_ar,lat,lon,lines,modes,routes_count,has_shelter,has_bench,city
+728591423,Arrêt 728591423,,33.688746,-7.392128,L903,bus,1,False,False,rabat_sale/temara_sud
+1538535028,Arrêt 1538535028,,33.567929,-7.377593,L903,bus,1,False,False,rabat_sale/temara_sud
+1538535031,Arrêt 1538535031,,33.660341,-7.350444,L903,bus,1,False,False,rabat_sale/temara_sud
+1538535135,Arrêt 1538535135,,33.613825,-7.374089,L903,bus,1,False,False,rabat_sale/temara_sud
+1538610105,Arrêt 1538610105,,33.663218,-7.354457,L903,bus,1,False,False,rabat_sale/temara_sud
+1558969227,Kasbah Plage,,33.88786,-7.012735,33,bus,1,False,False,rabat_sale/temara_sud
+1700427465,Miramar,,33.948138,-6.928985,33,bus,1,False,False,rabat_sale/temara_sud
+1700427704,Plage Sidi Abed,,33.913873,-6.975217,33,bus,1,False,False,rabat_sale/temara_sud
+1770217635,Oulad Dlim,,33.899747,-6.925242,6;7,bus,2,False,False,rabat_sale/temara_sud
+1824581019,Résidences El Menzeh,,33.846738,-6.848868,8,bus,1,False,False,rabat_sale/temara_sud
+1824581024,Quiada,,33.857087,-6.856215,8,bus,1,False,False,rabat_sale/temara_sud
+1824603746,Hopital Ibn Sina,,33.984653,-6.853599,35;39;7,bus,3,False,False,rabat_sale/temara_sud
+1824603809,CHU Ibn Sina (Souissi),,33.985261,-6.849975,104;9,bus,2,True,False,rabat_sale/temara_sud
+1824603870,CHU Ibn Sina (Souissi),,33.98548,-6.850038,104,bus,1,False,False,rabat_sale/temara_sud
+1848485270,Arrêt 1848485270,,33.695951,-7.388247,L903,bus,1,False,False,rabat_sale/temara_sud
+1849018727,Arrêt 1849018727,,33.68885,-7.391941,L903,bus,1,False,False,rabat_sale/temara_sud
+1849018804,Arrêt 1849018804,,33.69174,-7.390845,L903,bus,1,False,False,rabat_sale/temara_sud
+2995242953,Mokataa,,33.92957,-6.900182,35;38,bus,2,False,False,rabat_sale/temara_sud
+3150442158,Ecole Al Irfan,,33.92465,-6.908096,31;6,bus,2,False,False,rabat_sale/temara_sud
+3150442159,Annakhil,,33.953841,-6.864803,,bus,0,True,False,rabat_sale/temara_sud
+3150442160,Annakhil,,33.960104,-6.874024,,bus,0,True,False,rabat_sale/temara_sud
+3150442161,Aswak Essalam,,33.948729,-6.869782,30;37;37B;6,bus,4,True,False,rabat_sale/temara_sud
+3150442162,Arrêt 3150442162,,33.996547,-6.847079,101;6,bus,2,False,False,rabat_sale/temara_sud
+3150442163,Rond point zagoura,,33.929434,-6.891183,30;306;35;36;37;37B;39;7,bus,8,False,False,rabat_sale/temara_sud
+3150442164,Arrêt 3150442164,,34.022987,-6.841257,102,bus,1,False,False,rabat_sale/temara_sud
+3150442165,Bank Al Maghreb,,33.960573,-6.873017,,bus,0,True,False,rabat_sale/temara_sud
+3150442167,Douar Bab Saad,,33.89102,-6.921235,31;38,bus,2,False,False,rabat_sale/temara_sud
+3150442168,Douar Oqba,,33.88172,-6.921724,31;38,bus,2,False,False,rabat_sale/temara_sud
+3150442169,Douar Rbiaa,,33.88667,-6.921836,31;38,bus,2,False,False,rabat_sale/temara_sud
+3150442170,Firdaous,,33.927035,-6.896762,30;306;306B;35;36;37;37B;38;39,bus,9,True,False,rabat_sale/temara_sud
+3150442171,Arrêt 3150442171,,34.014925,-6.838687,102;108;6;8,bus,4,False,False,rabat_sale/temara_sud
+3150442172,Guich Oudaya,,33.935972,-6.884143,30;37;37B,bus,3,False,False,rabat_sale/temara_sud
+3150442173,Hay Nehda,,33.927377,-6.906066,303;31;32H;6,bus,4,False,False,rabat_sale/temara_sud
+3150442174,Hay Khazali,,33.916115,-6.911988,31;6,bus,2,False,False,rabat_sale/temara_sud
+3150442175,Hopital Militaire,,33.966108,-6.870101,30;35;39;7,bus,4,False,False,rabat_sale/temara_sud
+3150442176,Hopital des Spécialités,,33.982188,-6.856396,35;39;7,bus,3,True,True,rabat_sale/temara_sud
+3150442177,Arrêt 3150442177,,34.010902,-6.840789,6,bus,1,False,False,rabat_sale/temara_sud
+3150442178,Ibn Sina,,33.989226,-6.851342,35;6,bus,2,False,True,rabat_sale/temara_sud
+3150442179,Jamaat Mers El Khir,,33.872716,-6.919415,31;38,bus,2,False,False,rabat_sale/temara_sud
+3150442180,Arrêt 3150442180,,33.995452,-6.850259,101;6,bus,2,False,False,rabat_sale/temara_sud
+3150442181,Gp.Scol Moumen,,33.866652,-6.925077,31,bus,1,False,False,rabat_sale/temara_sud
+3150442182,Krouch,,33.90233,-6.921056,31;38,bus,2,False,False,rabat_sale/temara_sud
+3150442183,Mosquée Al Houda مسجد الهدى,مسجد الهدى,33.908656,-6.918468,31;6,bus,2,False,False,rabat_sale/temara_sud
+3150442184,H.Ouled Benaser,,33.928748,-6.902346,303;31;32H;6,bus,4,False,False,rabat_sale/temara_sud
+3150442186,Mosquée Redouane,,33.919519,-6.910134,31;6,bus,2,False,False,rabat_sale/temara_sud
+3150442187,Avenue du Caire,,33.911035,-6.915916,31;6,bus,2,False,False,rabat_sale/temara_sud
+3150442188,Parking Végétal,,33.957912,-6.869897,,bus,0,True,False,rabat_sale/temara_sud
+3150442189,Hôpital Fath El Kheir,,33.906598,-6.920702,31;6,bus,2,False,False,rabat_sale/temara_sud
+3150442191,Souk Sebt,,33.864948,-6.927085,,bus,0,False,False,rabat_sale/temara_sud
+3150442192,Mers el Kheir (Terminus),,33.862921,-6.933452,31,bus,1,False,False,rabat_sale/temara_sud
+3150442193,Arrêt 3150442193,,33.863036,-6.929339,31,bus,1,False,False,rabat_sale/temara_sud
+3150442194,Rue de Rabat,,33.913582,-6.913629,31;6,bus,2,False,False,rabat_sale/temara_sud
+3150442195,Ofppt,,33.922912,-6.908763,31;6,bus,2,False,False,rabat_sale/temara_sud
+3150442196,Villas Hay Riad,,33.95147,-6.866653,37B,bus,1,True,False,rabat_sale/temara_sud
+3150442198,Av.Abderrahim Bouab,,33.960097,-6.875124,30;35;39;7,bus,4,True,False,rabat_sale/temara_sud
+3150442199,Mosquée Lalla Sokaina,,33.975573,-6.862732,35;39;7,bus,3,False,False,rabat_sale/temara_sud
+3150442200,Arrêt 3150442200,,34.018111,-6.839362,102;6,bus,2,False,False,rabat_sale/temara_sud
+3586376541,Arrêt 3586376541,,34.001248,-6.855099,30;35,bus,2,False,False,rabat_sale/temara_sud
+3586376542,Arrêt 3586376542,,34.001432,-6.855241,30;35,bus,2,False,False,rabat_sale/temara_sud
+3586378582,Arrêt 3586378582,,34.007695,-6.851806,35;7,bus,2,False,False,rabat_sale/temara_sud
+3586378583,Arrêt 3586378583,,34.007876,-6.85186,35;7,bus,2,False,False,rabat_sale/temara_sud
+3586387006,Arrêt 3586387006,,34.008845,-6.852781,106,bus,1,False,False,rabat_sale/temara_sud
+3593108778,Arrêt 3593108778,,33.99374,-6.854736,35,bus,1,False,False,rabat_sale/temara_sud
+3593108779,Arrêt 3593108779,,33.993771,-6.855426,30;35,bus,2,False,False,rabat_sale/temara_sud
+3593340052,Arrêt 3593340052,,34.004457,-6.852027,35;7,bus,2,False,False,rabat_sale/temara_sud
+3674171945,Arrêt 3674171945,,33.994604,-6.858184,30,bus,1,False,False,rabat_sale/temara_sud
+3696236724,Arrêt 3696236724,,34.022351,-6.830989,106;108,bus,2,False,False,rabat_sale/temara_sud
+3696236925,Arrêt 3696236925,,34.024217,-6.827419,106;108,bus,2,False,False,rabat_sale/temara_sud
+3954140637,Arrêt 3954140637,,33.657401,-7.347438,L903,bus,1,False,False,rabat_sale/temara_sud
+4332674678,Hay Kora,,33.905019,-6.918839,38;7,bus,2,False,False,rabat_sale/temara_sud
+4332674679,Hay Kora,,33.905255,-6.918952,38;7,bus,2,False,False,rabat_sale/temara_sud
+4332674680,Jnane temara,,33.912552,-6.910672,38;7,bus,2,False,False,rabat_sale/temara_sud
+4332674681,Jnane temara,,33.912655,-6.910826,38;7,bus,2,False,False,rabat_sale/temara_sud
+4363428690,Avenue Mehdi Ben Barka 1,,33.95981,-6.8566,37;37B,bus,2,False,False,rabat_sale/temara_sud
+5478134421,Arrêt 5478134421,,33.782512,-7.234746,,bus,0,False,False,rabat_sale/temara_sud
+5574341421,Moh 614,,33.739986,-7.293153,,bus,0,False,False,rabat_sale/temara_sud
+5574349521,Tem 047,,33.927558,-6.926971,,bus,0,False,False,rabat_sale/temara_sud
+6726659199,Allal Al Fassi,,33.974145,-6.870759,30;6,bus,2,False,False,rabat_sale/temara_sud
+6745875630,Entree Hay Fatah,,33.969628,-6.90726,33,bus,1,False,False,rabat_sale/temara_sud
+6757365358,Mosquee saif,,33.958055,-6.879231,6,bus,1,False,False,rabat_sale/temara_sud
+6817166408,Plage Skhirat(Terminus),,33.865484,-7.056359,33,bus,1,False,False,rabat_sale/temara_sud
+8944527995,Marché de Gros سوق الخضر و الفواكه بالجملة,,33.893687,-6.932809,6;7,bus,2,False,False,rabat_sale/temara_sud
+8968579011,Madinat el Irfane,,33.981889,-6.865028,30;6,bus,2,False,False,rabat_sale/temara_sud
+8968579012,Madinat el Irfane,,33.981516,-6.864074,30;6,bus,2,False,False,rabat_sale/temara_sud
+8968579013,Allal Al Fassi,,33.974207,-6.870875,30;6,bus,2,False,False,rabat_sale/temara_sud
+8968579014,Club Trav Public,,33.965091,-6.877278,6,bus,1,False,False,rabat_sale/temara_sud
+8968579015,Mosquee saif,,33.957705,-6.879037,6,bus,1,False,False,rabat_sale/temara_sud
+8968613417,Mohafada,,33.946734,-6.884382,35;39;7,bus,3,False,False,rabat_sale/temara_sud
+8968613418,Mohafada,,33.946725,-6.884113,35;39;7,bus,3,False,False,rabat_sale/temara_sud
+8968613419,Guich Oudaya,,33.936897,-6.887232,35;39;6;7,bus,4,False,False,rabat_sale/temara_sud
+8968613421,Hay Nehda,,33.927238,-6.905865,303;31;32H;6,bus,4,False,False,rabat_sale/temara_sud
+8970574124,Krouch,,33.902706,-6.921506,7,bus,1,False,False,rabat_sale/temara_sud
+8970574125,Krouch,,33.902939,-6.921627,7,bus,1,False,False,rabat_sale/temara_sud
+8970574126,Mosquee Al Quds,,33.917377,-6.903763,38;7,bus,2,False,False,rabat_sale/temara_sud
+8970574127,Mosquee Al Quds,,33.917457,-6.904057,38;7,bus,2,False,False,rabat_sale/temara_sud
+8970574128,College Firdaous,,33.924135,-6.896523,38;7,bus,2,False,False,rabat_sale/temara_sud
+8970574129,College Firdaous,,33.924165,-6.896827,303;38;7,bus,3,False,False,rabat_sale/temara_sud
+8970574130,Avenue Al Haour,,33.954808,-6.879853,35;39;7,bus,3,False,False,rabat_sale/temara_sud
+8970574131,Avenue Al Haour,,33.954597,-6.880344,35;39;7,bus,3,False,False,rabat_sale/temara_sud
+8970574132,Avenue Al Melia,,33.970236,-6.865457,35;39;7,bus,3,False,False,rabat_sale/temara_sud
+8974356417,Mosquée Lalla Sokaina,,33.975575,-6.862386,35;39;7,bus,3,False,False,rabat_sale/temara_sud
+8974356430,Arrêt 8974356430,,33.982408,-6.828594,104;8,bus,2,False,False,rabat_sale/temara_sud
+8974356431,Ambassade saoudien,,33.973733,-6.829747,8,bus,1,True,True,rabat_sale/temara_sud
+8974356432,Ambassade saoudien,,33.973683,-6.829946,8,bus,1,False,False,rabat_sale/temara_sud
+8974356433,Ambassade Koweit,,33.962262,-6.826738,8,bus,1,False,False,rabat_sale/temara_sud
+8974356434,Ambassade Koweit,,33.962148,-6.82689,8,bus,1,False,False,rabat_sale/temara_sud
+8974356435,Royal Golf Dar Es Salam,,33.935813,-6.820513,8,bus,1,False,False,rabat_sale/temara_sud
+8974356436,Arrêt 8974356436,,33.924107,-6.821409,,bus,0,False,False,rabat_sale/temara_sud
+8974356437,Checkpoint Police,,33.911453,-6.818245,8,bus,1,False,False,rabat_sale/temara_sud
+8974356438,Villa Taroub,,33.894093,-6.832928,8,bus,1,False,False,rabat_sale/temara_sud
+8974356439,Cimet. Oulad Mbarek,,33.872885,-6.851836,8,bus,1,False,False,rabat_sale/temara_sud
+8974356440,Résidences El Menzeh,,33.846502,-6.848219,8,bus,1,False,False,rabat_sale/temara_sud
+8974356441,Pachalik,,33.809096,-6.791201,40;8,bus,2,False,False,rabat_sale/temara_sud
+8974356442,Hay Pam,,33.801763,-6.789337,303;40;8,bus,3,False,False,rabat_sale/temara_sud
+8974699715,Gare routière,,33.989685,-6.867019,32H;34;38,bus,3,False,False,rabat_sale/temara_sud
+8974699716,RATR,,33.978871,-6.87497,32H;34,bus,2,False,False,rabat_sale/temara_sud
+8974733417,RATR,,33.978991,-6.875177,32H;34;38,bus,3,False,False,rabat_sale/temara_sud
+8974733418,Complexe sportif Moulay-Abdallah,,33.962133,-6.885032,31;32H;34;36;38,bus,5,False,False,rabat_sale/temara_sud
+8974733419,Complexe sportif Moulay-Abdallah,,33.962158,-6.885221,31;32H;34;36;38,bus,5,False,False,rabat_sale/temara_sud
+8974733420,Zoo de Rabat,,33.953628,-6.891253,31;32H;34;36;38,bus,5,False,False,rabat_sale/temara_sud
+8974733423,Cheikh Dawi,,33.935391,-6.909561,31;32H;34,bus,3,False,False,rabat_sale/temara_sud
+8974733424,Cheikh Dawi,,33.935306,-6.909363,31;32H;34;36,bus,4,False,False,rabat_sale/temara_sud
+8974733426,Gare Temara,,33.915706,-6.927437,303;306;306B;32H;34;37;39,bus,7,False,False,rabat_sale/temara_sud
+8974733428,Amina Bint Wahb,,33.9309,-6.929932,32H,bus,1,False,False,rabat_sale/temara_sud
+8974733429,Amina Bint Wahb,,33.931032,-6.929998,32H,bus,1,False,False,rabat_sale/temara_sud
+8974733430,Cheikh Zaid Palace,,33.932188,-6.947932,32H;33,bus,2,False,False,rabat_sale/temara_sud
+8974733431,Cheikh Zaid Palace,,33.932318,-6.948086,32H;33,bus,2,False,False,rabat_sale/temara_sud
+8974733436,Sable d'or,,33.916439,-6.969837,33,bus,1,False,False,rabat_sale/temara_sud
+8974733437,Sable d'or,,33.916094,-6.97066,33,bus,1,False,False,rabat_sale/temara_sud
+8974733439,Les Trois Palmier,,33.905802,-6.987657,33,bus,1,False,False,rabat_sale/temara_sud
+8974733440,Les Trois Palmier,,33.905953,-6.987018,33,bus,1,False,False,rabat_sale/temara_sud
+8974733441,Petit Bador,,33.901673,-6.992956,33,bus,1,False,False,rabat_sale/temara_sud
+8974733442,Kasbah Plage,,33.888004,-7.012809,33,bus,1,False,False,rabat_sale/temara_sud
+8974733443,Chiahna 1,,33.878154,-7.025262,33,bus,1,False,False,rabat_sale/temara_sud
+8974733445,Palais Royal de Skhirat,,33.869644,-7.038738,33,bus,1,False,False,rabat_sale/temara_sud
+8974733446,Entree Plage Skhirat,,33.864064,-7.053661,33,bus,1,False,False,rabat_sale/temara_sud
+8977069399,Route Setta,,33.988329,-6.818128,102;104;37;37B;8,bus,5,False,False,rabat_sale/temara_sud
+8977069400,Avenue Al Haouz,,33.984223,-6.824791,102;104;37;37B;8;9,bus,6,False,False,rabat_sale/temara_sud
+8977069402,Hay Ennahda,,33.97389,-6.821251,101;108,bus,2,False,False,rabat_sale/temara_sud
+8977069406,Al Majd,,33.990103,-6.871265,107,bus,1,False,False,rabat_sale/temara_sud
+8977069408,Bir Anzarane,,33.976731,-6.886679,,bus,0,False,False,rabat_sale/temara_sud
+8977069410,Av. A. Balafrej,,33.979383,-6.84222,104;9,bus,2,False,False,rabat_sale/temara_sud
+8977069411,Balafrej,,33.977102,-6.838123,104;37;37B;9,bus,4,False,False,rabat_sale/temara_sud
+8977069412,Ibn Rochd,,33.991835,-6.864543,104,bus,1,False,False,rabat_sale/temara_sud
+8977069413,Ibn Rochd,,33.991627,-6.864689,104,bus,1,False,False,rabat_sale/temara_sud
+8977069414,CS El Malek,,33.988727,-6.874765,104;106;31,bus,3,False,False,rabat_sale/temara_sud
+8977069415,CS El Malek,,33.988645,-6.874548,104;106;31,bus,3,False,False,rabat_sale/temara_sud
+8977069416,Hassan Marrakchi,,33.978341,-6.879981,101;107;31;36,bus,4,False,False,rabat_sale/temara_sud
+8977071017,Lycee Bir Anzarene,,33.97421,-6.890702,101;104;106,bus,3,False,False,rabat_sale/temara_sud
+8977071018,Lycee Bir Anzarene,,33.974038,-6.890456,101;104;106,bus,3,False,False,rabat_sale/temara_sud
+8977071019,El Massira,,33.96986,-6.897895,101;104;106,bus,3,False,False,rabat_sale/temara_sud
+8977071020,El Massira,,33.969779,-6.897734,101;104;106,bus,3,False,False,rabat_sale/temara_sud
+8977071022,Arrêt 8977071022,,33.920658,-6.886147,,bus,0,False,False,rabat_sale/temara_sud
+8977071023,Milano,,33.925658,-6.894232,306;306B;35;36,bus,4,False,False,rabat_sale/temara_sud
+8977071024,Arrêt 8977071024,,33.924793,-6.911912,303;32H,bus,2,False,False,rabat_sale/temara_sud
+8977071025,Arrêt 8977071025,,33.924593,-6.915089,303,bus,1,False,False,rabat_sale/temara_sud
+8977071026,Pharmacie Skikina,,33.910962,-6.932457,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+8977071027,Oulad Bouchicha,,33.90148,-6.942482,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+8977071028,Ain Attig,,33.895755,-6.955498,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+8977071029,Lot. Lhaj Abed,,33.888523,-6.969382,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+8977071030,Residence Al Hamd,,33.88739,-6.975241,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+8977071032,Residence Marwa,,33.869979,-6.973191,303;39,bus,2,False,False,rabat_sale/temara_sud
+8977071033,Residence Marwa,,33.869941,-6.973448,303;39,bus,2,False,False,rabat_sale/temara_sud
+8977071034,Annour 2,,33.845853,-6.94051,303;39,bus,2,False,False,rabat_sale/temara_sud
+8977071035,Annour 2,,33.845777,-6.940721,303;39,bus,2,False,False,rabat_sale/temara_sud
+8977071036,Arrêt 8977071036,,33.839,-6.934089,303;308,bus,2,False,False,rabat_sale/temara_sud
+8977071037,Arrêt 8977071037,,33.838783,-6.934308,303,bus,1,False,False,rabat_sale/temara_sud
+8977071038,Maison de jeunesses,,33.835314,-6.92489,303;308;38,bus,3,False,False,rabat_sale/temara_sud
+8977071039,Maison de jeunesses,,33.835214,-6.924655,303;38,bus,2,False,False,rabat_sale/temara_sud
+8977071045,Arrêt 8977071045,,33.80162,-6.83035,303,bus,1,False,False,rabat_sale/temara_sud
+8977071046,Arrêt 8977071046,,33.805245,-6.809309,303,bus,1,False,False,rabat_sale/temara_sud
+8977071047,Arrêt 8977071047,,33.805775,-6.804898,303,bus,1,False,False,rabat_sale/temara_sud
+8977417617,Mimouza,,33.837919,-7.05717,306B,bus,1,False,False,rabat_sale/temara_sud
+8977417618,Skhirat,,33.845173,-7.045996,306;306B,bus,2,True,False,rabat_sale/temara_sud
+8977417620,Sabbah ⵚⴱⴱⴰⵃ صباح,,33.803447,-7.036023,306,bus,1,False,False,rabat_sale/temara_sud
+8977417621,Arrêt 8977417621,,33.811889,-7.038416,,bus,0,False,False,rabat_sale/temara_sud
+8977417622,Arrêt 8977417622,,33.823407,-7.040195,,bus,0,False,False,rabat_sale/temara_sud
+8977417623,Arrêt 8977417623,,33.839417,-7.044814,306,bus,1,False,False,rabat_sale/temara_sud
+8977417627,Ain Hayat,,33.857318,-7.028601,306;306B,bus,2,False,False,rabat_sale/temara_sud
+8977417628,Cumm. Skhirat,,33.861272,-7.019413,306;306B,bus,2,False,False,rabat_sale/temara_sud
+8977417629,Karnawall Maroc,,33.864369,-7.011204,306;306B,bus,2,False,False,rabat_sale/temara_sud
+8977417631,Arrêt 8977417631,,33.918817,-6.896795,303,bus,1,False,False,rabat_sale/temara_sud
+8977423218,Sidi Yahya,,33.823755,-6.903502,303;308,bus,2,False,False,rabat_sale/temara_sud
+8977423219,Tamesna,,33.830909,-6.914727,303,bus,1,False,False,rabat_sale/temara_sud
+8977423220,Arrêt 8977423220,,33.838316,-6.911915,308;38,bus,2,False,False,rabat_sale/temara_sud
+8977423221,Arrêt 8977423221,,33.838295,-6.912064,38,bus,1,False,False,rabat_sale/temara_sud
+8977423222,Arrêt 8977423222,,33.847408,-6.931338,308,bus,1,False,False,rabat_sale/temara_sud
+8977423223,Arrêt 8977423223,,33.847344,-6.931579,,bus,0,False,False,rabat_sale/temara_sud
+8977423224,Annour,,33.846472,-6.94089,308,bus,1,False,False,rabat_sale/temara_sud
+9983822391,Skhirat Label'vie,,33.829983,-7.075053,306B,bus,1,False,False,rabat_sale/temara_sud
+9983915608,Poste skhirat,,33.851717,-7.038435,306;306B,bus,2,False,False,rabat_sale/temara_sud
+10078618982,Ministère de la Jeunesse,,33.992187,-6.851355,6,bus,1,True,False,rabat_sale/temara_sud
+10078618983,Clinique Ibn Sina,,33.987691,-6.853009,104;39;6;9,bus,4,True,False,rabat_sale/temara_sud
+10078618984,Clinique Ibn Sina,,33.987901,-6.853819,104;39;6;9,bus,4,True,False,rabat_sale/temara_sud
+10078618985,Av.Med Bn Abdl Rgragui,,33.988108,-6.858824,30;6,bus,2,True,False,rabat_sale/temara_sud
+10078618986,Av.Med Bn Abdl Rgragui,,33.988197,-6.859121,30;6,bus,2,True,False,rabat_sale/temara_sud
+10078618987,Cit.Univ.Rabat,,33.984494,-6.862284,30;6,bus,2,True,False,rabat_sale/temara_sud
+10078618988,Cit.Univ.Rabat,,33.984912,-6.862241,30;6,bus,2,True,False,rabat_sale/temara_sud
+10078618989,Hôpital Cheikh Zaid,,33.97694,-6.868468,30;6,bus,2,True,False,rabat_sale/temara_sud
+10078618990,Hôpital Cheikh Zaid,,33.978049,-6.867622,30;6,bus,2,True,False,rabat_sale/temara_sud
+10078618991,Centre N. R. Science,,33.970196,-6.87332,6,bus,1,True,True,rabat_sale/temara_sud
+10078618992,Avenue Far,,33.968239,-6.875214,6,bus,1,True,True,rabat_sale/temara_sud
+10078618993,Avenue Far,,33.968312,-6.874915,6,bus,1,True,True,rabat_sale/temara_sud
+10078618994,Assanaouber,,33.961972,-6.88068,6,bus,1,True,False,rabat_sale/temara_sud
+10078618997,Hay Riad,,33.956784,-6.877748,30;6,bus,2,True,False,rabat_sale/temara_sud
+10078618998,Caisse Maroc Retail,,33.954484,-6.874434,30;6,bus,2,True,False,rabat_sale/temara_sud
+10078618999,Agence Urbain Rabat-Sale,,33.952702,-6.872028,30;6,bus,2,True,False,rabat_sale/temara_sud
+10078619000,Aswak Essalam,,33.948616,-6.869547,30;37;37B;6,bus,4,True,False,rabat_sale/temara_sud
+10078619002,Mosque Al Bachir,,33.940405,-6.885835,35;39;6;7,bus,4,True,False,rabat_sale/temara_sud
+10078619003,Mosque Al Bachir,,33.940114,-6.885263,35;39;6;7,bus,4,True,False,rabat_sale/temara_sud
+10078634185,lycée maati bouabid,,33.934368,-6.888741,35;38;6,bus,3,False,False,rabat_sale/temara_sud
+10078634186,lycée maati bouabid,,33.934422,-6.889065,35;38;6,bus,3,False,False,rabat_sale/temara_sud
+10078634187,ISTA Temara,,33.93183,-6.893915,35;38;6,bus,3,False,False,rabat_sale/temara_sud
+10078634188,Ouhoud,,33.930487,-6.897491,35;38;6,bus,3,False,False,rabat_sale/temara_sud
+10078634189,Mokataa,,33.92937,-6.900298,35;38;6,bus,3,False,False,rabat_sale/temara_sud
+10078634190,Lycee Ahmed Nejahi,,33.90479,-6.922756,6,bus,1,False,False,rabat_sale/temara_sud
+10078634191,Av. Abdlkrim Khtabi,,33.903169,-6.924456,6,bus,1,False,False,rabat_sale/temara_sud
+10078634192,Ecole Les Heures Joyeuses,,33.901511,-6.926289,6,bus,1,False,False,rabat_sale/temara_sud
+10078634193,Oulad Dlim,,33.899865,-6.925457,6;7,bus,2,False,False,rabat_sale/temara_sud
+10078634194,Residence riffe,,33.897078,-6.928495,6;7,bus,2,False,False,rabat_sale/temara_sud
+10078634195,Residence riffe,,33.89713,-6.928759,6;7,bus,2,False,False,rabat_sale/temara_sud
+10078634197,Residence Nacer,,33.895654,-6.930461,6;7,bus,2,False,False,rabat_sale/temara_sud
+10078634198,Residence Nacer,,33.895156,-6.930699,6;7,bus,2,False,False,rabat_sale/temara_sud
+10078976730,Rue Brahim Tadili,,33.989995,-6.8476,7,bus,1,False,False,rabat_sale/temara_sud
+10078976731,Rue Brahim Tadili,,33.98979,-6.847469,7,bus,1,True,True,rabat_sale/temara_sud
+10078976732,Hopital Ibn Sina,,33.985282,-6.853435,35;39;7,bus,3,True,False,rabat_sale/temara_sud
+10078976733,Hopital des Spécialités,,33.981987,-6.856237,35;39;7,bus,3,True,True,rabat_sale/temara_sud
+10078976743,Rue Al Khalida,,33.969362,-6.866967,30;35;39;7,bus,4,True,False,rabat_sale/temara_sud
+10078976744,Hopital Militaire,,33.96674,-6.868811,30;35;39;7,bus,4,False,False,rabat_sale/temara_sud
+10078976750,Av.Abderrahim Bouab,,33.96025,-6.875682,30;35;39;7,bus,4,False,False,rabat_sale/temara_sud
+10078976751,Avenue Abderrahim Bouabid1,,33.957484,-6.8776,30;35;39;7,bus,4,False,False,rabat_sale/temara_sud
+10078976756,Avenue Abderrahim Bouabid1,,33.956141,-6.879184,35;39;7,bus,3,False,False,rabat_sale/temara_sud
+10078976757,Ecole Riad Al Andalous,,33.950655,-6.882907,35;39;7,bus,3,False,False,rabat_sale/temara_sud
+10078976758,Ecole Riad Al Andalous,,33.950766,-6.883179,35;39;7,bus,3,False,False,rabat_sale/temara_sud
+10078976770,Rond point zagoura,,33.92936,-6.890874,30;37;37B;39;7,bus,5,False,False,rabat_sale/temara_sud
+10078976773,Milano,,33.926671,-6.894033,30;303;306;306B;35;36;37;37B;39;7,bus,10,False,False,rabat_sale/temara_sud
+10078976774,Milano,,33.926568,-6.893718,30;37;37B;39;7,bus,5,False,False,rabat_sale/temara_sud
+10078976775,Anciene Marche,,33.920653,-6.900223,38;7,bus,2,False,False,rabat_sale/temara_sud
+10078976776,Anciene Marche,,33.92073,-6.900592,38;7,bus,2,False,False,rabat_sale/temara_sud
+10078976777,Avenue Al Houmane Charkawi,,33.915794,-6.906087,38;7,bus,2,False,False,rabat_sale/temara_sud
+10078976778,Avenue Al Houmane Charkawi,,33.916064,-6.906047,38;7,bus,2,False,False,rabat_sale/temara_sud
+10078976779,Najem el akar,,33.914301,-6.908832,38;7,bus,2,False,False,rabat_sale/temara_sud
+10078976780,Najem el akar,,33.914114,-6.908675,38;7,bus,2,False,False,rabat_sale/temara_sud
+10078976781,Residence Bassatine,,33.910322,-6.913052,38;7,bus,2,False,False,rabat_sale/temara_sud
+10078976782,Residence Bassatine,,33.910551,-6.913135,38;7,bus,2,False,False,rabat_sale/temara_sud
+10080333233,Taqadoum,,33.986885,-6.819941,102;104;37;37B;8,bus,5,False,False,rabat_sale/temara_sud
+10080333234,Avenue Mohammed VI,,33.980873,-6.829635,8,bus,1,True,True,rabat_sale/temara_sud
+10080333235,Avenue Mohammed VI,,33.980871,-6.829432,8,bus,1,True,True,rabat_sale/temara_sud
+10080333238,Groupe Scolaire Atlas,,33.968632,-6.828646,8,bus,1,False,False,rabat_sale/temara_sud
+10080333239,Groupe Scolaire Atlas,,33.96869,-6.82841,8,bus,1,False,False,rabat_sale/temara_sud
+10080333240,Ambassade U.S.A.,,33.957819,-6.82559,8,bus,1,False,False,rabat_sale/temara_sud
+10080333241,Ecole Blaise Pascal,,33.953096,-6.824325,8,bus,1,False,True,rabat_sale/temara_sud
+10080333242,Ambassade France,,33.947961,-6.822945,8,bus,1,True,True,rabat_sale/temara_sud
+10080333246,S.N.R.T,,33.914983,-6.817387,8,bus,1,False,False,rabat_sale/temara_sud
+10080333247,Route Golf Dar Essalam,,33.898863,-6.828843,8,bus,1,False,False,rabat_sale/temara_sud
+10080333249,Ouled Mbarek,,33.881578,-6.844856,8,bus,1,False,False,rabat_sale/temara_sud
+10080345154,Les Maisons Indigo 3,,33.876354,-6.847619,8,bus,1,False,False,rabat_sale/temara_sud
+10080345155,Ain Halouf,,33.863559,-6.855096,8,bus,1,False,False,rabat_sale/temara_sud
+10080345156,Ain Halouf,,33.862992,-6.854878,8,bus,1,False,False,rabat_sale/temara_sud
+10080345157,El Menzeh,,33.85246,-6.853977,8,bus,1,False,False,rabat_sale/temara_sud
+10080345158,Residence la Coline,,33.834383,-6.831135,8,bus,1,False,False,rabat_sale/temara_sud
+10080345161,Ain Aouda Terminus,,33.799521,-6.788517,303;40;8,bus,3,False,False,rabat_sale/temara_sud
+10080555977,Hay Ennahda,,33.974102,-6.821677,101;108,bus,2,False,False,rabat_sale/temara_sud
+10080555978,ISTA Hay Ennahda,,33.975257,-6.821903,101;102;108,bus,3,False,False,rabat_sale/temara_sud
+10080555979,ISTA Hay Nahda,,33.976652,-6.81892,101;102;108,bus,3,False,False,rabat_sale/temara_sud
+10080555980,Ennahda,,33.976535,-6.818793,101;102;108,bus,3,False,False,rabat_sale/temara_sud
+10080555981,Lycée Moulay Abdallah,,33.974441,-6.817852,101;108,bus,2,False,False,rabat_sale/temara_sud
+10080562028,Hay Nahda,,33.977948,-6.816198,101;108,bus,2,False,False,rabat_sale/temara_sud
+10080562029,Hay El Idari,,33.977827,-6.816044,101;102;108,bus,3,False,False,rabat_sale/temara_sud
+10080562031,Hay Industrielle,,33.986798,-6.803558,101;102;108,bus,3,False,False,rabat_sale/temara_sud
+10080562032,Hay Industrielle,,33.98741,-6.803775,101;102;108,bus,3,False,False,rabat_sale/temara_sud
+10080562080,Charekat,,33.989661,-6.803693,101;108,bus,2,False,False,rabat_sale/temara_sud
+10080562203,Zone Industrielle,,33.990238,-6.806262,101;108;9,bus,3,False,False,rabat_sale/temara_sud
+10080562204,Al-linbiaat,,33.991011,-6.812604,101;108;9,bus,3,False,False,rabat_sale/temara_sud
+10080562309,Arrêt 10080562309,,33.989299,-6.871505,101;107;36,bus,3,False,False,rabat_sale/temara_sud
+10080562310,Arrêt 10080562310,,33.989147,-6.871287,101;107;36,bus,3,False,False,rabat_sale/temara_sud
+10080562311,Regragui,,33.986596,-6.873596,101;107;36,bus,3,False,False,rabat_sale/temara_sud
+10080562312,Regragui,,33.986358,-6.8735,101;107;36,bus,3,False,False,rabat_sale/temara_sud
+10080562313,Hay Bouitat,,33.981569,-6.87718,101;104;107;31,bus,4,False,False,rabat_sale/temara_sud
+10080562314,Hassan Marrakchi,,33.978211,-6.879847,101;104;107;31;36,bus,5,False,False,rabat_sale/temara_sud
+10080562315,Ofppt,,33.975781,-6.88158,101;104;107;36,bus,4,False,False,rabat_sale/temara_sud
+10080562316,Ofppt,,33.976008,-6.881817,101;107;36,bus,3,False,False,rabat_sale/temara_sud
+10080562317,Arrêt 10080562317,,33.976225,-6.886099,101,bus,1,False,False,rabat_sale/temara_sud
+10080562318,Arrêt 10080562318,,33.976965,-6.888015,,bus,0,False,False,rabat_sale/temara_sud
+10080562319,Rue Al Hazar,,33.975585,-6.891787,33,bus,1,False,False,rabat_sale/temara_sud
+10080562320,Rue Al Hazar,,33.975659,-6.891984,33,bus,1,False,False,rabat_sale/temara_sud
+10080562321,Av. El Menzeh,,33.974436,-6.893478,33,bus,1,False,False,rabat_sale/temara_sud
+10080562322,Av. El Menzeh,,33.974317,-6.893293,33,bus,1,False,False,rabat_sale/temara_sud
+10080562323,El Menzeh,,33.972376,-6.89566,33,bus,1,False,False,rabat_sale/temara_sud
+10080562324,El Menzeh,,33.972444,-6.895938,33,bus,1,False,False,rabat_sale/temara_sud
+10080562327,Mosquee Reduane,,33.968011,-6.90035,101;104;106;107,bus,4,False,False,rabat_sale/temara_sud
+10080562328,Ecole Essanabil,,33.96557,-6.90308,101;104;106;107,bus,4,False,False,rabat_sale/temara_sud
+10080562329,Hay Fath Terminus,,33.964728,-6.90583,101;104;106;107,bus,4,False,False,rabat_sale/temara_sud
+10082114859,Complexe sportif Al Amal,,33.977867,-6.885598,104,bus,1,False,False,rabat_sale/temara_sud
+10082141124,Arrêt 10082141124,,33.980576,-6.882689,104;106,bus,2,False,False,rabat_sale/temara_sud
+10082141191,Marche Bouitat,,33.984615,-6.87862,104;106,bus,2,False,False,rabat_sale/temara_sud
+10082141250,Mohamed Msarni,,33.991004,-6.872766,104;106;31,bus,3,False,False,rabat_sale/temara_sud
+10082141251,Mohamed Msarni,,33.990814,-6.87266,101;106;31,bus,3,False,False,rabat_sale/temara_sud
+10082141272,Av. Moulay Rachid,,33.991154,-6.858874,104;9,bus,2,False,False,rabat_sale/temara_sud
+10082141273,Av. Moulay Rachid,,33.991317,-6.858686,104,bus,1,False,False,rabat_sale/temara_sud
+10082141274,Forêt Ibn Sina,,33.982122,-6.845423,104,bus,1,True,True,rabat_sale/temara_sud
+10082141487,Ambassade Irak,,33.979725,-6.834541,104;37;37B,bus,3,False,False,rabat_sale/temara_sud
+10082141488,Ambassade Libya,,33.981614,-6.830247,104;37;37B;9,bus,4,False,False,rabat_sale/temara_sud
+10082141489,Avenue Al Haouz,,33.984162,-6.825169,102;104;37;37B;8,bus,5,False,False,rabat_sale/temara_sud
+10082141498,Jardin mini parc,,33.991717,-6.817955,9,bus,1,False,False,rabat_sale/temara_sud
+10082225590,Arrêt 10082225590,,33.972611,-6.884487,107,bus,1,False,False,rabat_sale/temara_sud
+10082225591,Arrêt 10082225591,,33.972704,-6.884609,107,bus,1,False,False,rabat_sale/temara_sud
+10082225593,Arrêt 10082225593,,33.969578,-6.887361,107,bus,1,False,False,rabat_sale/temara_sud
+10082225594,Arrêt 10082225594,,33.968175,-6.889555,107,bus,1,False,False,rabat_sale/temara_sud
+10082225595,Arrêt 10082225595,,33.967991,-6.889448,107,bus,1,False,False,rabat_sale/temara_sud
+10082225596,Arrêt 10082225596,,33.967208,-6.894236,107,bus,1,False,False,rabat_sale/temara_sud
+10082225597,Arrêt 10082225597,,33.967339,-6.894238,107,bus,1,False,False,rabat_sale/temara_sud
+10082225600,Arrêt 10082225600,,33.968449,-6.897654,107,bus,1,False,False,rabat_sale/temara_sud
+10082225601,Arrêt 10082225601,,33.968302,-6.897871,107,bus,1,False,False,rabat_sale/temara_sud
+10082772482,Ain Aouda Terminus,,33.799491,-6.788694,303;40;8,bus,3,False,False,rabat_sale/temara_sud
+10082772487,Arrêt 10082772487,,33.807821,-6.792654,303,bus,1,False,False,rabat_sale/temara_sud
+10082810986,Arrêt 10082810986,,33.803048,-6.866666,303,bus,1,False,False,rabat_sale/temara_sud
+10082810987,Arrêt 10082810987,,33.807527,-6.886308,303,bus,1,False,False,rabat_sale/temara_sud
+10082810988,Arrêt 10082810988,,33.810087,-6.89228,303,bus,1,False,False,rabat_sale/temara_sud
+10082811002,Sidi Yahia,,33.829097,-6.906746,38,bus,1,False,False,rabat_sale/temara_sud
+10082811003,Ecole Tamesna,,33.82996,-6.911035,303;38,bus,2,False,False,rabat_sale/temara_sud
+10082811004,Arrêt 10082811004,,33.83694,-6.922134,38,bus,1,False,False,rabat_sale/temara_sud
+10082818967,Centre Temara,,33.923354,-6.918991,30;303;306;306B;34;37;39,bus,7,False,False,rabat_sale/temara_sud
+10082819006,Arrêt 10082819006,,33.924233,-6.915094,303,bus,1,False,False,rabat_sale/temara_sud
+10082819008,Arrêt 10082819008,,33.927814,-6.908544,303;32H,bus,2,False,False,rabat_sale/temara_sud
+10082819009,Moulay Ali Cherif(Trminus L37B),,33.928594,-6.900573,30;303;306;306B;35;36;37;37B;38;39,bus,10,False,False,rabat_sale/temara_sud
+10082819010,Parc Maghreb Al Arabi,,33.929343,-6.889272,303;306;35;36,bus,4,False,False,rabat_sale/temara_sud
+10082819011,Mosquee Enasser,,33.924942,-6.888876,303;306;35;36,bus,4,False,False,rabat_sale/temara_sud
+10082819012,Ecole omar ben el khattab,,33.921903,-6.889252,303;306;306B;35;36,bus,5,False,False,rabat_sale/temara_sud
+10082819013,Avenue Ibn Sina,,33.919303,-6.890274,303;306;35;36,bus,4,False,False,rabat_sale/temara_sud
+10082819014,Maghreb el Arabi(Chiga) Terminus,,33.916583,-6.891997,306;306B,bus,2,False,False,rabat_sale/temara_sud
+10082848291,Arrêt 10082848291,,33.835518,-6.930456,303,bus,1,False,False,rabat_sale/temara_sud
+10082848292,Arrêt 10082848292,,33.835342,-6.930677,303,bus,1,False,False,rabat_sale/temara_sud
+10082848302,Chraoutta,,33.856976,-6.955261,303;39,bus,2,False,False,rabat_sale/temara_sud
+10082848303,Chraoutta,,33.857071,-6.954948,303;39,bus,2,False,False,rabat_sale/temara_sud
+10082848304,Mosquee Autoroute,,33.862346,-6.963643,303;39,bus,2,False,False,rabat_sale/temara_sud
+10082848305,Mosquee Autoroute,,33.862496,-6.963536,303;39,bus,2,False,False,rabat_sale/temara_sud
+10082848331,Jnane Zahra,,33.874163,-6.978345,303;39,bus,2,False,False,rabat_sale/temara_sud
+10082848332,Jnane Zahra,,33.874293,-6.978127,303;39,bus,2,False,False,rabat_sale/temara_sud
+10082848335,Alkhiria,,33.883452,-6.979235,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10082848340,El Manzeh,,33.892645,-6.961239,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10082848341,Hopital sidi lahcen,,33.904576,-6.939045,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10082848342,Sidi Ali,,33.907677,-6.935632,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10082848350,Al Islahia,,33.920447,-6.922036,30;303;306;306B;34;37;39,bus,7,False,False,rabat_sale/temara_sud
+10082933251,Rissani,,33.848916,-7.041596,306;306B,bus,2,True,False,rabat_sale/temara_sud
+10082933262,Centre De Sante skhirat,,33.854309,-7.034458,306;306B,bus,2,True,False,rabat_sale/temara_sud
+10082933264,Entrepot Municipal Skhirat,,33.870548,-7.000019,306;306B,bus,2,True,False,rabat_sale/temara_sud
+10082933270,Police Temara,,33.933255,-6.911279,30;306;306B;34;37;39,bus,6,True,False,rabat_sale/temara_sud
+10082933271,Hay Atlas,,33.931157,-6.904644,30;306;306B;31;32H;36;37;39,bus,8,True,False,rabat_sale/temara_sud
+10082969860,Arrêt 10082969860,,33.923367,-6.891235,306;306B;35;36,bus,4,True,False,rabat_sale/temara_sud
+10083597363,Hay Fath Massira,,33.970727,-6.894186,101;104;106,bus,3,False,False,rabat_sale/temara_sud
+10083597364,Hay Fath Massira,,33.970875,-6.894475,104;106,bus,2,False,False,rabat_sale/temara_sud
+10085786285,Arrêt 10085786285,,33.970407,-6.867097,30,bus,1,False,False,rabat_sale/temara_sud
+10085786286,Arrêt 10085786286,,33.970366,-6.866791,30,bus,1,False,False,rabat_sale/temara_sud
+10085786393,Guich Oudaya,,33.935796,-6.883864,30;37;37B,bus,3,False,False,rabat_sale/temara_sud
+10085786397,La Poste RN1,,33.926371,-6.916846,30;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10085786398,La Poste RN1,,33.927428,-6.916586,30;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10085786404,Arrêt 10085786404,,33.918893,-6.925672,30;32H,bus,2,False,False,rabat_sale/temara_sud
+10085786406,Tribunal de prem. Instance(Al Wifak),,33.922908,-6.930693,30;32H,bus,2,False,False,rabat_sale/temara_sud
+10085839242,Plage Skhirat(Terminus),,33.865603,-7.056072,33,bus,1,False,False,rabat_sale/temara_sud
+10085839243,Palais Royal de Skhirat 1,,33.865299,-7.0467,33,bus,1,False,False,rabat_sale/temara_sud
+10085893447,Mosque Harhoura,,33.941482,-6.935907,33,bus,1,True,False,rabat_sale/temara_sud
+10085893448,Mosque Harhoura,,33.941633,-6.936,33,bus,1,False,False,rabat_sale/temara_sud
+10085893451,Plage Harhoura,,33.945759,-6.931296,33,bus,1,False,False,rabat_sale/temara_sud
+10085893452,Plage Harhoura,,33.945888,-6.931394,33,bus,1,False,False,rabat_sale/temara_sud
+10085893455,Lot Fond.Hassan II,,33.953413,-6.924106,33,bus,1,False,False,rabat_sale/temara_sud
+10085893456,Lot Fond.Hassan II,,33.953403,-6.923856,33,bus,1,False,False,rabat_sale/temara_sud
+10085893457,Ecole Americaine,,33.974244,-6.89853,33,bus,1,False,False,rabat_sale/temara_sud
+10085893522,Province chabanate,,33.981957,-6.887635,33,bus,1,False,False,rabat_sale/temara_sud
+10085893525,Diour Police,,33.987525,-6.8846,33,bus,1,False,False,rabat_sale/temara_sud
+10087870499,Route Setta,,33.988247,-6.818037,102;104;37;37B;8;9,bus,6,False,False,rabat_sale/temara_sud
+10087870500,Taqadoum,,33.986817,-6.819742,102;104;37;37B;8;9,bus,6,False,False,rabat_sale/temara_sud
+10087870501,Ambassade Libya,,33.981835,-6.830381,104;37;37B,bus,3,False,False,rabat_sale/temara_sud
+10087870502,Ambassade Irak,,33.979647,-6.834417,104;37;37B;9,bus,4,False,False,rabat_sale/temara_sud
+10087870505,Ambassade du Canada,,33.969573,-6.846416,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087870506,Ambassade du Canada,,33.969406,-6.846353,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087870507,Rue Ouled Bousbaa,,33.966154,-6.849879,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087870508,Rue Ouled Bousbaa,,33.966294,-6.849933,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087921347,Avenue Mehdi Ben Barka,,33.962541,-6.854069,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087921348,Avenue Mehdi Ben Barka,,33.962346,-6.853822,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087921349,Avenue Mehdi Ben Barka 1,,33.959766,-6.857259,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087921398,Avenue Mehdi Ben Barka 2,,33.958291,-6.858976,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087921399,Avenue Mehdi Ben Barka 2,,33.958097,-6.858607,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087921400,Hay Riad Av. Ben Barka,,33.956122,-6.861398,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087921401,Hay Riad Av. Ben Barka,,33.95598,-6.861025,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087921402,Annakhil,,33.954311,-6.863479,37B,bus,1,False,False,rabat_sale/temara_sud
+10087921403,Annakhil,,33.954291,-6.862988,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087921404,Villas Hay Riad,,33.951227,-6.866509,37;37B,bus,2,False,False,rabat_sale/temara_sud
+10087921405,Firdaous,,33.926961,-6.896914,30;303;306;306B;35;36;37;37B;38;39,bus,10,True,False,rabat_sale/temara_sud
+10087921406,Massira,,33.929504,-6.902059,30;306;306B;31;32H;36;37;39,bus,8,False,False,rabat_sale/temara_sud
+10087921407,Hay Atlas,,33.931267,-6.90449,30;306;306B;31;32H;36;37;39,bus,8,False,False,rabat_sale/temara_sud
+10087921408,Police Temara,,33.933376,-6.911388,30;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10088022647,Centre Temara,,33.923692,-6.918878,30;303;306;306B;34;37;39,bus,7,False,False,rabat_sale/temara_sud
+10088022648,Al Islahia,,33.920772,-6.922087,30;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10088022714,Gare Temara,,33.915597,-6.927286,303;306;306B;32H;34;37;39,bus,7,False,False,rabat_sale/temara_sud
+10088022715,Pharmacie Skikina,,33.910905,-6.932339,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10088022716,Sidi Ali,,33.907803,-6.935879,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10088023217,Sidi Ali,,33.90455,-6.939423,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10088023218,Arrêt 10088023218,,33.901434,-6.942668,303;306;306B;34;37,bus,5,False,False,rabat_sale/temara_sud
+10088023413,Ain Attig,,33.895986,-6.955708,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10088023521,El Manzeh,,33.892662,-6.960897,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10088023522,Lot. Lhaj Abed,,33.888369,-6.969438,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10088023523,Residence Al Hamd,,33.887303,-6.975086,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10088023524,Alkhiria,,33.883571,-6.979292,303;306;306B;34;37;39,bus,6,False,False,rabat_sale/temara_sud
+10088023536,Q.I. Ai Attiq,,33.884307,-6.98667,34;37,bus,2,False,False,rabat_sale/temara_sud
+10088023550,Moulay Ali Cherif(Trminus L37B),,33.928717,-6.900481,30;303;306;306B;35;36;37B;38;39,bus,9,False,False,rabat_sale/temara_sud
+10089193282,Oum Azza,,33.880884,-6.78559,40,bus,1,False,False,rabat_sale/temara_sud
+10089193283,Pachalik,,33.809055,-6.791371,40;8,bus,2,False,False,rabat_sale/temara_sud
+10089193285,Daya,,33.806144,-6.790367,303;40;8,bus,3,False,False,rabat_sale/temara_sud
+10089193286,Daya,,33.806117,-6.79054,303;40;8,bus,3,False,False,rabat_sale/temara_sud
+10089213771,Hay Pam,,33.801854,-6.789191,303;40;8,bus,3,False,False,rabat_sale/temara_sud
+10089975319,Ministère de l'interieur,,33.964184,-6.871928,30;35;39;7,bus,4,False,True,rabat_sale/temara_sud
+10089975320,Ministère de l'interieur,,33.964088,-6.871297,30;35;39;7,bus,4,True,True,rabat_sale/temara_sud
+10089975515,Guich,,33.941361,-6.882617,,bus,0,False,False,rabat_sale/temara_sud
+10089975516,Guich,,33.941225,-6.882531,,bus,0,False,False,rabat_sale/temara_sud
+10089975545,ISTA Temara,,33.931987,-6.893801,35;38;6,bus,3,False,False,rabat_sale/temara_sud
+10089975547,Ouhoud,,33.930613,-6.897423,35;38;6,bus,3,False,False,rabat_sale/temara_sud
+10089975548,Ecole omar ben el khattab,,33.921883,-6.889429,306;35;36,bus,3,False,False,rabat_sale/temara_sud
+10089975549,Avenue Ibn Sina,,33.919233,-6.89055,306;35;36,bus,3,False,False,rabat_sale/temara_sud
+10090484424,Gare routière,,33.989719,-6.867324,32H;34;38,bus,3,False,False,rabat_sale/temara_sud
+10090484425,Arahba,,33.984218,-6.87096,32H;34;38,bus,3,False,False,rabat_sale/temara_sud
+10090484426,Arahba,,33.984399,-6.871197,32H;34;38,bus,3,False,False,rabat_sale/temara_sud
+10090484428,Dar Nachr Al Maarifa,,33.981023,-6.873696,32H;34;38,bus,3,False,False,rabat_sale/temara_sud
+10090484429,Dar Nachr Al Maarifa,,33.981074,-6.873368,32H;34;38,bus,3,False,False,rabat_sale/temara_sud
+10090484430,Arrêt 10090484430,,33.981775,-6.877275,101;107;31;36,bus,4,False,False,rabat_sale/temara_sud
+10090484473,Zoo de Rabat,,33.954007,-6.891217,31;32H;34;36;38,bus,5,False,False,rabat_sale/temara_sud
+10090601985,Ouled Motaa,,33.940331,-6.903729,32H;34;36,bus,3,False,False,rabat_sale/temara_sud
+10090601986,Ouled Motaa,,33.940193,-6.903557,31;32H;34;36,bus,4,False,False,rabat_sale/temara_sud
+10090643543,Police,,33.933561,-6.908804,306;306B;31;32H;36;39,bus,6,False,False,rabat_sale/temara_sud
+10090643544,Police,,33.933907,-6.909346,306;306B;31;32H;36;39,bus,6,False,False,rabat_sale/temara_sud
+10090643545,Prefecture,,33.938567,-6.897172,38,bus,1,False,False,rabat_sale/temara_sud
+10090643546,Prefecture,,33.938438,-6.897302,38,bus,1,False,False,rabat_sale/temara_sud
+10090643547,Ibn Batouta,,33.936393,-6.892539,38,bus,1,False,False,rabat_sale/temara_sud
+10090643548,Ibn Batouta,,33.9363,-6.891351,38,bus,1,False,False,rabat_sale/temara_sud
+10090643641,Masjib Al Houda,,33.907405,-6.916571,38;7,bus,2,False,False,rabat_sale/temara_sud
+10090643642,Masjib Al Houda,,33.907304,-6.916325,38;7,bus,2,False,False,rabat_sale/temara_sud
+10090643644,Krouch,,33.902298,-6.921198,31;38,bus,2,False,False,rabat_sale/temara_sud
+10090643768,Al Baraka,,33.897182,-6.921138,31;38,bus,2,False,False,rabat_sale/temara_sud
+10090643769,Al Baraka,,33.897446,-6.920787,31;38,bus,2,False,False,rabat_sale/temara_sud
+10090643770,Douar Bab Saad,,33.890779,-6.921561,31;38,bus,2,False,False,rabat_sale/temara_sud
+10090643814,Jamaat Mers El Khir,,33.872737,-6.919766,31;38,bus,2,False,False,rabat_sale/temara_sud
+10090643815,Douar Oqba,,33.88173,-6.921949,31;38,bus,2,False,False,rabat_sale/temara_sud
+10090643816,Douar Rbiaa,,33.886602,-6.922203,31;38,bus,2,False,False,rabat_sale/temara_sud
+10090643818,Foret Tamesna,,33.855056,-6.912847,38,bus,1,False,False,rabat_sale/temara_sud
+10090643819,Foret Tamesna,,33.854008,-6.912931,38,bus,1,False,False,rabat_sale/temara_sud
+10090643820,Arrêt 10090643820,,33.838325,-6.907594,38,bus,1,False,False,rabat_sale/temara_sud
+10090643821,Arrêt 10090643821,,33.838279,-6.907854,38,bus,1,False,False,rabat_sale/temara_sud
+10090643822,Doha,,33.840162,-6.913511,38,bus,1,False,False,rabat_sale/temara_sud
+10090643823,Doha,,33.840029,-6.913694,38,bus,1,False,False,rabat_sale/temara_sud
+10090643824,Douar Rbiaa,,33.839841,-6.918535,38,bus,1,False,False,rabat_sale/temara_sud
+10090643825,Arrêt 10090643825,,33.839748,-6.918279,38,bus,1,False,False,rabat_sale/temara_sud
+10090643826,Arrêt 10090643826,,33.837166,-6.922285,38,bus,1,False,False,rabat_sale/temara_sud
+10090643827,Arrêt 10090643827,,33.830438,-6.914076,38,bus,1,False,False,rabat_sale/temara_sud
+10090643828,Arrêt 10090643828,,33.830573,-6.914249,38,bus,1,False,False,rabat_sale/temara_sud
+10090643829,Arrêt 10090643829,,33.827866,-6.917729,38,bus,1,False,False,rabat_sale/temara_sud
+10090643830,Arrêt 10090643830,,33.827999,-6.917905,38,bus,1,False,False,rabat_sale/temara_sud
+10090643831,Ecole Tamesna,,33.830097,-6.910946,303;38,bus,2,False,False,rabat_sale/temara_sud
+10090643832,Sidi Yahia,,33.829279,-6.907176,38,bus,1,False,False,rabat_sale/temara_sud
+10090643840,Residence Tawhid,,33.831575,-6.903032,38,bus,1,False,False,rabat_sale/temara_sud
+10092266823,Forêt Ibn Sina,,33.982092,-6.845589,104;9,bus,2,False,False,rabat_sale/temara_sud
+10092266824,Av. A. Balafrej,,33.979494,-6.842079,104,bus,1,False,False,rabat_sale/temara_sud
+10092266825,Balafrej,,33.977205,-6.838215,104;37;37B,bus,3,False,False,rabat_sale/temara_sud
+10092266827,Guich Oudaya,,33.936892,-6.887062,35;39;6;7,bus,4,False,False,rabat_sale/temara_sud
+10092266828,Villat,,33.934803,-6.887427,39,bus,1,False,False,rabat_sale/temara_sud
+10092266829,Arrêt 10092266829,,33.934918,-6.887334,39,bus,1,False,False,rabat_sale/temara_sud
+10092266830,Anciene souk El Arbiaa,,33.898399,-6.949587,306;306B;34;37;39,bus,5,False,False,rabat_sale/temara_sud
+10092266831,Anciene souk El Arbiaa,,33.898263,-6.949446,306;306B;34;37;39,bus,5,False,False,rabat_sale/temara_sud
+10092266832,Lot.Jnan Ain Atiq,,33.890824,-6.964168,306;306B;34;37;39,bus,5,False,False,rabat_sale/temara_sud
+10092266833,Lot.Jnan Ain Atiq,,33.890697,-6.964054,306;306B;34;37;39,bus,5,False,False,rabat_sale/temara_sud
+10092286393,Annour Centre,,33.849173,-6.933517,39,bus,1,False,False,rabat_sale/temara_sud
+10092286394,Annour Centre,,33.849338,-6.933715,39,bus,1,False,False,rabat_sale/temara_sud
+10093328221,Gp.Scol Moumen,,33.866335,-6.925094,31,bus,1,False,False,rabat_sale/temara_sud
+10093328222,Arrêt 10093328222,,33.863012,-6.929055,31,bus,1,False,False,rabat_sale/temara_sud
+10093405178,Hôpital Fath El Kheir,,33.906312,-6.920921,31;6,bus,2,False,False,rabat_sale/temara_sud
+10093405179,Mosquée Al Houda مسجد الهدى,مسجد الهدى,33.908911,-6.918353,31;6,bus,2,False,False,rabat_sale/temara_sud
+10093405180,Avenue du Caire,,33.911217,-6.915935,31;6,bus,2,False,False,rabat_sale/temara_sud
+10093405181,Rue de Rabat,,33.913767,-6.913644,31;6,bus,2,False,False,rabat_sale/temara_sud
+10093405182,Hay Khazali,,33.916253,-6.912002,31;6,bus,2,False,False,rabat_sale/temara_sud
+10093405184,Ofppt,,33.922989,-6.908877,31;6,bus,2,False,False,rabat_sale/temara_sud
+10093405185,Mosquée Redouane,,33.919728,-6.910178,31;6,bus,2,False,False,rabat_sale/temara_sud
+10093405186,Arrêt 10093405186,,33.985631,-6.876966,31,bus,1,False,False,rabat_sale/temara_sud
+10093405187,Arrêt 10093405187,,33.985825,-6.877021,31,bus,1,False,False,rabat_sale/temara_sud
+10095697011,Harhoura,,33.934208,-6.941923,32H,bus,1,False,False,rabat_sale/temara_sud
+10095697012,Harhoura,,33.934049,-6.941934,32H,bus,1,False,False,rabat_sale/temara_sud
+10095704326,Arrêt 10095704326,,33.927798,-6.90883,32H,bus,1,False,False,rabat_sale/temara_sud
+10095704327,Arrêt 10095704327,,33.924865,-6.912048,32H,bus,1,False,False,rabat_sale/temara_sud
+10095704328,Mosquée Annour,,33.922159,-6.914788,32H,bus,1,False,False,rabat_sale/temara_sud
+10095704329,Mosquée Annour,,33.922232,-6.914932,32H,bus,1,False,False,rabat_sale/temara_sud
+10095704330,Arrêt 10095704330,,33.916973,-6.920344,32H,bus,1,False,False,rabat_sale/temara_sud
+10095704331,Arrêt 10095704331,,33.917008,-6.920584,32H,bus,1,False,False,rabat_sale/temara_sud
+10095704332,Arrêt 10095704332,,33.919494,-6.918031,32H,bus,1,False,False,rabat_sale/temara_sud
+10095704333,Arrêt 10095704333,,33.919354,-6.917774,32H,bus,1,False,False,rabat_sale/temara_sud
+10095704335,Arrêt 10095704335,,33.914795,-6.923004,32H,bus,1,False,False,rabat_sale/temara_sud
+10095704336,Arrêt 10095704336,,33.914657,-6.922902,32H,bus,1,False,False,rabat_sale/temara_sud
+10095706597,Arrêt 10095706597,,33.918807,-6.925779,30;32H,bus,2,False,False,rabat_sale/temara_sud
+10095706679,Tribunal de prem. Instance(Al Wifak),,33.923021,-6.930541,30;32H,bus,2,False,False,rabat_sale/temara_sud
+10095706680,Arrêt 10095706680,,33.925703,-6.931854,32H,bus,1,False,False,rabat_sale/temara_sud
+10095706681,Arrêt 10095706681,,33.925805,-6.931942,32H,bus,1,False,False,rabat_sale/temara_sud
+10095706712,Arrêt 10095706712,,33.928997,-6.928995,32H,bus,1,False,False,rabat_sale/temara_sud
+10095706713,Arrêt 10095706713,,33.929013,-6.929125,32H,bus,1,False,False,rabat_sale/temara_sud
+10095745830,Plage Casino,,33.928081,-6.955436,32H;33,bus,2,False,False,rabat_sale/temara_sud
+10095745831,Plage Casino,,33.927845,-6.955461,32H;33,bus,2,False,False,rabat_sale/temara_sud
+10095745838,Le Rivage,,33.925924,-6.958534,32H;33,bus,2,False,False,rabat_sale/temara_sud
+10095745839,Le Rivage,,33.925772,-6.958396,32H;33,bus,2,False,False,rabat_sale/temara_sud
+10096554684,Marche Bouitat,,33.984557,-6.878455,106,bus,1,False,False,rabat_sale/temara_sud
+10098636583,Bouregreg,,33.99221,-6.763838,,bus,0,False,False,rabat_sale/temara_sud
+10108899405,Ecole Essanabil,,33.965609,-6.903239,101;104;106;107,bus,4,False,False,rabat_sale/temara_sud
+10108899406,Mosquee Reduane,,33.968005,-6.900145,101;104;106;107,bus,4,False,False,rabat_sale/temara_sud
+10108899407,Assanaouber,,33.96186,-6.880563,6,bus,1,True,False,rabat_sale/temara_sud
+10114762480,Ecole Blaise Pascal,,33.953095,-6.824556,8,bus,1,True,True,rabat_sale/temara_sud
+10114762565,Ambassade France,,33.947969,-6.823152,8,bus,1,True,True,rabat_sale/temara_sud
+10117500710,Quiada,,33.857256,-6.856286,8,bus,1,False,False,rabat_sale/temara_sud
+10117520573,Cimet. Oulad Mbarek,,33.872676,-6.851957,8,bus,1,False,False,rabat_sale/temara_sud
+10117562303,Les Maisons Indigo 3,,33.876089,-6.847675,8,bus,1,False,False,rabat_sale/temara_sud
+10117562304,Ouled Mbarek,,33.881637,-6.844998,8,bus,1,False,False,rabat_sale/temara_sud
+10117562305,Villa Taroub,,33.893765,-6.83299,8,bus,1,False,False,rabat_sale/temara_sud
+10117562306,Route Golf Dar Essalam,,33.89859,-6.828887,8,bus,1,False,False,rabat_sale/temara_sud
+10117562307,Checkpoint Police,,33.911671,-6.818318,8,bus,1,False,False,rabat_sale/temara_sud
+10117562308,S.N.R.T,,33.915044,-6.817534,8,bus,1,False,False,rabat_sale/temara_sud
+10117562317,Arrêt 10117562317,,33.924159,-6.821659,,bus,0,False,False,rabat_sale/temara_sud
+10117562318,Royal Golf Dar Es Salam,,33.935845,-6.820655,8,bus,1,False,False,rabat_sale/temara_sud
+10117562319,Ambassade U.S.A.,,33.957792,-6.825713,8,bus,1,False,False,rabat_sale/temara_sud
+10170101591,Green Oil,,33.631786,-7.333022,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101592,Club Essakhi,,33.625558,-7.330331,L903,bus,1,False,False,rabat_sale/temara_sud
+11005642178,Chiahna,,33.883749,-7.018398,33,bus,1,False,False,rabat_sale/temara_sud
+11134670705,Hay El Fath,,33.836282,-7.060211,306B,bus,1,False,False,rabat_sale/temara_sud
+11603596742,Arrêt de bus,,33.929518,-6.901852,,bus,0,False,False,rabat_sale/temara_sud
+12148095876,Centre N. R. Science,,33.970545,-6.873105,6,bus,1,False,False,rabat_sale/temara_sud
+12148095878,Club Trav Public,,33.964983,-6.877349,6,bus,1,False,False,rabat_sale/temara_sud
+12148095883,Hay Riad,,33.95692,-6.877613,30;6,bus,2,True,False,rabat_sale/temara_sud
+12148095884,Caisse Maroc Retail,,33.954186,-6.873839,30;6,bus,2,True,False,rabat_sale/temara_sud
+12148095885,Agence Urbain Rabat-Sale,,33.952854,-6.871984,30;6,bus,2,True,False,rabat_sale/temara_sud
+12148095888,H.Ouled Benaser,,33.928613,-6.902356,303;31;32H,bus,3,False,False,rabat_sale/temara_sud
+12148119307,Ecole Al Irfan,,33.924798,-6.908075,31;6,bus,2,False,False,rabat_sale/temara_sud
+12148119308,Lycee Ahmed Nejahi,,33.904705,-6.922741,6,bus,1,False,False,rabat_sale/temara_sud
+12148119309,Av. Abdlkrim Khtabi,,33.903105,-6.924419,6,bus,1,False,False,rabat_sale/temara_sud
+12148119310,Ecole Les Heures Joyeuses,,33.901465,-6.926184,6,bus,1,False,False,rabat_sale/temara_sud
+12148475769,Residence Emeraud,,33.885586,-6.843019,,bus,0,False,False,rabat_sale/temara_sud
+12148475770,Residence Emeraud,,33.885603,-6.842778,8,bus,1,False,False,rabat_sale/temara_sud
+12148475776,El Menzeh,,33.851618,-6.853091,8,bus,1,False,False,rabat_sale/temara_sud
+12148475777,Residence Gendarme,,33.842897,-6.843982,8,bus,1,False,False,rabat_sale/temara_sud
+12148475778,Residence Gendarme,,33.842825,-6.843544,8,bus,1,False,False,rabat_sale/temara_sud
+12148475779,Residence la Coline,,33.834412,-6.830719,8,bus,1,False,False,rabat_sale/temara_sud
+12148475780,Oulba,,33.830813,-6.821001,8,bus,1,False,False,rabat_sale/temara_sud
+12148475781,Oulba,,33.830833,-6.821321,8,bus,1,False,False,rabat_sale/temara_sud
+12150021617,Entree Plage Skhirat,,33.863879,-7.053604,33,bus,1,False,False,rabat_sale/temara_sud
+12150021619,Palais Royal de Skhirat 1,,33.865455,-7.04673,33,bus,1,False,False,rabat_sale/temara_sud
+12150021620,Palais Royal de Skhirat,,33.869501,-7.038545,33,bus,1,False,False,rabat_sale/temara_sud
+12150021621,Bahara,,33.875889,-7.027956,33,bus,1,False,False,rabat_sale/temara_sud
+12150021622,Bahara,,33.876123,-7.027947,33,bus,1,False,False,rabat_sale/temara_sud
+12150021623,Chiahna 1,,33.878035,-7.025181,33,bus,1,False,False,rabat_sale/temara_sud
+12150021624,Chiahna,,33.883909,-7.018443,33,bus,1,False,False,rabat_sale/temara_sud
+12150021625,Petit Bador,,33.901931,-6.992994,33,bus,1,False,False,rabat_sale/temara_sud
+12150021634,Miramar,,33.907969,-6.982129,33,bus,1,False,False,rabat_sale/temara_sud
+12150021635,Miramar,,33.90819,-6.982123,33,bus,1,False,False,rabat_sale/temara_sud
+12150021636,Sidi Abed,,33.911839,-6.977369,33,bus,1,False,False,rabat_sale/temara_sud
+12150021637,Sidi Abed,,33.911936,-6.977561,33,bus,1,False,False,rabat_sale/temara_sud
+12150137791,Plage Sidi Abed,,33.913802,-6.9749,33,bus,1,False,False,rabat_sale/temara_sud
+12150137800,Arrêt 12150137800,,33.918403,-6.967044,33,bus,1,False,False,rabat_sale/temara_sud
+12150141201,Contrebande,,33.918423,-6.967335,33,bus,1,False,False,rabat_sale/temara_sud
+12150141202,Sable D'or 1,,33.92096,-6.963585,33,bus,1,False,False,rabat_sale/temara_sud
+12150141203,Sable D'or 1,,33.920979,-6.963783,,bus,0,False,False,rabat_sale/temara_sud
+12150223418,Yasmina Club,,33.938021,-6.940095,33,bus,1,False,False,rabat_sale/temara_sud
+12150223419,Yasmina Club,,33.937893,-6.939942,33,bus,1,False,False,rabat_sale/temara_sud
+12150223420,Miramar,,33.948098,-6.928783,33,bus,1,False,True,rabat_sale/temara_sud
+12150223421,Entree Hay Fatah,,33.969461,-6.907192,33,bus,1,False,False,rabat_sale/temara_sud
+12150223461,Rue Mer Du Japon,,33.972369,-6.902999,33,bus,1,False,False,rabat_sale/temara_sud
+12150223462,Rue Mer Du Japon,,33.972445,-6.903159,33,bus,1,False,False,rabat_sale/temara_sud
+12150223463,Ecole Americaine,,33.974458,-6.898525,33,bus,1,False,False,rabat_sale/temara_sud
+12152181697,Skhirat Label'vie,,33.829876,-7.074968,306B,bus,1,False,False,rabat_sale/temara_sud
+12152808698,Al Manal,,33.977269,-6.889885,33,bus,1,False,False,rabat_sale/temara_sud
+12152808699,Al Manal,,33.977376,-6.890037,33,bus,1,False,False,rabat_sale/temara_sud
+12152808700,Ec.Hohamed Belghazi,,33.980698,-6.887956,33,bus,1,False,False,rabat_sale/temara_sud
+12152808701,Ec.Hohamed Belghazi,,33.980569,-6.88787,33,bus,1,False,False,rabat_sale/temara_sud
+12152808702,Province chabanate,,33.982027,-6.887448,33,bus,1,False,False,rabat_sale/temara_sud
+12152808703,Chebanate,,33.983692,-6.888746,33,bus,1,False,False,rabat_sale/temara_sud
+12152808704,Chebanate,,33.983395,-6.888914,33,bus,1,False,False,rabat_sale/temara_sud
+12152808705,Cimetiere Chebanate,,33.985055,-6.887396,33,bus,1,False,False,rabat_sale/temara_sud
+12152808706,Cimetiere Chebanate,,33.984884,-6.88743,33,bus,1,False,False,rabat_sale/temara_sud
+12152808707,Diour Police,,33.987793,-6.884657,33,bus,1,False,False,rabat_sale/temara_sud
+12152808708,Jardin El Kifah,,33.989482,-6.882918,33,bus,1,False,False,rabat_sale/temara_sud
+12152808709,Jardin El Kifah,,33.989392,-6.882767,33,bus,1,False,False,rabat_sale/temara_sud
+12152808718,El Masbah,,33.991149,-6.883953,33,bus,1,False,False,rabat_sale/temara_sud
+12152808719,El Masbah,,33.991019,-6.884107,33,bus,1,False,False,rabat_sale/temara_sud
+12153468958,Oum Azza,,33.880944,-6.785362,40,bus,1,False,False,rabat_sale/temara_sud
+12153569661,Maghreb el Arabi(Chiga) Terminus,,33.916105,-6.892072,303;306;306B,bus,3,False,False,rabat_sale/temara_sud
+12154529630,Hay El Fath,,33.836177,-7.060164,306B,bus,1,False,False,rabat_sale/temara_sud
+12154529631,Mimosa,,33.837896,-7.05696,306B,bus,1,False,False,rabat_sale/temara_sud
+12154529633,Mun. Skhirat,,33.845412,-7.045984,306;306B,bus,2,True,False,rabat_sale/temara_sud
+12154529634,Arrêt 12154529634,,33.839353,-7.044961,306,bus,1,False,False,rabat_sale/temara_sud
+12154529635,Rissani,,33.849106,-7.041622,306;306B,bus,2,False,False,rabat_sale/temara_sud
+12154529636,Poste skhirat,,33.851835,-7.038619,306;306B,bus,2,False,False,rabat_sale/temara_sud
+12154529637,Centre De Sante skhirat,,33.854413,-7.034571,306;306B,bus,2,False,False,rabat_sale/temara_sud
+12154529638,Ain Hayat,,33.857428,-7.028777,306;306B,bus,2,False,False,rabat_sale/temara_sud
+12154529639,Commune Skhirat,,33.861058,-7.019231,306;306B,bus,2,False,False,rabat_sale/temara_sud
+12154529640,Karnawall Maroc,,33.863992,-7.011186,306;306B,bus,2,False,False,rabat_sale/temara_sud
+12154529641,Entrepot Municipal Skhirat,,33.870398,-6.999752,306;306B,bus,2,False,False,rabat_sale/temara_sud
+12155269797,Tamesna,,33.831074,-6.914681,303,bus,1,False,False,rabat_sale/temara_sud
+12155269798,Tamesna,,33.83644,-6.921883,303,bus,1,False,False,rabat_sale/temara_sud
+12155269799,Tamesna,,33.836286,-6.921976,303,bus,1,False,False,rabat_sale/temara_sud
+12155980909,Gare routière,,33.991333,-6.867807,104;106;9,bus,3,False,False,rabat_sale/temara_sud
+12155980910,Gare routière,,33.991481,-6.867817,104;106,bus,2,False,False,rabat_sale/temara_sud
+12156682742,Ecs Informatique,,33.97336,-6.842437,37;37B,bus,2,False,False,rabat_sale/temara_sud
+12156682743,Ecs Informatique,,33.973242,-6.842203,37;37B,bus,2,False,False,rabat_sale/temara_sud
+12158563271,Al-linbiaat,,33.991133,-6.812532,101;108,bus,2,False,False,rabat_sale/temara_sud
+12158563272,Z. Industrielle 2,,33.990162,-6.804059,9,bus,1,False,False,rabat_sale/temara_sud
+12158563273,Z. Industrielle 2,,33.990303,-6.804085,,bus,0,False,False,rabat_sale/temara_sud
+12158563274,Z. Industrielle,,33.99076,-6.798984,9,bus,1,False,False,rabat_sale/temara_sud
+12158563275,Z. Industrielle,,33.990898,-6.798908,,bus,0,False,False,rabat_sale/temara_sud
+12184198155,Hay Fath Terminus,,33.964837,-6.905526,101;104;106;107,bus,4,False,False,rabat_sale/temara_sud
+12206862508,Club Essakhi,,33.62555,-7.330444,L903,bus,1,False,False,rabat_sale/temara_sud
+12206862513,Green Oil,,33.631963,-7.332834,L903,bus,1,False,False,rabat_sale/temara_sud
+12768413309,Arrêt 12768413309,,33.990133,-6.85155,,bus,0,True,True,rabat_sale/temara_sud
+14222956039,Arrêt 14222956039,,33.967469,-6.86235,,bus,0,True,False,rabat_sale/temara_sud
+14223695064,Arrêt 14223695064,,33.964047,-6.854826,,bus,0,True,False,rabat_sale/temara_sud
+14265334349,Plage Harourha-V,,33.945224,-6.932156,,bus,0,False,False,rabat_sale/temara_sud
+14265337490,Entrée Hay Fath,,33.969413,-6.907883,,bus,0,False,False,rabat_sale/temara_sud
+14265339020,Plage Harourha-V,,33.945119,-6.931927,,bus,0,False,False,rabat_sale/temara_sud
+10170101628,Arrêt 10170101628,,33.558803,-7.380214,L903,bus,1,False,False,rabat_sale/temara_sud
+12206857543,Arrêt 12206857543,,33.558971,-7.380237,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101629,Arrêt 10170101629,,33.563691,-7.371995,L903,bus,1,False,False,rabat_sale/temara_sud
+12206857545,Arrêt 12206857545,,33.563542,-7.371857,L903,bus,1,False,False,rabat_sale/temara_sud
+12206857547,Arrêt 12206857547,,33.567886,-7.377718,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101630,Arrêt 10170101630,,33.580563,-7.376114,L903,bus,1,False,False,rabat_sale/temara_sud
+12206857549,Arrêt 12206857549,,33.580565,-7.375972,L903,bus,1,False,False,rabat_sale/temara_sud
+12206862552,Arrêt 12206862552,,33.589787,-7.380034,L903,bus,1,False,False,rabat_sale/temara_sud
+12206862553,Arrêt 12206862553,,33.589779,-7.379718,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101619,Arrêt 10170101619,,33.605574,-7.385484,L903,bus,1,False,False,rabat_sale/temara_sud
+12206857551,Arrêt 12206857551,,33.605635,-7.38532,L903,bus,1,False,False,rabat_sale/temara_sud
+12206857557,Arrêt 12206857557,,33.613677,-7.373922,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101618,Arrêt 10170101618,,33.614268,-7.360172,L903,bus,1,False,False,rabat_sale/temara_sud
+12206857553,Arrêt 12206857553,,33.61422,-7.36014,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101617,Arrêt 10170101617,,33.615281,-7.349576,L903,bus,1,False,False,rabat_sale/temara_sud
+12206857555,Arrêt 12206857555,,33.615121,-7.349458,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101599,Arrêt 10170101599,,33.618716,-7.345054,L903,bus,1,False,False,rabat_sale/temara_sud
+12206857559,Arrêt 12206857559,,33.618619,-7.344852,L903,bus,1,False,False,rabat_sale/temara_sud
+5033294492,Arrêt 5033294492,,33.660317,-7.35054,L903,bus,1,False,False,rabat_sale/temara_sud
+12206862526,Arrêt 12206862526,,33.657373,-7.347803,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101570,Arrêt 10170101570,,33.667502,-7.358919,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101571,Arrêt 10170101571,,33.667658,-7.358725,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101569,Arrêt 10170101569,,33.674498,-7.364453,L903,bus,1,False,False,rabat_sale/temara_sud
+12206862532,Arrêt 12206862532,,33.674362,-7.364568,L903,bus,1,False,False,rabat_sale/temara_sud
+10221668595,Arrêt 10221668595,,33.692858,-7.392674,L903,bus,1,False,False,rabat_sale/temara_sud
+6828313026,Arrêt 6828313026,,33.688094,-7.378061,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101566,Arrêt 10170101566,,33.688162,-7.377927,L903,bus,1,False,False,rabat_sale/temara_sud
+12206862550,Arrêt 12206862550,,33.685922,-7.374705,L903,bus,1,False,False,rabat_sale/temara_sud
+12206862551,Arrêt 12206862551,,33.68624,-7.37443,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101567,Arrêt 10170101567,,33.683936,-7.372184,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101568,Arrêt 10170101568,,33.683968,-7.371926,L903,bus,1,False,False,rabat_sale/temara_sud
+5033178675,Arrêt 5033178675,,33.693145,-7.390001,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101319,Arrêt 10170101319,,33.689644,-7.387563,L903,bus,1,False,False,rabat_sale/temara_sud
+12200029063,Arrêt 12200029063,,33.692757,-7.39242,L903,bus,1,False,False,rabat_sale/temara_sud
+12206862534,Arrêt 12206862534,,33.689767,-7.387483,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101318,Arrêt 10170101318,,33.690175,-7.383095,L903,bus,1,False,False,rabat_sale/temara_sud
+12206862542,Arrêt 12206862542,,33.690116,-7.382953,L903,bus,1,False,False,rabat_sale/temara_sud
+12200029029,Arrêt 12200029029,,33.69578,-7.388092,L903,bus,1,False,False,rabat_sale/temara_sud
+10170101582,Arrêt 10170101582,,33.646746,-7.338739,L903,bus,1,False,False,rabat_sale/temara_sud
+12206862524,Arrêt 12206862524,,33.646704,-7.33883,L903,bus,1,False,False,rabat_sale/temara_sud
+12153569660,Arrêt 12153569660,,33.92866,-6.900502,37B,bus,1,False,False,rabat_sale/temara_sud
+5787396394,Arrêt 5787396394,,33.966645,-6.835972,37B,bus,1,False,False,rabat_sale/temara_sud
+12158563276,Arrêt 12158563276,,33.988834,-6.738466,9,bus,1,False,False,rabat_sale/temara_sud
+10085893527,Arrêt 10085893527,,33.99285,-6.882471,33,bus,1,False,False,rabat_sale/temara_sud
+10085893528,Arrêt 10085893528,,33.992999,-6.88277,33,bus,1,False,False,rabat_sale/temara_sud
+10085893529,Arrêt 10085893529,,33.996227,-6.878951,33,bus,1,False,False,rabat_sale/temara_sud
+10085893530,Arrêt 10085893530,,33.996364,-6.879251,33,bus,1,False,False,rabat_sale/temara_sud
+10080562307,Arrêt 10080562307,,33.993435,-6.871908,101;107;31,bus,3,False,False,rabat_sale/temara_sud
+10080562308,Arrêt 10080562308,,33.993464,-6.871676,101;107;31,bus,3,False,False,rabat_sale/temara_sud
+8977069405,Arrêt 8977069405,,33.996845,-6.871244,101;107;31,bus,3,False,False,rabat_sale/temara_sud
+10080562306,Arrêt 10080562306,,33.996826,-6.870944,101;107;31,bus,3,False,False,rabat_sale/temara_sud
+10085893531,Arrêt 10085893531,,34.001311,-6.873834,33,bus,1,False,False,rabat_sale/temara_sud
+10085893532,Arrêt 10085893532,,34.001642,-6.874006,33,bus,1,False,False,rabat_sale/temara_sud
+10085893533,Arrêt 10085893533,,34.005044,-6.870111,33,bus,1,False,False,rabat_sale/temara_sud
+10085893534,Arrêt 10085893534,,34.005197,-6.870377,33,bus,1,False,False,rabat_sale/temara_sud
+10083629461,Arrêt 10083629461,,33.992619,-6.864744,106;32H;34;36;38,bus,5,False,False,rabat_sale/temara_sud
+10083629463,Arrêt 10083629463,,33.992713,-6.865081,106;32H;34;38,bus,4,False,False,rabat_sale/temara_sud
+10089935667,Arrêt 10089935667,,33.996494,-6.855419,30;35,bus,2,False,False,rabat_sale/temara_sud
+10080562304,Arrêt 10080562304,,34.001377,-6.867269,101;107;31,bus,3,False,False,rabat_sale/temara_sud
+10080562305,Arrêt 10080562305,,34.001435,-6.867593,101;107;31,bus,3,False,False,rabat_sale/temara_sud
+8974699713,Arrêt 8974699713,,34.001767,-6.85956,106;34;36;38,bus,4,False,False,rabat_sale/temara_sud
+8974699714,Arrêt 8974699714,,34.00155,-6.859919,106;34;36;38,bus,4,False,False,rabat_sale/temara_sud
+10083629619,Arrêt 10083629619,,33.998489,-6.861152,106;32H;34;36;38,bus,5,False,False,rabat_sale/temara_sud
+10083629620,Arrêt 10083629620,,33.998739,-6.861347,106;32H;34;36;38,bus,5,False,False,rabat_sale/temara_sud
+10089935666,Arrêt 10089935666,,33.996917,-6.859265,30;35,bus,2,False,False,rabat_sale/temara_sud
+11841571359,Arrêt 11841571359,,34.001408,-6.855177,30,bus,1,False,False,rabat_sale/temara_sud
+11876112174,Arrêt 11876112174,,33.99551,-6.849847,101,bus,1,False,False,rabat_sale/temara_sud
+8974356419,Arrêt 8974356419,,33.993522,-6.846686,7,bus,1,False,False,rabat_sale/temara_sud
+10078976729,Arrêt 10078976729,,33.993786,-6.846724,7,bus,1,False,False,rabat_sale/temara_sud
+12148095830,Arrêt 12148095830,,33.996507,-6.846914,101;6,bus,2,False,False,rabat_sale/temara_sud
+4510444089,Arrêt 4510444089,,33.999943,-6.85133,101,bus,1,False,False,rabat_sale/temara_sud
+5574347121,Arrêt 5574347121,,34.002946,-6.851431,101;7,bus,2,False,False,rabat_sale/temara_sud
+6847168411,Arrêt 6847168411,,34.001419,-6.855064,30,bus,1,False,False,rabat_sale/temara_sud
+10078976728,Arrêt 10078976728,,33.998302,-6.849113,7,bus,1,False,False,rabat_sale/temara_sud
+10080562295,Arrêt 10080562295,,34.000173,-6.851083,101,bus,1,False,False,rabat_sale/temara_sud
+10106747041,Arrêt 10106747041,,33.99822,-6.848893,7,bus,1,False,False,rabat_sale/temara_sud
+8968579009,Arrêt 8968579009,,34.001718,-6.84355,6,bus,1,False,False,rabat_sale/temara_sud
+8968579010,Arrêt 8968579010,,34.00143,-6.843337,6,bus,1,False,False,rabat_sale/temara_sud
+10080562294,Arrêt 10080562294,,33.997657,-6.843225,101,bus,1,False,False,rabat_sale/temara_sud
+10106733794,Arrêt 10106733794,,33.997555,-6.843431,101,bus,1,False,False,rabat_sale/temara_sud
+8977069403,Arrêt 8977069403,,34.005508,-6.86427,101;107,bus,2,False,False,rabat_sale/temara_sud
+8977069404,Arrêt 8977069404,,34.005398,-6.864087,107;31,bus,2,False,False,rabat_sale/temara_sud
+10080562300,Arrêt 10080562300,,34.005402,-6.862796,101;31;33,bus,3,False,False,rabat_sale/temara_sud
+10080562301,Arrêt 10080562301,,34.004909,-6.862503,101;31;33,bus,3,False,False,rabat_sale/temara_sud
+10080562302,Arrêt 10080562302,,34.003577,-6.865525,101;107;31,bus,3,False,False,rabat_sale/temara_sud
+10080562303,Arrêt 10080562303,,34.003531,-6.865908,101;107;31,bus,3,False,False,rabat_sale/temara_sud
+10082225574,Arrêt 10082225574,,34.007669,-6.861709,107,bus,1,False,False,rabat_sale/temara_sud
+10082225575,Arrêt 10082225575,,34.007783,-6.862019,107,bus,1,False,False,rabat_sale/temara_sud
+10085898587,Arrêt 10085898587,,34.007436,-6.86585,33,bus,1,False,False,rabat_sale/temara_sud
+10085898588,Arrêt 10085898588,,34.007739,-6.866642,33,bus,1,False,False,rabat_sale/temara_sud
+10080562296,Arrêt 10080562296,,34.006362,-6.856058,106,bus,1,False,False,rabat_sale/temara_sud
+10080562297,Arrêt 10080562297,,34.006635,-6.856237,101;106;31;32H;33;34;36;38,bus,8,False,False,rabat_sale/temara_sud
+10080562298,Arrêt 10080562298,,34.004232,-6.858315,101;31;32H;33;34;36;38,bus,7,False,False,rabat_sale/temara_sud
+10080562299,Arrêt 10080562299,,34.003482,-6.858606,101;31;32H;33;34;36;38,bus,7,False,False,rabat_sale/temara_sud
+10082225569,Arrêt 10082225569,,34.010047,-6.85966,107,bus,1,False,False,rabat_sale/temara_sud
+10082225570,Arrêt 10082225570,,34.009977,-6.859994,107,bus,1,False,False,rabat_sale/temara_sud
+8974699712,Arrêt 8974699712,,34.008892,-6.854899,107,bus,1,False,False,rabat_sale/temara_sud
+10115253880,Arrêt 10115253880,,34.009053,-6.852806,106,bus,1,False,False,rabat_sale/temara_sud
+8974356420,Arrêt 8974356420,,34.01111,-6.851303,35;7,bus,2,False,False,rabat_sale/temara_sud
+8974356421,Arrêt 8974356421,,34.011858,-6.851639,107,bus,1,False,False,rabat_sale/temara_sud
+10082225566,Arrêt 10082225566,,34.011059,-6.851855,107;31;32H;33;34;36;38,bus,7,False,False,rabat_sale/temara_sud
+10082225567,Arrêt 10082225567,,34.011059,-6.852135,107;31;32H;33;34;36;38,bus,7,False,False,rabat_sale/temara_sud
+10089935657,Arrêt 10089935657,,34.011206,-6.85139,35;7,bus,2,False,False,rabat_sale/temara_sud
+10078956089,Arrêt 10078956089,,34.014183,-6.847602,107;31;32H;34;35;36;38;7,bus,8,False,False,rabat_sale/temara_sud
+10078956090,Arrêt 10078956090,,34.013881,-6.848057,107;31;32H;33;34;35;36;38;7,bus,9,False,False,rabat_sale/temara_sud
+10083629621,Arrêt 10083629621,,34.009958,-6.848468,106,bus,1,False,False,rabat_sale/temara_sud
+10083629622,Arrêt 10083629622,,34.01162,-6.841996,106,bus,1,False,False,rabat_sale/temara_sud
+10115253878,Arrêt 10115253878,,34.011728,-6.842214,106,bus,1,False,False,rabat_sale/temara_sud
+10115253879,Arrêt 10115253879,,34.010169,-6.84827,106,bus,1,False,False,rabat_sale/temara_sud
+10080562291,Arrêt 10080562291,,33.993504,-6.836999,101,bus,1,False,False,rabat_sale/temara_sud
+10080562292,Arrêt 10080562292,,33.993235,-6.836975,101,bus,1,False,False,rabat_sale/temara_sud
+10080562293,Arrêt 10080562293,,33.9941,-6.841575,101,bus,1,False,False,rabat_sale/temara_sud
+10106733793,Arrêt 10106733793,,33.994365,-6.841528,101,bus,1,False,False,rabat_sale/temara_sud
+8974356427,Arrêt 8974356427,,33.99422,-6.827281,108;8,bus,2,False,False,rabat_sale/temara_sud
+10080333227,Arrêt 10080333227,,33.994425,-6.824538,101;108;8,bus,3,False,False,rabat_sale/temara_sud
+10080562206,Arrêt 10080562206,,33.994369,-6.823812,101;108;8,bus,3,False,False,rabat_sale/temara_sud
+8974356428,Arrêt 8974356428,,33.995114,-6.819751,101;108;8,bus,3,False,False,rabat_sale/temara_sud
+8977069409,Arrêt 8977069409,,33.992446,-6.818347,102;104;37;37B;8,bus,5,False,False,rabat_sale/temara_sud
+10080333228,Arrêt 10080333228,,33.995136,-6.82003,101;108;8,bus,3,False,False,rabat_sale/temara_sud
+10080333230,Arrêt 10080333230,,33.993707,-6.818292,102;108,bus,2,False,False,rabat_sale/temara_sud
+10080562205,Arrêt 10080562205,,33.99294,-6.817662,101,bus,1,False,False,rabat_sale/temara_sud
+10080805699,Arrêt 10080805699,,33.995295,-6.817441,102,bus,1,False,False,rabat_sale/temara_sud
+10087870492,Arrêt 10087870492,,33.992548,-6.818209,102;104;37;37B;8,bus,5,False,False,rabat_sale/temara_sud
+12155613067,Arrêt 12155613067,,33.995388,-6.817554,102,bus,1,False,False,rabat_sale/temara_sud
+8977069398,Arrêt 8977069398,,33.99953,-6.825497,102,bus,1,False,False,rabat_sale/temara_sud
+10080333222,Arrêt 10080333222,,34.003236,-6.827089,102;108;8,bus,3,False,False,rabat_sale/temara_sud
+10080333223,Arrêt 10080333223,,34.001679,-6.827481,102;108;8,bus,3,False,False,rabat_sale/temara_sud
+10080333225,Arrêt 10080333225,,33.998614,-6.827523,108;8,bus,2,False,False,rabat_sale/temara_sud
+10080333226,Arrêt 10080333226,,33.997905,-6.827343,108;8,bus,2,False,False,rabat_sale/temara_sud
+10080805701,Arrêt 10080805701,,33.998244,-6.816659,102,bus,1,False,False,rabat_sale/temara_sud
+10080805702,Arrêt 10080805702,,33.998812,-6.819009,102,bus,1,False,False,rabat_sale/temara_sud
+10078618980,Arrêt 10078618980,,34.009193,-6.839649,6,bus,1,False,False,rabat_sale/temara_sud
+10078618979,Arrêt 10078618979,,34.015342,-6.838648,102;6,bus,2,False,False,rabat_sale/temara_sud
+8974356424,Arrêt 8974356424,,34.012468,-6.83211,102;108,bus,2,False,False,rabat_sale/temara_sud
+10083629623,Arrêt 10083629623,,34.015401,-6.831897,106;108,bus,2,False,False,rabat_sale/temara_sud
+10088023947,Arrêt 10088023947,,34.015797,-6.834722,8,bus,1,False,False,rabat_sale/temara_sud
+12155613079,Arrêt 12155613079,,34.012445,-6.832221,102;108;8,bus,3,False,False,rabat_sale/temara_sud
+8974356425,Arrêt 8974356425,,34.00728,-6.827552,102;108;8,bus,3,False,False,rabat_sale/temara_sud
+8974356426,Arrêt 8974356426,,34.007902,-6.828459,102;108;8,bus,3,False,False,rabat_sale/temara_sud
+8977069397,Arrêt 8977069397,,34.0229,-6.849216,102,bus,1,False,False,rabat_sale/temara_sud
+12170459819,Arrêt 12170459819,,34.022732,-6.849432,102,bus,1,False,False,rabat_sale/temara_sud
+10078956087,Arrêt 10078956087,,34.017941,-6.844529,107;31;32H;33;34;35;36;38;7,bus,9,False,False,rabat_sale/temara_sud
+10078956088,Arrêt 10078956088,,34.01793,-6.844361,107;31;32H;33;34;35;38;7,bus,8,False,False,rabat_sale/temara_sud
+5769102796,Arrêt 5769102796,,34.026337,-6.842031,102,bus,1,False,False,rabat_sale/temara_sud
+10080805704,Arrêt 10080805704,,34.026648,-6.842887,102,bus,1,False,False,rabat_sale/temara_sud
+10080805705,Arrêt 10080805705,,34.0248,-6.844068,102,bus,1,False,False,rabat_sale/temara_sud
+10080805706,Arrêt 10080805706,,34.024929,-6.846771,102,bus,1,False,False,rabat_sale/temara_sud
+12170459820,Arrêt 12170459820,,34.023037,-6.845694,102,bus,1,False,False,rabat_sale/temara_sud
+8968579006,Arrêt 8968579006,,34.018221,-6.839575,102;106;108;6;8,bus,5,False,False,rabat_sale/temara_sud
+10078618977,Arrêt 10078618977,,34.020329,-6.840277,102;6;8,bus,3,False,False,rabat_sale/temara_sud
+10078618978,Arrêt 10078618978,,34.020355,-6.840102,102;6;8,bus,3,False,False,rabat_sale/temara_sud
+10076848820,Arrêt 10076848820,,34.021216,-6.833106,106;108,bus,2,False,False,rabat_sale/temara_sud
+10080805703,Arrêt 10080805703,,34.023554,-6.84093,102,bus,1,False,False,rabat_sale/temara_sud
+10083629624,Arrêt 10083629624,,34.017667,-6.828224,106,bus,1,False,False,rabat_sale/temara_sud
+10083629625,Arrêt 10083629625,,34.021132,-6.824965,106;108,bus,2,False,False,rabat_sale/temara_sud
+12174760312,Arrêt 12174760312,,34.024286,-6.827316,106;108,bus,2,False,False,rabat_sale/temara_sud
+10080805700,Arrêt 10080805700,,33.996938,-6.815382,102,bus,1,False,False,rabat_sale/temara_sud
+10098636585,Arrêt 10098636585,,33.999806,-6.751096,9,bus,1,False,False,rabat_sale/temara_sud
+8974356457,Arrêt 8974356457,,33.995554,-6.74631,9,bus,1,False,False,rabat_sale/temara_sud
+10095785979,Arrêt 10095785979,,33.993032,-6.739031,9,bus,1,False,False,rabat_sale/temara_sud
+8959926238,Arrêt 8959926238,,34.00332,-6.747064,9,bus,1,False,False,rabat_sale/temara_sud
+10076012129,Arrêt 10076012129,,33.997392,-6.748258,9,bus,1,False,False,rabat_sale/temara_sud
+10082379588,Arrêt 10082379588,,34.000287,-6.746253,9,bus,1,False,False,rabat_sale/temara_sud
+12148512345,Arrêt 12148512345,,33.998103,-6.744022,9,bus,1,False,False,rabat_sale/temara_sud
+8959926236,Arrêt 8959926236,,34.008284,-6.741009,9,bus,1,False,False,rabat_sale/temara_sud
+10082379586,Arrêt 10082379586,,34.006159,-6.743563,9,bus,1,False,False,rabat_sale/temara_sud
+10080238097,Arrêt 10080238097,,34.016193,-6.739436,9,bus,1,False,False,rabat_sale/temara_sud
+10095785978,Arrêt 10095785978,,33.990719,-6.736685,9,bus,1,False,False,rabat_sale/temara_sud
+10080238094,Arrêt 10080238094,,34.012291,-6.736392,9,bus,1,False,False,rabat_sale/temara_sud
+10078039802,Arrêt 10078039802,,34.022804,-6.758088,9,bus,1,False,False,rabat_sale/temara_sud
+10096515436,Arrêt 10096515436,,34.020181,-6.761092,9,bus,1,False,False,rabat_sale/temara_sud
+10076848830,Arrêt 10076848830,,34.025268,-6.753783,9,bus,1,False,False,rabat_sale/temara_sud
+12148512342,Arrêt 12148512342,,34.024516,-6.75622,9,bus,1,False,False,rabat_sale/temara_sud
+8959926229,Arrêt 8959926229,,34.022211,-6.747607,9,bus,1,False,False,rabat_sale/temara_sud
+10080238099,Arrêt 10080238099,,34.018387,-6.742429,9,bus,1,False,False,rabat_sale/temara_sud
